@@ -288,6 +288,7 @@
    "252 sq ft 220 kingston st": "2026-12-04T03:45:43+00:00",
    "2522 14th ave": "2026-11-15T21:00:50+00:00",
    "2525 van ness st 303": "2026-12-16T06:00:44+00:00",
+   "257 sq ft 490 ave of the palms": "2026-12-16T17:15:27+00:00",
    "2580 22nd ave": "2026-11-15T21:00:50+00:00",
    "260 sq ft 77 dow pl": "2026-12-05T13:45:30+00:00",
    "260 sq ft 819 haight st": "2026-12-08T15:45:37+00:00",
@@ -891,6 +892,7 @@
    "https://redfin.com/CA/San-Francisco/4742-Mission-St-94112/apartment/196757259": "2026-11-21T00:30:36+00:00",
    "https://redfin.com/CA/San-Francisco/480-Potrero-Ave-94110/apartment/170558280": "2026-11-16T11:45:32+00:00",
    "https://redfin.com/CA/San-Francisco/490-Avenue-of-the-Palms-94130/apartment/202345325": "2026-11-16T15:45:36+00:00",
+   "https://redfin.com/CA/San-Francisco/490-Avenue-of-the-Palms-94130/home/202345325": "2026-12-16T17:15:27+00:00",
    "https://redfin.com/CA/San-Francisco/495-Frederick-St-94117/unit-1/home/186308276": "2026-12-10T10:45:35+00:00",
    "https://redfin.com/CA/San-Francisco/50-Jones-St-94102/apartment/195165404": "2026-12-06T15:45:35+00:00",
    "https://redfin.com/CA/San-Francisco/50-Lansing-St-94105/unit-308/home/22889420": "2026-12-02T05:30:45+00:00",
@@ -1555,6 +1557,7 @@
    "<010101a27f93883a-da7d3061-da71-4aa4-88aa-49938cc776c2-000000@us-west-2.amazonses.com>": "2026-12-16T16:00:38+00:00",
    "<010101a27f9bf55d-780e32ff-9d89-4cce-b20c-a57ca284bc7e-000000@us-west-2.amazonses.com>": "2026-12-16T16:15:39+00:00",
    "<010101a27fb7466b-2b0acfc8-28d5-4357-83b1-86b88c26039e-000000@us-west-2.amazonses.com>": "2026-12-16T16:45:34+00:00",
+   "<010101a27fcfbe90-c6fcba5b-d753-4deb-aed5-0d2bf8d0b2a8-000000@us-west-2.amazonses.com>": "2026-12-16T17:15:27+00:00",
    "<02.72.42317.615FCFA6@i-0c709fa6cdf8a66a7.mta2vrest.sd.prd.sparkpost>": "2026-11-18T00:45:26+00:00",
    "<02.FF.56759.8C27AFA6@i-090c3f37dff81b696.mta2vrest.sd.prd.sparkpost>": "2026-11-16T03:16:12+00:00",
    "<06.2F.17606.85CB9FA6@i-0d75052724a39f4db.mta2vrest.sd.prd.sparkpost>": "2026-11-15T14:15:22+00:00",
@@ -1770,7 +1773,7 @@
  "fail_streak": 0,
  "rsfn": {
   "alerted": false,
-  "fail_streak": 0,
+  "fail_streak": 1,
   "seen": {
    "https://www.rentsfnow.com/apartments/rental/1008-larkin-310": "1545",
    "https://www.rentsfnow.com/apartments/rental/1025-sutter-208": "3395",
