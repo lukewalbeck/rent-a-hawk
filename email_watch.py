@@ -4,7 +4,8 @@ Zillow / Trulia / Apartments.com saved-search alert emails -> ntfy pushes.
 
 Reads new alert emails over Gmail IMAP (read-only: never marks mail read,
 moves or deletes anything), pulls each listing out of the email, drops ones
-that fail the must-haves, de-dupes across sites, and pushes the rest to ntfy.
+that clearly fail criteria.json, de-dupes across sites, and logs the rest for the
+hourly check to open and verify (see PUSH_FROM_EMAIL).
 
 Needs repo secrets GMAIL_USER and GMAIL_APP_PASSWORD (a Gmail *app password*,
 not your normal password). Without them it exits quietly.
@@ -199,28 +200,51 @@ def is_loose(msg, subject):
 
 
 def evaluate(li):
-    reject, flags = [], []
-    if li["price"] and li["price"] > MAX_PRICE:
-        reject.append(f"${li['price']:,}")
-    if li["beds"] is not None and not (BEDS[0] <= li["beds"] <= BEDS[1]):
+    """Quick screen of the email card. Cards rarely mention laundry, parking or rent
+    control, so passing here means "worth opening"; the hourly check verifies the page."""
+    reject, near, flags = [], [], []
+    low, addr = li["blob"].lower(), li["address"].lower()
+    sausalito = cw.is_sausalito(low, li["url"].replace("-", " "))
+    cow_hollow = "cow hollow" in low
+    cap = cw.SAUS["max_price"] if sausalito else MAX_PRICE
+    if li["price"] and li["price"] > cap:
+        (near if cow_hollow and li["price"] <= cw.COW["max_price"] else reject).append(f"${li['price']:,}")
+    lo = cw.SAUS["min_beds"] if sausalito else BEDS[0]
+    for rule in cw.CRITERIA.get("building_rules", []):
+        if any(m in low for m in rule["match"]):
+            lo = max(lo, rule["min_beds"])
+    if li["beds"] is not None and not (lo <= li["beds"] <= BEDS[1]):
         reject.append(f"{li['beds']} bd")
-    if li["sqft"] and li["sqft"] < MIN_SQFT:
-        reject.append(f"{li['sqft']} sq ft")
-    low = li["blob"].lower()
+    if li["sqft"] and (li["sqft"] < MIN_SQFT or (li["sqft"] == MIN_SQFT and (li["beds"] or 1) <= 1)):
+        (near if cow_hollow else reject).append(f"{li['sqft']} sq ft")
     if any(k in low for k in SHARED_LAUNDRY):
-        reject.append("shared laundry")
+        near.append("shared laundry")
     if any(k in low for k in NO_PARKING):
-        reject.append("no parking")
+        (near if cow_hollow else reject).append("no parking")
+    if cw.EXCLUDE_STREET_RE.search(addr or low):
+        reject.append("on Van Ness")
+    if "nob hill" in low and cw.nob_hill_side(addr or low) == "south":
+        reject.append("Nob Hill south of California St")
+    kind = cw.furnished_or_short_term(low)
+    if kind:
+        reject.append(kind)
     nope = [p for p in cw.REJECT_PHRASES if p in low]
     if nope:
         reject.append("dealbreaker: " + ", ".join(nope[:3]))
+    if len(near) > 1:              # near-misses may miss only one thing
+        reject += near
     if li["price"] and li["price"] > TARGET_PRICE:
         flags.append(f"over ${TARGET_PRICE:,} target")
     if li["sqft"] is None:
-        flags.append("sq ft not in email")
+        flags.append("size unstated")
     if not li["price"]:
         flags.append("price not in email")
-    return not reject, reject, flags
+    if reject:
+        return "reject", reject, flags
+    if near:
+        near[0] = ("Sausalito: " if sausalito else "Cow Hollow: " if cow_hollow else "") + near[0]
+        return "near", near, flags
+    return "match", [], flags
 
 
 def site_of(url):
@@ -302,9 +326,9 @@ def main():
                 est["addrs"][akey] = cw.now_iso()
             if first_run and not args.notify_existing:
                 continue
-            keep, rejected, flags = evaluate(li)
-            if not keep:
-                print(f"    - skip ({'; '.join(rejected)}): {li['address'] or li['url']}")
+            tier, reasons, flags = evaluate(li)
+            if tier == "reject":
+                print(f"    - skip ({'; '.join(reasons)}): {li['address'] or li['url']}")
                 continue
             bits = [f"${li['price']:,}" if li["price"] else None,
                     f"{li['beds']} bd" if li["beds"] else None,
@@ -314,9 +338,10 @@ def main():
                 body += "\n" + "\n".join(f"• {f}" for f in flags)
             title = li["address"] or f"New {site_of(li['url'])} listing"
             if PUSH_FROM_EMAIL:
-                cw.send(args, topic, title, body, url=li["url"], tags=["house"], priority=4)
+                ptitle, body, tags, prio = cw.push_format(tier, reasons, title, body)
+                cw.send(args, topic, ptitle, body, url=li["url"], tags=tags, priority=prio)
                 sent += 1
-            print(f"    + MATCH: {title} | {li['price'] or '?'} | {li['url']}")
+            print(f"    {cw.log_tag(tier, reasons)}: {title} | {li['price'] or '?'} | {li['url']}")
         est["msgs"][mid] = cw.now_iso()
 
     M.logout()

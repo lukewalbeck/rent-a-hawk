@@ -5,16 +5,17 @@ Craigslist SF apartment watcher -> free push notifications via ntfy.sh
 Every run:
   1. Loads your filtered Craigslist search (newest first).
   2. Skips posts it has already seen (seen.json).
-  3. Opens each NEW post and checks it against your must-haves
-     (neighborhood, sq ft, in-unit laundry, real parking).
-  4. Pushes matches to your phone, with flags for things to ask about
-     (parking fee, no dishwasher, possible scam, over target price).
+  3. Opens each NEW post and checks it against criteria.json (neighborhood,
+     sq ft, in-unit laundry, rent control, real parking, unfurnished).
+  4. Pushes matches to your phone, with flags for things to ask about, and
+     near-misses labelled with what's missing.
 
 Usage:
   python cl_watch.py                 # normal run (used by GitHub Actions)
   python cl_watch.py --dry-run       # print matches, don't notify or save
   python cl_watch.py --test-notify   # send one test push to check your phone
   python cl_watch.py --notify-existing  # first run: alert on current listings too
+  python cl_watch.py --dry-run --recheck  # re-judge every current post, seen or not
 """
 import argparse
 import json
@@ -23,7 +24,7 @@ import random
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode, urljoin
 
@@ -34,23 +35,36 @@ from bs4 import BeautifulSoup
 # YOUR SEARCH — edit these
 # ============================================================
 SEARCH_BASE = "https://sfbay.craigslist.org/search/sfc/apa"
+MARIN_BASE = "https://sfbay.craigslist.org/search/nby/apa"
 # What counts as a match lives in criteria.json (shared with email_watch.py and
 # Claude's hourly check). Edit that file, not these lines.
 CRITERIA = json.loads(Path(__file__).with_name("criteria.json").read_text())
+COW = CRITERIA["cow_hollow"]
+SAUS = CRITERIA["sausalito"]
 SEARCH_PARAMS = [
     ("min_bedrooms", str(min(CRITERIA["beds"]))),
     ("max_bedrooms", str(max(CRITERIA["beds"]))),
-    ("max_price", str(CRITERIA["max_price"])),
+    # Cow Hollow near-misses may cost more than max_price; evaluate() enforces both.
+    ("max_price", str(max(CRITERIA["max_price"], COW["max_price"]))),
     # No laundry/parking checkboxes: many landlords don't tick them. Each post's
-    # text is checked instead (shared laundry / street-only parking are rejected).
+    # text is checked instead.
     ("sort", "date"),        # newest first
 ]
+MARIN_PARAMS = [
+    ("query", "|".join(SAUS["names"][:1] + [f'"{n}"' for n in SAUS["names"][1:]])),
+    ("min_bedrooms", str(SAUS["min_beds"])),
+    ("max_bedrooms", str(max(CRITERIA["beds"]))),
+    ("max_price", str(SAUS["max_price"])),
+    ("sort", "date"),
+]
+MAX_PRICE = CRITERIA["max_price"]
 TARGET_PRICE = CRITERIA["target_price"]   # flag anything above this
 MIN_SQFT = CRITERIA["min_sqft"]           # reject if listed smaller; flag if not listed
 NEIGHBORHOODS = CRITERIA["neighborhoods"]  # matched against label, title, opening text
 AREA_BOXES = [tuple(b) for b in CRITERIA["area_boxes"]]  # (lat_min, lat_max, lon_min, lon_max)
 REJECT_PHRASES = [p.lower() for p in CRITERIA.get("reject_phrases", [])]
 EXCLUDE_HOODS = [h.lower() for h in CRITERIA.get("exclude_neighborhoods", [])]
+AMBIGUOUS_LABELS = [h.lower() for h in CRITERIA.get("ambiguous_labels", [])]
 GENERIC_HOODS = {"", "san francisco", "sf", "city of san francisco", "san francisco, ca"}
 
 ALERT_AFTER_FAILURES = 4    # consecutive blocked runs (~1 hour) before alerting
@@ -67,7 +81,8 @@ SESSION.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
 IN_UNIT = ["w/d in unit", "washer/dryer in unit", "washer & dryer in unit",
            "washer and dryer in unit", "in-unit laundry", "in unit laundry",
            "laundry in unit", "in-unit washer", "in unit washer",
-           "washer/dryer in the unit", "in-unit w/d", "in unit w/d"]
+           "washer/dryer in the unit", "in-unit w/d", "in unit w/d", "w+d in unit",
+           "in-home washer", "in home washer"]
 SHARED_LAUNDRY = ["laundry on site", "laundry on-site", "on-site laundry", "onsite laundry", "laundry onsite",
                   "laundry in bldg", "laundry in building", "shared laundry",
                   "coin laundry", "coin-op", "coin op", "laundry room"]
@@ -251,78 +266,241 @@ def stale_dates(text, today=None):
     return False
 
 
-RC_YEAR_RE = re.compile(r"built in (1[89]\d\d)")
+# ---------------- rules shared by every watcher ----------------
+RC_NO_RE = re.compile(
+    r"(?:not|isn't|no|non|without|exempt from|not covered by|not under)[\s-]+(?:\w+\s+){0,4}?rent[\s-]*(?:control|ordinance|stabiliz)"
+    r"|rent[\s-]*control(?:led)?\s*:\s*no\b|exempt from [^.]{0,40}rent (?:control|ordinance)")
+RC_YES_RE = re.compile(r"rent[\s-]*control|rent ordinance|rent[\s-]*stabiliz")
+YEAR_RE = re.compile(r"(?:built in|year built:?|built:?|constructed in|circa)\s*(1[89]\d\d|20\d\d)\b")
+MULTI_RE = re.compile(r"\b(?:[2-9]|[1-9]\d{1,2})[\s-]*units?\b|\bapartment (?:building|community|complex)\b|\bapartment\b"
+                      r"|\bflat\b|\bduplex\b|\btriplex\b|\bfourplex\b")
+# "condo quality" / "condo-style" describes finishes, not ownership.
+CONDO_SFH_RE = re.compile(r"\bcondo(?:minium)?s?\b(?![\s-]*(?:quality|like|style|grade|finish|level|conver))"
+                          r"|\bsingle[\s-]family\b|\btownho(?:me|use)\b")
 
 
-def is_rent_controlled(text):
-    """True if the post says it's rent-controlled or was built before mid-1979."""
-    if any(k in text for k in ("rent ordinance", "rent control", "rent-controlled",
-                               "rent stabiliz")):
-        return True
-    m = RC_YEAR_RE.search(text)
-    return bool(m and int(m.group(1)) < 1979)
+def rent_control(text, attrs=""):
+    """'yes', 'no' or 'unconfirmed'. Yes = the listing says so, or a multi-unit
+    building from before mid-1979 that isn't a condo or single-family home."""
+    if RC_NO_RE.search(text):
+        return "no"
+    if RC_YES_RE.search(text):
+        return "yes"
+    m = YEAR_RE.search(text)
+    if m:
+        year = int(m.group(1))
+        if year >= 1980:
+            return "no"
+        if year < 1979 and MULTI_RE.search(attrs + " " + text) and not CONDO_SFH_RE.search(attrs + " " + text):
+            return "yes"
+    return "unconfirmed"
+
+
+FURNISHED_RE = re.compile(
+    r"(?<!un)(?<!un-)(?<!not )(?<!virtually )\bfurnished\b"
+    r"(?!\s+(?:appliances?|kitchens?|lobby|roof|rooftop|patio|deck|courtyard|garden|common|lounge|model|with a (?:fridge|refrigerator)))")
+UNFURNISHED_RE = re.compile(r"\bun-?furnished\b|\bnot furnished\b")
+SHORT_TERM_RE = re.compile(r"(?<!no )(?<!not )\b(?:corporate (?:housing|rental|lease)|short[\s-]*term (?:rental|lease|stay|housing|furnished)s?"
+                           r"|vacation rental)\b(?!\s*(?:not|are not|is not|prohibited))")
+
+
+# "garage parking not available, street parking only" is a no, not a yes.
+NO_PARKING_RE = re.compile(
+    r"(?:(?:garage|off-street|on-site|onsite)\s+)?(?:parking|garage)(?:\s+(?:space|spot)s?)?\s+(?:is\s+|are\s+)?"
+    r"(?:not (?:available|included|provided|offered)|unavailable)"
+    r"|\b(?:no|without)\s+(?:garage|off-street|on-site|onsite|dedicated|assigned)?\s*(?:parking|garage)\b(?!\s*fee)"
+    r"|\bstreet parking only\b")
+
+
+def furnished_or_short_term(text):
+    if FURNISHED_RE.search(text) and not UNFURNISHED_RE.search(text):
+        return "furnished"
+    if SHORT_TERM_RE.search(text):
+        return "short-term / corporate"
+    return None
+
+
+EXCLUDE_STREET_RE = re.compile(
+    r"\b\d{1,5}[a-z]?\s+(?:(?:n|s|north|south)\.?\s+)?(?:"
+    + "|".join(re.escape(x) for x in CRITERIA.get("exclude_streets", [])) + r")\b")
+NOB = CRITERIA["nob_hill"]
+STREET_NO_RE = re.compile(
+    r"\b(\d{1,5})(?:\s*-\s*\d{1,5})?[a-z]?\s+(sacramento|clay|washington|jackson|pacific|broadway"
+    r"|pine|bush|sutter|post|geary|" + "|".join(NOB["first_number_north_of_california"]) + r")\b")
+# Block numbers from Van Ness east; higher ones are in Pacific Heights.
+CROSS_STREET_MAX = 1700
+CALIFORNIA_RE = re.compile(r"\b(\d{3,4})\s+california\b")
+LEASED_RE = re.compile(r"\b(?:leased|rented|no longer available|off[ -]market)\b")
+SOUTH_STREETS = {"pine", "bush", "sutter", "post", "geary"}
+
+
+def nob_hill_side(where, lat=None, lon=None):
+    """'north' or 'south' of California St, 'on' its south side, or None if unknown.
+    Uses the street address first (more exact than a Craigslist pin), then the pin."""
+    m = STREET_NO_RE.search(where.lower())
+    if m:
+        num, street = int(m.group(1)), m.group(2)
+        first_north = NOB["first_number_north_of_california"].get(street)
+        if first_north is not None:
+            return "north" if num >= first_north else "south"
+        if num < CROSS_STREET_MAX:
+            return "south" if street in SOUTH_STREETS else "north"
+    m = CALIFORNIA_RE.search(where.lower())
+    if m and int(m.group(1)) < CROSS_STREET_MAX:
+        return "north" if int(m.group(1)) % 2 == 0 else "on"   # odd numbers = south side
+    # Pins south of ~Market are Craigslist's default "San Francisco" pin, not a location.
+    if lat is not None and lat > 37.780:
+        (la1, lo1), (la2, lo2) = NOB["california_st_line"]
+        edge = la1 + (lon - lo1) * (la2 - la1) / (lo2 - lo1)
+        if abs(lat - edge) > 0.0004:      # ~45 m; closer than that a pin can't settle it
+            return "north" if lat > edge else "south"
+    return None
+
+
+def has_word(phrase, text):
+    return re.search(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", text) is not None
+
+
+def named_excluded(label):
+    """Excluded neighborhood named in the label, unless a target one is named as well."""
+    bad = [x for x in EXCLUDE_HOODS if has_word(x, label)]
+    if not bad:
+        return None
+    rest = label
+    for x in sorted(bad, key=len, reverse=True):   # so "lower nob hill" isn't read as "nob hill"
+        rest = rest.replace(x, " ")
+    return None if any(n in rest for n in NEIGHBORHOODS) else bad[0]
+
+
+def is_sausalito(*parts):
+    blob = " ".join(p or "" for p in parts).lower()
+    return any(has_word(n, blob) if n.isalpha() else n in blob for n in SAUS["names"])
 
 
 def evaluate(item, d):
-    """Return (keep: bool, reasons_rejected: list, flags: list)."""
-    reject, flags = [], []
+    """Return (tier, reasons, flags). tier is 'match', 'near' or 'reject'.
+
+    hard  = never pushed (wrong place, scam, furnished, dealbreaker, too few beds)
+    fails = criteria the listing clearly misses; normally a reject, with two exceptions:
+            shared laundry on its own, and any single one of them in Cow Hollow
+    open_ = must-haves the listing doesn't settle; pushed as a near-miss to confirm
+    """
+    hard, fails, open_, flags = [], [], [], []
     text = d["text"]
+    attrs = d.get("attrs", "")
     body_low = d["body"].lower()
-    hood = d["hood"] or item.get("hood", "")
+    hood = (d["hood"] or item.get("hood", "")).strip()
     price = d["price"] or item.get("price")
-
-    # Neighborhood: label match, or the post's map pin is inside a target box.
+    title = (item.get("title", "") + " " + d["header"]).lower()
+    where = f"{d['address']} {title}".lower()
     lat, lon = d.get("lat"), d.get("lon")
-    in_box = lat is not None and any(a <= lat <= b and c <= lon <= e for a, b, c, e in AREA_BOXES)
-    if any(n in hood for n in NEIGHBORHOODS) or in_box:
-        if in_box and not any(n in hood for n in NEIGHBORHOODS):
-            flags.append("in your area by map pin")
-    elif hood.strip() in GENERIC_HOODS or not hood:
-        blob = (item.get("title", "") + " " + d["header"] + " " + body_low[:400]).lower()
-        if any(n in blob for n in NEIGHBORHOODS):
-            flags.append("neighborhood from description; confirm")
-        else:
-            reject.append(f"neighborhood '{hood or 'unknown'}'")
-    else:
-        reject.append(f"neighborhood '{hood}'")
-
-    # Explicitly excluded neighborhoods (e.g. Nob Hill), unless a target one is named too.
-    label_title = (hood + " " + item.get("title", "") + " " + d["header"]).lower()
-    bad = [x for x in EXCLUDE_HOODS if x in label_title]
-    if bad and not any(n in label_title for n in NEIGHBORHOODS):
-        reject.append(f"excluded neighborhood ({bad[0]})")
-
-    # Size
-    head = (item.get("title", "") + " " + d["header"]).lower()
     beds = d["beds"]
-    if re.search(r"\b(junior|jr\.?)\s*(1|one)", head) or "studio" in head:
-        reject.append("junior 1BR / studio")
-    if d["sqft"] is not None and d["sqft"] < MIN_SQFT:
-        reject.append(f"{d['sqft']} sq ft")
-    elif d["sqft"] is None:
-        if CRITERIA.get("one_br_needs_sqft") and (beds is None or beds <= 1):
-            reject.append("1BR with no size listed")
-        else:
-            flags.append("sq ft not listed")
+    label = hood
+    if hood in AMBIGUOUS_LABELS:
+        hood = label = ""          # let the pin or the text decide
 
-    # Laundry: in-unit is a must-have, unless the unit is rent-controlled and
-    # criteria.json allows shared laundry for rent-controlled units.
-    rent_controlled = is_rent_controlled(text)
+    # ---- Location
+    sausalito = is_sausalito(hood, d["address"], title)
+    in_box = lat is not None and any(a <= lat <= b and c <= lon <= e for a, b, c, e in AREA_BOXES)
+    cow_hollow = False
+    if not sausalito:
+        by_label = any(n in hood for n in NEIGHBORHOODS)
+        bad = named_excluded(f"{label} {title}")
+        if bad:
+            hard.append(f"excluded neighborhood ({bad})")
+        elif by_label or in_box:
+            if not by_label:
+                flags.append("in your area by map pin")
+        elif not hood or hood in GENERIC_HOODS:
+            if any(n in f"{title} {body_low[:400]}" for n in NEIGHBORHOODS):
+                flags.append("neighborhood from description; confirm")
+            else:
+                hard.append(f"neighborhood '{hood or 'unknown'}'")
+        else:
+            hard.append(f"neighborhood '{hood}'")
+
+        on_nob_pin = lat is not None and 37.780 < lat < 37.797 and -122.4222 < lon < -122.404
+        if "nob hill" in f"{hood} {title}" or on_nob_pin or d.get("zip") == "94109":
+            side = nob_hill_side(where, lat, lon)
+            if side == "south":
+                hard.append("Nob Hill south of California St")
+            elif side == "on":
+                open_.append("on California St itself (south side)")
+            elif side is None:
+                if "nob hill" in f"{hood} {title}":
+                    open_.append("Nob Hill: confirm it's north of California St")
+                else:
+                    flags.append("confirm it's north of California St")
+
+        a, b, c, e = COW["box"]
+        if lat is not None:
+            cow_hollow = a <= lat <= b and c <= lon <= e
+        else:   # Craigslist's "marina / cow hollow" label alone doesn't say which
+            cow_hollow = "cow hollow" in f"{title} {body_low[:400]}" or hood == "cow hollow"
+    if EXCLUDE_STREET_RE.search(where):
+        hard.append("on Van Ness")
+    if LEASED_RE.search(title):
+        hard.append("already leased")
+
+    # ---- Beds and size
+    if re.search(r"\b(junior|jr\.?)\s*(1|one)", title) or "studio" in title:
+        hard.append("junior 1BR / studio")
+    min_beds = SAUS["min_beds"] if sausalito else min(CRITERIA["beds"])
+    for rule in CRITERIA.get("building_rules", []):
+        if any(m in f"{where} {body_low}" for m in rule["match"]):
+            min_beds = max(min_beds, rule["min_beds"])
+    if beds is None:
+        if min_beds > 1:
+            hard.append(f"needs {min_beds}+ bd, none listed")
+    elif beds < min_beds or beds > max(CRITERIA["beds"]):
+        hard.append(f"{beds} bd")
+    sqft, src = d["sqft"], ""
+    if sqft is None and d.get("known_sizes"):     # the landlord's site lists this building
+        same = [z for p, z in d["known_sizes"] if p == price]
+        if same:
+            sqft, src = max(same), " per RentSFNow"
+        else:
+            flags.append("RentSFNow lists " + "/".join(str(z) for z in sorted({z for _, z in d["known_sizes"]}))
+                         + " sq ft units in this building")
+    if sqft is None:
+        flags.append("size unstated")
+    elif sqft < MIN_SQFT or (sqft == MIN_SQFT and (beds or 1) <= 1):
+        fails.append(f"{sqft} sq ft{src}")
+
+    # ---- Price
+    cap = SAUS["max_price"] if sausalito else MAX_PRICE
+    if price and price > cap:
+        if cow_hollow and price <= COW["max_price"]:
+            fails.append(f"${price:,} is over ${cap:,}")
+        else:
+            hard.append(f"${price:,} is over ${cap:,}")
+
+    # ---- Laundry: in-unit is required
     if any(k in text for k in IN_UNIT):
         pass
     elif any(k in text for k in SHARED_LAUNDRY):
-        if rent_controlled and CRITERIA.get("shared_laundry_ok_if_rent_controlled"):
-            flags.append("near-miss: shared laundry (rent-controlled)")
-        else:
-            reject.append("shared laundry")
+        fails.append("shared laundry")
     else:
-        flags.append("laundry unclear")
+        open_.append("in-unit laundry not stated")
 
-    # Parking (real parking is a must-have)
-    has_parking = any(k in text for k in REAL_PARKING)
-    street_only = "street parking" in text and not has_parking
-    if street_only or ("no parking" in text and not has_parking):
-        reject.append("street parking only")
+    # ---- Rent control: required in SF
+    # Post text only: Craigslist's page chrome says "apartment" on every listing.
+    rc = rent_control(f"{title} {body_low}", attrs)
+    if rc == "yes":
+        flags.append("rent-controlled ✅")
+    elif not sausalito:
+        if rc == "no":
+            fails.append("not rent-controlled")
+        else:
+            open_.append("rent control unconfirmed")
+
+    # ---- Parking (real parking is a must-have)
+    ptext, ruled_out = NO_PARKING_RE.subn(" ", text)
+    has_parking = any(k in ptext for k in REAL_PARKING)
+    if not has_parking and (ruled_out or "street parking" in text):
+        fails.append("no real parking")
+    elif ruled_out and not any(k in ptext for k in REAL_PARKING if k != "garage"):
+        flags.append("ticked 'no parking' but mentions a garage; ask")
     elif not has_parking:
         flags.append("parking unclear")
     if re.search(r"parking[^.\n]{0,60}\$\s?\d{2,3}\b", text) or \
@@ -330,48 +508,122 @@ def evaluate(item, d):
        re.search(r"parking[^.\n]{0,40}(additional|extra|separate)", text):
         flags.append("parking may cost extra")
 
-    # Nice-to-haves / context
+    # ---- Unfurnished, long-term only
+    kind = d.get("furnished") or furnished_or_short_term(f"{title} {attrs} {body_low}")
+    if kind:
+        hard.append(kind)
+
+    # ---- Context
     if "dishwasher" not in text:
         flags.append("no dishwasher mentioned")
-    if rent_controlled:
-        flags.append("rent-controlled ✅")
     if price and price > TARGET_PRICE:
         flags.append(f"over ${TARGET_PRICE:,} target")
 
-    # Scam signals. Strong signals reject outright; weak ones are flagged.
-    beds = d["beds"] if d["beds"] is not None else 1
-    bkey = min(beds, 2)
-    if price and price < SCAM_PRICE_FLOOR[bkey]:
-        reject.append(f"scam: ${price:,} is far below market")
-    if item.get("copy_of"):
-        reject.append(f"scam: copy of a ${item['copy_of']:,} listing with the same title")
-    # Post text only: the full page includes Craigslist's own safety tips
-    # ("never use western union...", "your phone number"), which flagged real posts.
-    post_low = (d["header"] + " " + d["body"]).lower()
-    hits = [p for p in SCAM_PHRASES if p in post_low]
-    if hits:
-        reject.append("scam: mentions " + ", ".join(hits[:3]))
-    nope = [p for p in REJECT_PHRASES if p in text]
+    # ---- Dealbreakers and scam signals. Strong signals reject; weak ones are flagged.
+    nope = [p for p in REJECT_PHRASES if p in f"{text} {where}"]
     if nope:
-        reject.append("your dealbreaker: " + ", ".join(nope[:3]))
-    weak = []
-    if len(d["body"]) < 200:
-        weak.append("very short description")
-    if not d["address"] and not ADDRESS_RE.search(d["header"] + " " + d["body"]):
-        weak.append("no address")
-    below = bool(price and price < BELOW_MARKET[bkey])
-    if below:
-        weak.append("well below market price")
-    if stale_dates(post_low):
-        # Old open-house/availability dates = text copied from an old ad.
+        hard.append("your dealbreaker: " + ", ".join(nope[:3]))
+    if not d.get("trusted"):       # skipped for a landlord's own site
+        bkey = min(beds if beds is not None else 1, 2)
+        if price and price < SCAM_PRICE_FLOOR[bkey]:
+            hard.append(f"scam: ${price:,} is far below market")
+        if item.get("copy_of"):
+            hard.append(f"scam: copy of a ${item['copy_of']:,} listing with the same title")
+        # Post text only: the full page includes Craigslist's own safety tips
+        # ("never use western union...", "your phone number"), which flagged real posts.
+        post_low = (d["header"] + " " + d["body"]).lower()
+        hits = [p for p in SCAM_PHRASES if p in post_low]
+        if hits:
+            hard.append("scam: mentions " + ", ".join(hits[:3]))
+        weak = []
+        if len(d["body"]) < 200:
+            weak.append("very short description")
+        if not d["address"] and not ADDRESS_RE.search(d["header"] + " " + d["body"]):
+            weak.append("no address")
+        below = bool(price and price < BELOW_MARKET[bkey])
         if below:
-            reject.append("scam: old ad text (stale dates) at a below-market price")
-        else:
-            weak.append("dates in the ad look old (may be copied)")
-    if weak:
-        flags.append("⚠️ verify before paying: " + "; ".join(weak))
+            weak.append("well below market price")
+        if stale_dates(post_low):
+            # Old open-house/availability dates = text copied from an old ad.
+            if below:
+                hard.append("scam: old ad text (stale dates) at a below-market price")
+            else:
+                weak.append("dates in the ad look old (may be copied)")
+        if weak:
+            flags.append("⚠️ verify before paying: " + "; ".join(weak))
 
-    return (not reject), reject, flags
+    # ---- Verdict
+    if hard:
+        return "reject", hard + fails, flags
+    if not fails and not open_:
+        return "match", [], flags
+    if fails:
+        if cow_hollow and len(fails) == 1:
+            pass
+        elif fails == ["shared laundry"] and not open_:
+            pass
+        else:
+            return "reject", fails, flags
+    reasons = fails + open_
+    if sausalito:
+        reasons[0] = "Sausalito: " + reasons[0]
+    elif cow_hollow and fails:
+        reasons[0] = "Cow Hollow: " + reasons[0]
+    return "near", reasons, flags
+
+
+def building_key(address):
+    """'1369 Hyde St near Washington' and '1369 Hyde #4' -> '1369 hyde'."""
+    m = re.match(r"\s*(\d{1,5})(?:-\d+)?\s+([a-z0-9]+)", address.lower())
+    return f"{m.group(1)} {m.group(2)}" if m else ""
+
+
+REPEAT_DAYS = 30
+
+
+def is_repeat(state, tier, reasons, d, price):
+    """True if this place was already pushed lately. Big buildings repost the same
+    units daily under new titles: a match repeats if the building, beds and price are
+    the same; a near-miss if the building, beds and reason are."""
+    b = building_key(d["address"])
+    if not b:
+        return False
+    pushed = state.setdefault("pushed_places", {})
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=REPEAT_DAYS)).isoformat()
+    for k in [k for k, ts in pushed.items() if ts < cutoff]:
+        del pushed[k]
+    key = f"{b}|{d['beds']}|{price if tier == 'match' else 'near ' + '; '.join(reasons)}"
+    if key in pushed:
+        return True
+    pushed[key] = now_iso()
+    return False
+
+
+def evidence(d):
+    """The words behind each verdict, for --dry-run."""
+    out = []
+    for name, keys in (("laundry", IN_UNIT + SHARED_LAUNDRY), ("parking", REAL_PARKING + ["street parking"])):
+        for k in keys:
+            i = d["text"].find(k)
+            if i >= 0:
+                out.append(f"{name}: …{d['text'][max(0, i - 50):i + len(k) + 40]}…")
+    for name, rx in (("rent control", RC_YES_RE), ("built", YEAR_RE), ("furnished", FURNISHED_RE), ("term", SHORT_TERM_RE)):
+        m = rx.search((d["attrs"] + " " + d["body"]).lower())
+        if m:
+            t = (d["attrs"] + " " + d["body"]).lower()
+            out.append(f"{name}: …{t[max(0, m.start() - 60):m.end() + 50]}…")
+    return [f"      {d['address']} pin={d['lat']},{d['lon']}"] + ["      " + o.replace("\n", " ") for o in out[:9]]
+
+
+def push_format(tier, reasons, title, msg):
+    """Title, message, tags and priority, so near-misses never look like matches."""
+    if tier == "near":
+        return f"Near-miss: {title}", f"NEAR-MISS: {'; '.join(reasons)}\n{msg}", ["mag"], 3
+    return title, msg, ["house"], 4
+
+
+def log_tag(tier, reasons):
+    return "+ MATCH" if tier == "match" else f"~ NEAR-MISS ({'; '.join(reasons)})"
 
 
 # ---------------- notifications ----------------
@@ -421,7 +673,11 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test-notify", action="store_true")
     ap.add_argument("--notify-existing", action="store_true")
+    ap.add_argument("--recheck", action="store_true",
+                    help="with --dry-run: judge every current post, even ones already seen")
     args = ap.parse_args()
+    if args.recheck and not args.dry_run:
+        ap.error("--recheck only works with --dry-run (it would re-push old listings)")
 
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic and not args.dry_run:
@@ -469,7 +725,15 @@ def main():
     state["fail_streak"] = 0
     print(f"Found {len(items)} posts on page 1.")
 
-    new = [it for it in items if listing_key(it["url"]) not in state["seen"]]
+    # Sausalito / Marin City sit in Craigslist's North Bay section, so they need
+    # their own search. A failure here never blocks the SF results.
+    m = get(f"{MARIN_BASE}?{urlencode(MARIN_PARAMS)}")
+    marin = parse_search(m.text, m.url) if (m is not None and m.status_code == 200) else []
+    marin = [it for it in marin if is_sausalito(it["hood"], it["title"])]
+    print(f"Found {len(marin)} Sausalito / Marin City posts.")
+    items += marin
+
+    new = [it for it in items if args.recheck or listing_key(it["url"]) not in state["seen"]]
     print(f"{len(new)} new since last run.")
     kept = []
     for it in new:
@@ -477,7 +741,8 @@ def main():
         # Only skip clearly out-of-area labels ("oakland, ca", "mission district").
         # Vague SF labels like "richmond district" go on to the map-pin check.
         vague = any(v in h for v in ("richmond", "pacific", "presidio", "heights"))
-        if h and h not in GENERIC_HOODS and not vague and not any(n in h for n in NEIGHBORHOODS):
+        known = any(n in h for n in NEIGHBORHOODS) and not named_excluded(h)
+        if h and h not in GENERIC_HOODS and not vague and not known and not is_sausalito(h, it["title"]):
             state["seen"][listing_key(it["url"])] = now_iso()
             print(f"  - skip (neighborhood '{h}'): {it['title']}")
         else:
@@ -489,7 +754,7 @@ def main():
             state["seen"][listing_key(it["url"])] = now_iso()
         send(args, topic, "Craigslist watcher is live",
              f"Tracking {len(items)} current posts. You'll get a push when a new one matches "
-             f"(1–2 bd, ≤${TARGET_PRICE:,} target, {MIN_SQFT}+ sq ft, in-unit W/D, parking).",
+             f"(1–2 bd, ≤${TARGET_PRICE:,} target, {MIN_SQFT}+ sq ft, in-unit W/D, rent control, parking).",
              tags=["house"], priority=3)
         if not args.dry_run:
             save_state(state)
@@ -508,8 +773,8 @@ def main():
         if it.get("price") and hi > 1.5 * it["price"]:
             it["copy_of"] = hi
 
-    matches = 0
-    for i, it in enumerate(new[:MAX_DETAIL_FETCHES]):
+    matches = nears = 0
+    for i, it in enumerate(new if args.recheck else new[:MAX_DETAIL_FETCHES]):
         if i:
             time.sleep(random.uniform(1.5, 3.5))
         key = listing_key(it["url"])
@@ -522,12 +787,19 @@ def main():
             print(f"  - gone: {it['title']}")
             continue
 
-        keep, rejected, flags = evaluate(it, d)
-        if not keep:
-            print(f"  - skip ({'; '.join(rejected)}): {it['title']}")
+        d["known_sizes"] = state.get("rsfn", {}).get("sizes", {}).get(building_key(d["address"]))
+        tier, reasons, flags = evaluate(it, d)
+        if args.dry_run and (tier != "reject" or len(reasons) == 1):
+            print("\n".join(evidence(d)))
+        if tier == "reject":
+            print(f"  - skip ({'; '.join(reasons)}): {it['title']}")
+            continue
+        if is_repeat(state, tier, reasons, d, d["price"] or it.get("price")):
+            print(f"  = repeat of a place already sent: {it['title']}")
             continue
 
-        matches += 1
+        matches += tier == "match"
+        nears += tier == "near"
         price = d["price"] or it.get("price")
         bits = [f"${price:,}" if price else "price?",
                 f"{d['beds']} bd" if d["beds"] else None,
@@ -539,12 +811,11 @@ def main():
             msg += f"\n📍 {d['address']}"
         if flags:
             msg += "\n" + "\n".join(f"• {f}" for f in flags)
-        scammy = any("possible scam" in f for f in flags)
-        send(args, topic, it["title"] or d["header"], msg, url=it["url"],
-             tags=["warning"] if scammy else ["house"], priority=3 if scammy else 4)
-        print(f"  + MATCH: {it['title']} | {price or '?'} | {it['url']}")
+        title, msg, tags, prio = push_format(tier, reasons, it["title"] or d["header"], msg)
+        send(args, topic, title, msg, url=it["url"], tags=tags, priority=prio)
+        print(f"  {log_tag(tier, reasons)}: {it['title']} | {price or '?'} | {it['url']}")
 
-    print(f"Done. {matches} match(es) sent.")
+    print(f"Done. {matches} match(es), {nears} near-miss(es) sent.")
     if not args.dry_run:
         save_state(state)
 

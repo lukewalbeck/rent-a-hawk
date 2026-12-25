@@ -9,7 +9,7 @@ on:
         description: "Run mode"
         type: choice
         default: normal
-        options: [normal, test-notify, notify-existing]
+        options: [normal, test-notify, notify-existing, dry-run]
 
 permissions:
   contents: write
@@ -32,6 +32,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # First, so Craigslist reposts of the same units can use its square footage.
+      - name: Check RentSFNow
+        if: inputs.mode != 'test-notify'
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python rsfn_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
+
       - name: Check Craigslist
         continue-on-error: true
         env:
@@ -40,11 +48,12 @@ jobs:
           case "${{ inputs.mode }}" in
             test-notify)     python cl_watch.py --test-notify ;;
             notify-existing) python cl_watch.py --notify-existing ;;
+            dry-run)         python cl_watch.py --dry-run --recheck ;;
             *)               python cl_watch.py ;;
           esac
 
       - name: Check Zillow/Trulia alert emails
-        if: inputs.mode != 'test-notify'
+        if: inputs.mode != 'test-notify' && inputs.mode != 'dry-run'
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -53,21 +62,15 @@ jobs:
         run: |
           if [ "${{ inputs.mode }}" = "notify-existing" ]; then python email_watch.py --notify-existing; else python email_watch.py; fi
 
-      - name: Check RentSFNow
-        if: inputs.mode != 'test-notify'
-        continue-on-error: true
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python rsfn_watch.py
-
       - name: Check landlord sites (AppFolio)
         if: inputs.mode != 'test-notify'
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python appfolio_watch.py
+        run: python appfolio_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
 
       - name: Save seen listings
+        if: inputs.mode != 'dry-run'
         run: |
           git config user.name "rent-a-hawk-bot"
           git config user.email "rent-a-hawk-bot@users.noreply.github.com"
