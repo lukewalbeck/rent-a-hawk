@@ -130,12 +130,17 @@ def main():
     st["fail_streak"], st["alerted"] = 0, False
     print(f"{len(units)} RentSFNow SF units.")
 
+    # Craigslist posts for these same units never give a size, so remember it here
+    # for cl_watch: {url: [building, price, sqft]}.
+    sizes = {k: v for k, v in st.get("unit_sizes", {}).items() if k in {BASE + u["url"] for u in units}}
+
     sent = 0
     for u in units:
         url = BASE + u["url"]
         beds, price = summary(u)
         key = f"{price}"
-        if st["seen"].get(url) == key and not args.recheck:
+        judged = st["seen"].get(url) == key and not args.recheck
+        if judged and url in sizes:
             continue
         st["seen"][url] = key          # new unit or a price change
         if first_run:
@@ -146,12 +151,19 @@ def main():
             continue
         d = unit_details(url)
         if d is None:
-            del st["seen"][url]        # retry next run
+            if not judged:
+                del st["seen"][url]    # retry next run
+            continue
+        sizes[url] = [cw.building_key(u["post_title"]), price, d["sqft"]]
+        if judged:                     # only needed its size
             continue
         d = facts(u, beds, price, d)
         tier, reasons, flags = cw.evaluate({}, d)
         if tier == "reject":
             print(f"  - {u['post_title']}: {', '.join(reasons)}")
+            continue
+        if cw.is_repeat(state, tier, reasons, d, price):
+            print(f"  = repeat of a place already sent: {u['post_title']}")
             continue
         size = f"{d['sqft']} sq ft" if d["sqft"] else "size unstated"
         msg = (f"${price:,} · {beds} bd · {size} · {u.get('neightborhood')}\n"
@@ -161,6 +173,16 @@ def main():
         title, msg, tags, prio = cw.push_format(tier, reasons, u["post_title"], msg)
         cw.send(args, topic, title, msg, url, tags=tags, priority=prio)
         sent += 1
+
+    by_building = {}
+    for bldg, price, sqft in sizes.values():
+        if bldg and sqft:
+            by_building.setdefault(bldg, []).append([price, sqft])
+    st["unit_sizes"], st["sizes"] = sizes, by_building
+    if args.recheck:                   # hand the sizes to a cl_watch dry run
+        clean = cw.load_state()
+        clean.setdefault("rsfn", {"seen": {}})["sizes"] = by_building
+        cw.save_state(clean)
 
     if first_run:
         print("First run: seeded current units without notifying.")

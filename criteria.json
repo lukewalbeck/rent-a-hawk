@@ -83,7 +83,8 @@
       "jones": 1100,
       "taylor": 1000,
       "mason": 900,
-      "powell": 800
+      "powell": 800,
+      "stockton": 700
     }
   },
   "_nob_hill": "North of California St only. Decided from the street address first, then the map pin; unclear = near-miss to confirm.",

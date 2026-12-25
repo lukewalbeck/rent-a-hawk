@@ -167,6 +167,9 @@ def main():
             if tier == "reject":
                 print(f"  - skip ({'; '.join(reasons)}): {label}")
                 continue
+            if cw.is_repeat(state, tier, reasons, d, d["price"]):
+                print(f"  = repeat of a place already sent: {label}")
+                continue
             if d["zip"] in ZIP_SPANS_OTHER_AREAS and d["lat"] is None:
                 flags.append(f"ZIP {d['zip']} also covers areas you skipped; check the block")
             bits = [f"${d['price']:,}" if d["price"] else "price?",

@@ -24,7 +24,7 @@ import random
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode, urljoin
 
@@ -81,7 +81,8 @@ SESSION.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
 IN_UNIT = ["w/d in unit", "washer/dryer in unit", "washer & dryer in unit",
            "washer and dryer in unit", "in-unit laundry", "in unit laundry",
            "laundry in unit", "in-unit washer", "in unit washer",
-           "washer/dryer in the unit", "in-unit w/d", "in unit w/d"]
+           "washer/dryer in the unit", "in-unit w/d", "in unit w/d", "w+d in unit",
+           "in-home washer", "in home washer"]
 SHARED_LAUNDRY = ["laundry on site", "laundry on-site", "on-site laundry", "onsite laundry", "laundry onsite",
                   "laundry in bldg", "laundry in building", "shared laundry",
                   "coin laundry", "coin-op", "coin op", "laundry room"]
@@ -318,11 +319,15 @@ NOB = CRITERIA["nob_hill"]
 STREET_NO_RE = re.compile(
     r"\b(\d{1,5})(?:\s*-\s*\d{1,5})?[a-z]?\s+(sacramento|clay|washington|jackson|pacific|broadway"
     r"|pine|bush|sutter|post|geary|" + "|".join(NOB["first_number_north_of_california"]) + r")\b")
+# Block numbers from Van Ness east; higher ones are in Pacific Heights.
+CROSS_STREET_MAX = 1700
+CALIFORNIA_RE = re.compile(r"\b(\d{3,4})\s+california\b")
+LEASED_RE = re.compile(r"\b(?:leased|rented|no longer available|off[ -]market)\b")
 SOUTH_STREETS = {"pine", "bush", "sutter", "post", "geary"}
 
 
 def nob_hill_side(where, lat=None, lon=None):
-    """'north' or 'south' of California St, or None if it can't be told.
+    """'north' or 'south' of California St, 'on' its south side, or None if unknown.
     Uses the street address first (more exact than a Craigslist pin), then the pin."""
     m = STREET_NO_RE.search(where.lower())
     if m:
@@ -330,8 +335,13 @@ def nob_hill_side(where, lat=None, lon=None):
         first_north = NOB["first_number_north_of_california"].get(street)
         if first_north is not None:
             return "north" if num >= first_north else "south"
-        return "south" if street in SOUTH_STREETS else "north"
-    if lat is not None:
+        if num < CROSS_STREET_MAX:
+            return "south" if street in SOUTH_STREETS else "north"
+    m = CALIFORNIA_RE.search(where.lower())
+    if m and int(m.group(1)) < CROSS_STREET_MAX:
+        return "north" if int(m.group(1)) % 2 == 0 else "on"   # odd numbers = south side
+    # Pins south of ~Market are Craigslist's default "San Francisco" pin, not a location.
+    if lat is not None and lat > 37.780:
         (la1, lo1), (la2, lo2) = NOB["california_st_line"]
         edge = la1 + (lon - lo1) * (la2 - la1) / (lo2 - lo1)
         if abs(lat - edge) > 0.0004:      # ~45 m; closer than that a pin can't settle it
@@ -401,11 +411,13 @@ def evaluate(item, d):
         else:
             hard.append(f"neighborhood '{hood}'")
 
-        on_nob_pin = lat is not None and lon > -122.4222 and lat < 37.797
+        on_nob_pin = lat is not None and 37.780 < lat < 37.797 and -122.4222 < lon < -122.404
         if "nob hill" in f"{hood} {title}" or on_nob_pin or d.get("zip") == "94109":
             side = nob_hill_side(where, lat, lon)
             if side == "south":
                 hard.append("Nob Hill south of California St")
+            elif side == "on":
+                open_.append("on California St itself (south side)")
             elif side is None:
                 if "nob hill" in f"{hood} {title}":
                     open_.append("Nob Hill: confirm it's north of California St")
@@ -419,6 +431,8 @@ def evaluate(item, d):
             cow_hollow = "cow hollow" in f"{title} {body_low[:400]}" or hood == "cow hollow"
     if EXCLUDE_STREET_RE.search(where):
         hard.append("on Van Ness")
+    if LEASED_RE.search(title):
+        hard.append("already leased")
 
     # ---- Beds and size
     if re.search(r"\b(junior|jr\.?)\s*(1|one)", title) or "studio" in title:
@@ -432,10 +446,18 @@ def evaluate(item, d):
             hard.append(f"needs {min_beds}+ bd, none listed")
     elif beds < min_beds or beds > max(CRITERIA["beds"]):
         hard.append(f"{beds} bd")
-    if d["sqft"] is None:
+    sqft, src = d["sqft"], ""
+    if sqft is None and d.get("known_sizes"):     # the landlord's site lists this building
+        same = [z for p, z in d["known_sizes"] if p == price]
+        if same:
+            sqft, src = max(same), " per RentSFNow"
+        else:
+            flags.append("RentSFNow lists " + "/".join(str(z) for z in sorted({z for _, z in d["known_sizes"]}))
+                         + " sq ft units in this building")
+    if sqft is None:
         flags.append("size unstated")
-    elif d["sqft"] < MIN_SQFT or (d["sqft"] == MIN_SQFT and (beds or 1) <= 1):
-        fails.append(f"{d['sqft']} sq ft")
+    elif sqft < MIN_SQFT or (sqft == MIN_SQFT and (beds or 1) <= 1):
+        fails.append(f"{sqft} sq ft{src}")
 
     # ---- Price
     cap = SAUS["max_price"] if sausalito else MAX_PRICE
@@ -537,6 +559,49 @@ def evaluate(item, d):
     elif cow_hollow and fails:
         reasons[0] = "Cow Hollow: " + reasons[0]
     return "near", reasons, flags
+
+
+def building_key(address):
+    """'1369 Hyde St near Washington' and '1369 Hyde #4' -> '1369 hyde'."""
+    m = re.match(r"\s*(\d{1,5})(?:-\d+)?\s+([a-z0-9]+)", address.lower())
+    return f"{m.group(1)} {m.group(2)}" if m else ""
+
+
+REPEAT_DAYS = 30
+
+
+def is_repeat(state, tier, reasons, d, price):
+    """True if this place was already pushed lately. Big buildings repost the same
+    units daily under new titles: a match repeats if the building, beds and price are
+    the same; a near-miss if the building, beds and reason are."""
+    b = building_key(d["address"])
+    if not b:
+        return False
+    pushed = state.setdefault("pushed_places", {})
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=REPEAT_DAYS)).isoformat()
+    for k in [k for k, ts in pushed.items() if ts < cutoff]:
+        del pushed[k]
+    key = f"{b}|{d['beds']}|{price if tier == 'match' else 'near ' + '; '.join(reasons)}"
+    if key in pushed:
+        return True
+    pushed[key] = now_iso()
+    return False
+
+
+def evidence(d):
+    """The words behind each verdict, for --dry-run."""
+    out = []
+    for name, keys in (("laundry", IN_UNIT + SHARED_LAUNDRY), ("parking", REAL_PARKING + ["street parking"])):
+        for k in keys:
+            i = d["text"].find(k)
+            if i >= 0:
+                out.append(f"{name}: …{d['text'][max(0, i - 50):i + len(k) + 40]}…")
+    for name, rx in (("rent control", RC_YES_RE), ("built", YEAR_RE), ("furnished", FURNISHED_RE), ("term", SHORT_TERM_RE)):
+        m = rx.search((d["attrs"] + " " + d["body"]).lower())
+        if m:
+            t = (d["attrs"] + " " + d["body"]).lower()
+            out.append(f"{name}: …{t[max(0, m.start() - 60):m.end() + 50]}…")
+    return [f"      {d['address']} pin={d['lat']},{d['lon']}"] + ["      " + o.replace("\n", " ") for o in out[:9]]
 
 
 def push_format(tier, reasons, title, msg):
@@ -711,9 +776,15 @@ def main():
             print(f"  - gone: {it['title']}")
             continue
 
+        d["known_sizes"] = state.get("rsfn", {}).get("sizes", {}).get(building_key(d["address"]))
         tier, reasons, flags = evaluate(it, d)
+        if args.dry_run and (tier != "reject" or len(reasons) == 1):
+            print("\n".join(evidence(d)))
         if tier == "reject":
             print(f"  - skip ({'; '.join(reasons)}): {it['title']}")
+            continue
+        if is_repeat(state, tier, reasons, d, d["price"] or it.get("price")):
+            print(f"  = repeat of a place already sent: {it['title']}")
             continue
 
         matches += tier == "match"

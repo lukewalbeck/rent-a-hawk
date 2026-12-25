@@ -32,6 +32,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # First, so Craigslist reposts of the same units can use its square footage.
+      - name: Check RentSFNow
+        if: inputs.mode != 'test-notify'
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python rsfn_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
+
       - name: Check Craigslist
         continue-on-error: true
         env:
@@ -53,13 +61,6 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: |
           if [ "${{ inputs.mode }}" = "notify-existing" ]; then python email_watch.py --notify-existing; else python email_watch.py; fi
-
-      - name: Check RentSFNow
-        if: inputs.mode != 'test-notify'
-        continue-on-error: true
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python rsfn_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
 
       - name: Check landlord sites (AppFolio)
         if: inputs.mode != 'test-notify'
