@@ -304,6 +304,14 @@ SHORT_TERM_RE = re.compile(r"(?<!no )(?<!not )\b(?:corporate (?:housing|rental|l
                            r"|vacation rental)\b(?!\s*(?:not|are not|is not|prohibited))")
 
 
+# "garage parking not available, street parking only" is a no, not a yes.
+NO_PARKING_RE = re.compile(
+    r"(?:(?:garage|off-street|on-site|onsite)\s+)?(?:parking|garage)(?:\s+(?:space|spot)s?)?\s+(?:is\s+|are\s+)?"
+    r"(?:not (?:available|included|provided|offered)|unavailable)"
+    r"|\b(?:no|without)\s+(?:garage|off-street|on-site|onsite|dedicated|assigned)?\s*(?:parking|garage)\b(?!\s*fee)"
+    r"|\bstreet parking only\b")
+
+
 def furnished_or_short_term(text):
     if FURNISHED_RE.search(text) and not UNFURNISHED_RE.search(text):
         return "furnished"
@@ -487,9 +495,12 @@ def evaluate(item, d):
             open_.append("rent control unconfirmed")
 
     # ---- Parking (real parking is a must-have)
-    has_parking = any(k in text for k in REAL_PARKING)
-    if not has_parking and ("street parking" in text or "no parking" in text):
-        fails.append("street parking only")
+    ptext, ruled_out = NO_PARKING_RE.subn(" ", text)
+    has_parking = any(k in ptext for k in REAL_PARKING)
+    if not has_parking and (ruled_out or "street parking" in text):
+        fails.append("no real parking")
+    elif ruled_out and not any(k in ptext for k in REAL_PARKING if k != "garage"):
+        flags.append("ticked 'no parking' but mentions a garage; ask")
     elif not has_parking:
         flags.append("parking unclear")
     if re.search(r"parking[^.\n]{0,60}\$\s?\d{2,3}\b", text) or \
