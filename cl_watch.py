@@ -298,7 +298,7 @@ def rent_control(text, attrs=""):
 
 FURNISHED_RE = re.compile(
     r"(?<!un)(?<!un-)(?<!not )(?<!virtually )\bfurnished\b"
-    r"(?!\s+(?:lobby|roof|rooftop|patio|deck|courtyard|garden|common|lounge|model|with a (?:fridge|refrigerator)))")
+    r"(?!\s+(?:appliances?|kitchens?|lobby|roof|rooftop|patio|deck|courtyard|garden|common|lounge|model|with a (?:fridge|refrigerator)))")
 UNFURNISHED_RE = re.compile(r"\bun-?furnished\b|\bnot furnished\b")
 SHORT_TERM_RE = re.compile(r"(?<!no )(?<!not )\b(?:corporate (?:housing|rental|lease)|short[\s-]*term (?:rental|lease|stay|housing|furnished)s?"
                            r"|vacation rental)\b(?!\s*(?:not|are not|is not|prohibited))")
