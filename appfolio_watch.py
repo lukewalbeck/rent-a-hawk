@@ -33,23 +33,24 @@ SITES = {
     "thehousingguild": "The Housing Guild",
 }
 
-# ZIP -> neighborhood label fed to cl_watch.evaluate. 94115 and 94109 also cover
-# areas you didn't pick (Western Addition, Nob Hill, Tenderloin), so those get a flag.
+# ZIP -> neighborhood label fed to cl_watch.evaluate. Some ZIPs also cover areas you
+# didn't pick (Western Addition, Tenderloin, Laurel Heights), so those get a flag.
 ZIP_HOOD = {
     "94123": "marina / cow hollow",
-    "94118": "inner richmond / laurel hts / presidio hts",
-    "94133": "north beach / telegraph hill / russian hill",
+    "94118": "inner richmond / presidio hts",
+    "94133": "north beach / telegraph hill / russian hill / fisherman's wharf",
     "94115": "pacific heights",
-    "94109": "russian hill",
+    "94109": "russian hill",      # and Nob Hill: evaluate() checks the side of California St
+    "94965": "sausalito / marin city",
 }
-ZIP_SPANS_OTHER_AREAS = {"94115", "94109"}
+ZIP_SPANS_OTHER_AREAS = {"94115", "94109", "94118"}
 
 UUID_RE = re.compile(r"/listings/detail/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})")
 ZIP_RE = re.compile(r"\b(94\d{3})(?:-\d{4})?\b")
 SQFT_LABEL_RE = re.compile(r"square\s*feet\s*:?\s*([\d,]{3,6})", re.I)
 SQFT_RE = re.compile(r"(?<![\d,$.])([\d,]{3,6})\s*(?:sq\.?\s?ft|sqft|square feet|sf)\b", re.I)
 BEDS_RE = re.compile(r"(?<![\d,$.])(\d{1,2})\s*(?:bd|beds?|br)\b", re.I)
-ADDR_RE = re.compile(r"\d{1,5}[^,]{2,60},\s*San Francisco,?\s*(?:CA)?\s*94\d{3}(?:-\d{4})?", re.I)
+ADDR_RE = re.compile(r"\d{1,5}[^,]{2,60},\s*(?:San Francisco|Sausalito|Marin City),?\s*(?:CA)?\s*94\d{3}(?:-\d{4})?", re.I)
 COORD_RE = re.compile(r'"?lat(?:itude)?"?\s*[:=]\s*"?(3[78]\.\d+)"?\s*,\s*"?(?:lng|lon|longitude)"?\s*[:=]\s*"?(-12[23]\.\d+)')
 
 
@@ -120,7 +121,11 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--notify-existing", action="store_true",
                     help="judge current listings on a site's first run instead of seeding silently")
+    ap.add_argument("--recheck", action="store_true",
+                    help="with --dry-run: judge every current listing, even ones already seen")
     args = ap.parse_args()
+    if args.recheck and not args.dry_run:
+        ap.error("--recheck only works with --dry-run")
     topic = os.environ.get("NTFY_TOPIC", "").strip()
 
     state = cw.load_state()
@@ -149,7 +154,7 @@ def main():
         for uid, d in listings:
             detail = f"https://{site}.appfolio.com/listings/detail/{uid}"
             key = str(d["price"])
-            if s["seen"].get(uid) == key:
+            if s["seen"].get(uid) == key and not args.recheck:
                 continue
             s["seen"][uid] = key          # new listing or a price change
             label = d["header"] or d["address"] or uid
@@ -157,16 +162,10 @@ def main():
                 if args.dry_run:
                     print(f"  (seed) {label} | {d['price']} | {d['beds']} bd | {d['sqft']} | {d['hood']}")
                 continue
-            if d["beds"] is not None and d["beds"] not in cw.CRITERIA["beds"]:
-                print(f"  - skip ({d['beds']} bd): {label}")
-                continue
-            if d["price"] and d["price"] > cw.CRITERIA["max_price"]:
-                print(f"  - skip (${d['price']:,}): {label}")
-                continue
-            keep, rejected, flags = cw.evaluate({"title": d["header"], "hood": d["hood"],
-                                                 "price": d["price"]}, d)
-            if not keep:
-                print(f"  - skip ({'; '.join(rejected)}): {label}")
+            tier, reasons, flags = cw.evaluate({"title": d["header"], "hood": d["hood"],
+                                                "price": d["price"]}, d)
+            if tier == "reject":
+                print(f"  - skip ({'; '.join(reasons)}): {label}")
                 continue
             if d["zip"] in ZIP_SPANS_OTHER_AREAS and d["lat"] is None:
                 flags.append(f"ZIP {d['zip']} also covers areas you skipped; check the block")
@@ -179,8 +178,9 @@ def main():
             if flags:
                 msg += "\n" + "\n".join(f"• {f}" for f in flags)
             msg += f"\n{name} (landlord's own site)"
-            print(f"  + MATCH: {label} | {d['price'] or '?'} | {detail}")
-            cw.send(args, topic, label, msg, url=detail, tags=["house"])
+            print(f"  {cw.log_tag(tier, reasons)}: {label} | {d['price'] or '?'} | {detail}")
+            title, msg, tags, prio = cw.push_format(tier, reasons, label, msg)
+            cw.send(args, topic, title, msg, url=detail, tags=tags, priority=prio)
             sent += 1
         if first_run:
             print(f"  First run for {name}: seeded {len(listings)} listings without notifying.")
@@ -188,7 +188,7 @@ def main():
 
     if not args.dry_run:
         cw.save_state(state)
-    print(f"Done. {sent} AppFolio match(es) sent.")
+    print(f"Done. {sent} AppFolio listing(s) sent.")
 
 
 if __name__ == "__main__":

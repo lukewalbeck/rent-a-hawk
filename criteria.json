@@ -1,13 +1,21 @@
 {
-  "_about": "Single source of truth for what counts as a match. Read by cl_watch.py, email_watch.py and Claude's hourly check. Edit here, not in the scripts.",
+  "_about": "Single source of truth for what counts as a match, shared by the watcher scripts (cl_watch, email_watch, rsfn_watch, appfolio_watch), Claude's hourly check and 3x-daily report, and Muse's twice-daily checks. Edit here, not in the scripts or prompts. Last synced Dec 25, 2026.",
+  "_tiers": "MATCH = meets every must-have. NEAR-MISS = pushed with a label saying why. Anything else is rejected. Near-misses: (a) rent control unconfirmed; (b) in-unit laundry not stated either way; (c) shared laundry when nothing else fails; (d) Nob Hill where the side of California St is unclear; (e) the Cow Hollow exception below.",
   "beds": [
     1,
     2
   ],
   "max_price": 5800,
   "target_price": 5500,
-  "min_sqft": 750,
+  "min_sqft": 700,
+  "_min_sqft": "1BRs must be OVER 700 sq ft when a size is listed; 2BRs 700+. No size listed = passes, flagged 'size unstated'. Studios and junior 1BRs are out.",
   "neighborhoods": [
+    "north beach",
+    "telegraph hill",
+    "fisherman's wharf",
+    "fishermans wharf",
+    "russian hill",
+    "nob hill",
     "marina",
     "cow hollow",
     "pacific heights",
@@ -16,85 +24,71 @@
     "lower pac",
     "presidio heights",
     "presidio hts",
-    "laurel heights",
-    "laurel hts",
-    "lake st",
-    "jordan park",
-    "inner richmond",
-    "russian hill",
-    "north beach",
-    "telegraph hill"
+    "inner richmond"
   ],
+  "_neighborhoods": "Nob Hill counts only NORTH of California St (see nob_hill). Sausalito / Marin City have their own rules (see sausalito).",
   "area_boxes": [
     [
       37.785,
       37.809,
-      -122.452,
+      -122.4465,
       -122.4225
     ],
     [
-      37.796,
+      37.793,
       37.809,
+      -122.449,
+      -122.4465
+    ],
+    [
+      37.796,
+      37.8095,
       -122.4225,
       -122.402
     ],
     [
-      37.772,
+      37.7905,
+      37.797,
+      -122.4225,
+      -122.4085
+    ],
+    [
+      37.7868,
       37.792,
-      -122.478,
-      -122.443
+      -122.459,
+      -122.4465
+    ],
+    [
+      37.773,
+      37.7848,
+      -122.4725,
+      -122.4585
     ]
   ],
-  "must_have": [
-    "real parking (garage, off-street, assigned; extra fee OK)",
-    "in-unit washer/dryer — EXCEPT a rent-controlled unit with laundry in the building is acceptable (tag it 'near-miss: shared laundry')"
-  ],
-  "nice_to_have": [
-    "dishwasher",
-    "rent control (pre-1979 building)"
-  ],
-  "scam_price_floor": {
-    "0": 2200,
-    "1": 2800,
-    "2": 3600
+  "_area_boxes": "Map-pin boxes [lat_min, lat_max, lon_min, lon_max]: Pac Hts/Cow Hollow/Marina; Marina & Cow Hollow west edge; Russian Hill/North Beach/Telegraph Hill/Fisherman's Wharf; Nob Hill (then checked against the California St line); Presidio Heights (north of California); Inner Richmond (Arguello to Funston, south of California, so Lake St is out).",
+  "nob_hill": {
+    "california_st_line": [
+      [
+        37.79055,
+        -122.42235
+      ],
+      [
+        37.792,
+        -122.4094
+      ]
+    ],
+    "first_number_north_of_california": {
+      "hyde": 1100,
+      "leavenworth": 1100,
+      "jones": 1100,
+      "taylor": 1000,
+      "mason": 900,
+      "powell": 800
+    }
   },
-  "below_market_flag": {
-    "0": 3000,
-    "1": 3800,
-    "2": 4600
-  },
-  "dealbreakers": [
-    "No Presidio Residences / Baker Beach / inner-Presidio housing (Nov 16): too hard to commute to 525 Market. Presidio HEIGHTS (the neighborhood south of the park) is still fine."
-  ],
-  "notes": [
-    "Already reviewed & passed (Nov 15): 3150 Franklin #03 (Veritas, $5,495 + $400 parking, shared laundry). Don't push it again under any address/title.",
-    "Dropped by 3120 Franklin, 1880 Steiner, 3322 Buchanan (Magnolia Place). Don't push or report them again.",
-    "SCAM (Nov 21): 1166 Green St 2BR $5,170 on Zumper -> leasehub.app page -> fake 'owner' emailing from a Gmail address. Never push it or anything from those names."
-  ],
-  "reject_phrases": [
-    "3150 franklin",
-    "presidio residences",
-    "baker beach",
-    "pershing dr",
-    "stilwell r",
-    "brooks st",
-    "baker ct",
-    "3120 franklin",
-    "1880 steiner",
-    "3322 buchanan",
-    "magnolia place",
-    "1166 green",
-    "vanguardprivateproperty",
-    "leasehub.app",
-    "barnwell"
-  ],
-  "_reject_phrases": "Exact phrases (lowercase). A post containing any is rejected by the scripts and by Claude.",
-  "_dealbreakers": "Plain-English rules for Claude to judge (e.g. 'no units on Geary or Lombard'). Scripts can't check these; Claude's hourly check and report do.",
-  "shared_laundry_ok_if_rent_controlled": true,
-  "_shared_laundry_ok_if_rent_controlled": "(Nov 15) would consider shared/in-building laundry if the unit is rent-controlled (SF Rent Ordinance / built before mid-1979). Push these, tagged near-miss.",
-  "_area_boxes": "Map-pin boxes [lat_min, lat_max, lon_min, lon_max]: Marina/Cow Hollow/Pac Hts (west of Van Ness); Russian Hill/North Beach/Telegraph Hill (north of Broadway, so Nob Hill is out); Inner Richmond/Laurel Hts/Presidio Hts.",
+  "_nob_hill": "North of California St only. Decided from the street address first, then the map pin; unclear = near-miss to confirm.",
   "exclude_neighborhoods": [
-    "nob hill",
+    "lower nob hill",
     "lower nob",
     "tenderloin",
     "polk gulch",
@@ -113,9 +107,112 @@
     "nopa",
     "baker beach",
     "sea cliff",
-    "seacliff"
+    "seacliff",
+    "mission",
+    "laurel heights",
+    "laurel hts",
+    "jordan park",
+    "lake st",
+    "lake street"
   ],
-  "_exclude_neighborhoods": "(Nov 15) Craigslist was pushing Lower Nob Hill. Reject posts whose neighborhood label or title names one of these, unless it also names a target neighborhood.",
-  "one_br_needs_sqft": true,
-  "_one_br_needs_sqft": "(Nov 15) too many small places. 1BRs must state 750+ sq ft; junior 1BRs and studios are out. 2BRs with no size listed still pass."
+  "_exclude_neighborhoods": "Reject posts whose neighborhood label or title names one of these, unless it also names a target neighborhood ('Lower Nob Hill' doesn't count as naming Nob Hill).",
+  "exclude_streets": [
+    "van ness"
+  ],
+  "_exclude_streets": "Any address ON these streets is rejected, whatever the neighborhood.",
+  "ambiguous_labels": [
+    "laurel hts / presidio",
+    "richmond / seacliff"
+  ],
+  "_ambiguous_labels": "Craigslist labels that lump a target area with an excluded one. The map pin or the post's text decides.",
+  "cow_hollow": {
+    "max_price": 6200,
+    "box": [
+      37.7945,
+      37.8003,
+      -122.4485,
+      -122.4245
+    ]
+  },
+  "_cow_hollow": "Exception: a Cow Hollow place failing exactly ONE criterion (price up to $6,200, size, laundry, parking or rent control) is a near-miss labelled with that criterion.",
+  "sausalito": {
+    "names": [
+      "sausalito",
+      "marin city",
+      "94965"
+    ],
+    "min_beds": 2,
+    "max_price": 5800,
+    "rent_control_required": false
+  },
+  "_sausalito": "Sausalito / Marin City (94965): 2BR minimum, in-unit W/D, parking, unfurnished, no rent-control requirement. Near-misses are labelled as Sausalito.",
+  "building_rules": [
+    {
+      "match": [
+        "1890 clay",
+        "clay park tower"
+      ],
+      "min_beds": 2
+    }
+  ],
+  "_building_rules": "Clay Park Tower: 2BR units only.",
+  "must_have": [
+    "in-unit washer/dryer",
+    "rent control in SF: the listing says so, or it's a multi-unit building built before June 1979 and not a condo or single-family home",
+    "real parking (garage, off-street, assigned; extra fee OK)",
+    "unfurnished, normal long-term lease (no furnished, corporate or short-term)"
+  ],
+  "nice_to_have": [
+    "dishwasher"
+  ],
+  "scam_price_floor": {
+    "0": 2200,
+    "1": 2800,
+    "2": 3600
+  },
+  "below_market_flag": {
+    "0": 3000,
+    "1": 3800,
+    "2": 4600
+  },
+  "dealbreakers": [
+    "No Presidio Residences / Baker Beach / inner-Presidio housing (Nov 16): too hard to commute to 525 Market. Presidio HEIGHTS (the neighborhood south of the park) is still fine."
+  ],
+  "notes": [
+    "Already reviewed & passed (Nov 15): 3150 Franklin #03 (Veritas, $5,495 + $400 parking, shared laundry). Don't push it again under any address/title.",
+    "Dropped (Nov 17): 3120 Franklin, 1880 Steiner, 3322 Buchanan (Magnolia Place). Don't push or report them again.",
+    "SCAM (Nov 21): 1166 Green St 2BR $5,170 on Zumper -> leasehub.app page -> fake 'owner' emailing from a Gmail address. Never push it or anything from those names.",
+    "Scams: 3035 Baker (Dec 24), 2101 Beach, 851 Lombard; 73 Valparaiso is a likely scam.",
+    "Walked away Dec 22: 5-65 Rodeo / Sausalito Towers. Don't resurface.",
+    "1059 Union: shared laundry, likely not rent-controlled.",
+    "Previously rejected: 1234 Jones, 899 Pine. 1234 Jones is actually north of California St, so it's blocked by address."
+  ],
+  "reject_phrases": [
+    "3150 franklin",
+    "presidio residences",
+    "baker beach",
+    "pershing dr",
+    "stilwell r",
+    "brooks st",
+    "baker ct",
+    "3120 franklin",
+    "1880 steiner",
+    "3322 buchanan",
+    "magnolia place",
+    "1166 green",
+    "vanguardprivateproperty",
+    "leasehub.app",
+    "barnwell",
+    "3035 baker",
+    "2101 beach",
+    "851 lombard",
+    "73 valparaiso",
+    "5-65 rodeo",
+    "sausalito towers",
+    "1059 union",
+    "1234 jones",
+    "899 pine"
+  ],
+  "_reject_phrases": "Exact phrases (lowercase). A post containing any is rejected by the scripts and by Claude.",
+  "_dealbreakers": "Plain-English rules for Claude to judge (e.g. 'no units on Geary or Lombard'). Scripts can't check these; Claude's hourly check and report do."
 }

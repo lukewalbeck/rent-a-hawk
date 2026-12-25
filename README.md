@@ -1,14 +1,39 @@
 # rent-a-hawk 🦅
 
-Watches SF rental listings like a hawk. Starting with Craigslist; Trulia/Zillow email alerts coming later.
+Watches SF and Sausalito rental listings like a hawk: Craigslist, RentSFNow, landlords' AppFolio
+pages, and Zillow/Trulia/Apartments.com/Zumper/Redfin alert emails.
+
+## What counts as a match
+
+`criteria.json` is the single source of truth, shared by all the watcher scripts, Claude's
+scheduled checks and Muse's twice-daily checks.
+
+**Must-haves**
+- **Where:** North Beach, Telegraph Hill, Fisherman's Wharf, Russian Hill, Nob Hill **north of
+  California St only**, Marina, Cow Hollow, Pacific Heights, Presidio Heights, Inner Richmond.
+  Nothing on Van Ness Ave.
+- 1–2 bd, ≤ $5,800 ($5,500 target), 700+ sq ft (1BRs must be *over* 700). No size listed passes,
+  flagged "size unstated".
+- In-unit washer/dryer.
+- Rent-controlled: the listing says so, or it's a multi-unit building from before June 1979
+  that isn't a condo or single-family home.
+- Real parking (not street-only; a fee is OK). Unfurnished, no corporate or short-term lets.
+- **Sausalito / Marin City:** 2 bd minimum, same price cap, laundry and parking; rent control not needed.
+- **Clay Park Tower (1890 Clay):** 2 bd only.
+
+**Near-misses** are pushed at lower priority, titled "Near-miss: …" with the reason first:
+- rent control unconfirmed, or in-unit laundry not stated
+- shared laundry, if nothing else fails
+- Nob Hill when the side of California St is unclear
+- Cow Hollow places failing exactly one criterion (including price, up to $6,200)
 
 ## Zillow / Trulia / Apartments.com alerts (email_watch.py)
 
 Your saved searches on those sites email you instantly. Each run, rent-a-hawk reads new
 alert emails over Gmail IMAP (**read-only** — it never marks mail read, moves or deletes
-anything), pulls out each listing, drops ones over budget / under 750 sq ft / wrong bed
-count / shared laundry / no parking, de-dupes the same place across sites, and pushes the
-rest to ntfy with a link straight to the listing.
+anything), pulls out each listing, drops clear misses, and de-dupes the same place across
+sites. The rest are logged, and Claude's hourly check opens and verifies each one before
+pushing it (set `PUSH_FROM_EMAIL = True` to push straight from the email instead).
 
 Setup: add repo secrets `GMAIL_USER` (your Gmail address) and `GMAIL_APP_PASSWORD`
 (create one at https://myaccount.google.com/apppasswords — needs 2-Step Verification).
@@ -16,15 +41,13 @@ The first run records alerts already in your inbox without pushing them.
 
 ## Craigslist watcher
 
-Checks Craigslist every 20 minutes (6am–11pm Pacific), opens every **new** post, and
-pushes the ones that pass your must-haves to your phone. Free: GitHub Actions + ntfy.
-
-**Must-haves (reject if they fail):** Marina / Cow Hollow / Pac Heights / Presidio Heights /
-Laurel Heights / Inner Richmond / Russian Hill / North Beach / Telegraph Hill · 1–2 bd ·
-≤ $5,800 · 750+ sq ft (when listed) · in-unit W/D (not shared) · real parking (not street-only). Laundry and parking are read from each post's text, not Craigslist checkboxes.
+Checks Craigslist every 15 minutes (6am–11pm Pacific), opens every **new** post, and
+pushes matches and near-misses to your phone. Free: GitHub Actions + ntfy. It runs two
+searches: San Francisco, and Sausalito / Marin City. Laundry, parking and rent control are
+read from each post's text, not Craigslist's checkboxes.
 
 **Flags in the notification:** over $5,500 target · parking may cost extra · no dishwasher
-mentioned · rent-controlled ✅ · sq ft / laundry / parking unclear · ⚠️ possible scam
+mentioned · rent-controlled ✅ · size unstated · parking unclear · ⚠️ possible scam
 (short description, no address, very low price, "wire money / out of town" language).
 
 ## Setup (about 10 minutes, from a computer)
@@ -50,8 +73,9 @@ mentioned · rent-controlled ✅ · sq ft / laundry / parking unclear · ⚠️ 
 
 ## Tweaking
 
-Edit the block at the top of `cl_watch.py`: `max_price`, `TARGET_PRICE`, `MIN_SQFT`,
-`NEIGHBORHOODS`. Commit and push — the next run uses the new settings.
+Edit `criteria.json`, commit and push; the next run uses the new settings. Keys starting with
+`_` explain the rule next to them. To preview a change without sending anything, run the
+workflow with mode `dry-run`: it re-judges every current listing and prints the verdicts.
 
 ## Cost / limits
 
@@ -76,5 +100,6 @@ crontab -e
 
 ```bash
 python cl_watch.py --dry-run          # print what it would send; doesn't save
+python cl_watch.py --dry-run --recheck  # re-judge every current post, seen or not
 python cl_watch.py --test-notify      # one test push (needs NTFY_TOPIC)
 ```
