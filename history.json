@@ -1719,6 +1719,35 @@
    "sqft": null,
    "unit": ""
   },
+  "111 lyell|?2bd": {
+   "address": "111 lyell",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:vRnjFRdMC3pfKa2BTcqgiv": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1550
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-single-family/vRnjFRdMC3pfKa2BTcqgiv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1115 stockton|?bd": {
    "address": "1115 stockton",
    "beds": null,
@@ -8594,6 +8623,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1795 chestnut|?2bd": {
+   "address": "1795 chestnut",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:hMeNgtddmLSsGefQojMfsx": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3150
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-two-bedroom/hMeNgtddmLSsGefQojMfsx"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -26026,6 +26084,35 @@
    "sqft": null,
    "unit": "205"
   },
+  "875 vermont|?1bd": {
+   "address": "875 vermont",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:p1jqGnD5mtNQwEYoWnybuR": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     850
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-potrero-hill/p1jqGnD5mtNQwEYoWnybuR"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "875 vermont|?bd": {
    "address": "875 vermont",
    "beds": null,
@@ -26559,6 +26646,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "950 franklin|?1bd": {
+   "address": "950 franklin",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:dSAj1WgNcDQ2idopv23ReY": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-pet-friendly-apartments/dSAj1WgNcDQ2idopv23ReY"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
