@@ -386,6 +386,36 @@
    "sqft": null,
    "unit": ""
   },
+  "1000 green|?2bd": {
+   "address": "1000 green",
+   "beds": 2,
+   "first_seen": "2026-12-25",
+   "hood": "russian hill",
+   "last_seen": "2026-12-25",
+   "listed_dates": [
+    "2026-12-25"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://hotpads.com/1000-green-san-francisco-ca-94133-249xmy0/pad"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": null,
+   "unit": "",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-25",
+     "detail": "Greystar whole-building listing: four 2BR floorplans 1,112-1,750 sq ft, parking $475/mo extra, rent 'Call', laundry type unstated ($2-2.50 laundry fee suggests shared). Built 1954. Needs a call to settle rent and laundry; rent must be under ~$5,325 to fit cap with parking.",
+     "outcome": "unknown",
+     "source": "HotPads listing verified 2026-12-25"
+    }
+   ]
+  },
   "1000 green|?bd": {
    "address": "1000 green",
    "beds": null,
@@ -1226,6 +1256,36 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1059 union|?bd": {
+   "address": "1059 union",
+   "beds": 2,
+   "first_seen": "2026-12-25",
+   "hood": "russian hill",
+   "last_seen": "2026-12-25",
+   "listed_dates": [
+    "2026-12-25"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://hotpads.com/1059-union-street-apartments-san-francisco-ca-94133-24fh6a7/pad"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": null,
+   "unit": "",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-25",
+     "detail": "Shared coin-op laundry, rent 'Call', Trinity Management. Assessor-based source says built 1986/16 units, not rent-controlled, contradicting HotPads 1930. Fails laundry; off watchlist. Already in criteria reject_phrases.",
+     "outcome": "fail",
+     "source": "HotPads listing verified 2026-12-25"
+    }
+   ]
   },
   "106 sanchez|?bd": {
    "address": "106 sanchez",
@@ -2178,6 +2238,41 @@
    ],
    "sqft": null,
    "unit": "4"
+  },
+  "1165 francisco|07": {
+   "address": "1165 francisco",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zillow.com/apartments/san-francisco-ca/1165-francisco-street/5Xkbv2/"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": 1188,
+   "unit": "07",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-26",
+     "detail": "Live on Zillow $5,800/mo 2bd/1ba 1,188 sq ft, in-unit W/D, rent-controlled stated, Amore Real Estate, available now. Description body says 'No Parking Available' contradicting off-street parking tag; body beats tag. Fails parking only. Address has prior history of parking implied when unavailable.",
+     "outcome": "near-miss",
+     "source": "Zillow listing verified 2026-12-26"
+    }
+   ]
   },
   "1165 francisco|?bd": {
    "address": "1165 francisco",
@@ -11253,6 +11348,76 @@
    "sqft": null,
    "unit": ""
   },
+  "2140 taylor|0204": {
+   "address": "2140 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-25",
+   "hood": "russian hill",
+   "last_seen": "2026-12-25",
+   "listed_dates": [
+    "2026-12-25"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-25",
+     4584
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://hotpads.com/crystal-tower-apartments-san-francisco-ca-94133-skfw33/pad"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": null,
+   "unit": "0204",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-25",
+     "detail": "Crystal Tower (Greystar) Unit 0204 $4,584/mo available 2027-01-03, shared laundry facilities, garage $375-400/mo extra, sq ft unstated. Fails in-unit laundry.",
+     "outcome": "fail",
+     "source": "HotPads listing verified 2026-12-25"
+    }
+   ]
+  },
+  "2140 taylor|0901": {
+   "address": "2140 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-25",
+   "hood": "russian hill",
+   "last_seen": "2026-12-25",
+   "listed_dates": [
+    "2026-12-25"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-25",
+     5769
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://hotpads.com/crystal-tower-apartments-san-francisco-ca-94133-skfw33/pad"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": null,
+   "unit": "0901",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-25",
+     "detail": "Crystal Tower (Greystar) Unit 0901 $5,769/mo available 2027-01-22, shared laundry, garage $375-400/mo extra (total over cap), sq ft unstated. Fails laundry and total price.",
+     "outcome": "fail",
+     "source": "HotPads listing verified 2026-12-25"
+    }
+   ]
+  },
   "2140 taylor|?bd": {
    "address": "2140 taylor",
    "beds": null,
@@ -12727,6 +12892,36 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2401 chestnut|?1bd": {
+   "address": "2401 chestnut",
+   "beds": 1,
+   "first_seen": "2026-12-25",
+   "hood": "marina",
+   "last_seen": "2026-12-25",
+   "listed_dates": [
+    "2026-12-25"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://hotpads.com/2401-chesnut-san-francisco-ca-94123-249k186/pad"
+   ],
+   "sources": [
+    "muse-verified"
+   ],
+   "sqft": null,
+   "unit": "",
+   "verified_outcomes": [
+    {
+     "date": "2026-12-25",
+     "detail": "Recheck: 1bd/1ba, rent/size/laundry/parking/date all still 'Contact', no photos, updated ~9 days prior, manager phone (628) 444-4317. 1928, 27 units, likely rent-controlled. Luke inquired 2026-12-22, no reply recorded.",
+     "outcome": "unknown",
+     "source": "HotPads listing rechecked 2026-12-25"
+    }
+   ]
   },
   "2401 chestnut|?bd": {
    "address": "2401 chestnut",
