@@ -10329,6 +10329,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2037 castro|?1bd": {
+   "address": "2037 castro",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:sAouVAKcd2ZUG4qXTq7R8q": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1596
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-bedroom-bathroom/sAouVAKcd2ZUG4qXTq7R8q"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2038 divisadero|?bd": {
    "address": "2038 divisadero",
    "beds": null,
@@ -13901,6 +13930,35 @@
    ],
    "sqft": null,
    "unit": "lt222783b"
+  },
+  "2790 pine|?1bd": {
+   "address": "2790 pine",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:88n3XcfCpBESe2QTH1uW4s": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1518
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-pacific-heights-bedroom1/88n3XcfCpBESe2QTH1uW4s"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "28 aladdin|?bd": {
    "address": "28 aladdin",
@@ -23047,7 +23105,8 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:pYEFqopmXryUPiGixNJgY2": "2026-12-26"
+    "craigslist:pYEFqopmXryUPiGixNJgY2": "2026-12-26",
+    "craigslist:q6C4fuo2monLuc7ngMyjgU": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
@@ -23058,7 +23117,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1bedroom1bathroom-nob/pYEFqopmXryUPiGixNJgY2"
+    "https://www.craigslist.org/view/d/san-francisco-1bedroom1bathroom-nob/pYEFqopmXryUPiGixNJgY2",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-1br1ba-apartment/q6C4fuo2monLuc7ngMyjgU"
    ],
    "sources": [
     "craigslist"
