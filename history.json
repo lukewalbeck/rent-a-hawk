@@ -6534,6 +6534,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1547 clay|?1bd": {
+   "address": "1547 clay",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:wuNmCt7itXVkXiK8qgrQYT": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     975
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill/wuNmCt7itXVkXiK8qgrQYT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1547 clay|?bd": {
    "address": "1547 clay",
    "beds": null,
@@ -13297,6 +13326,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "257 san jose|?1bd": {
+   "address": "257 san jose",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:h9iByEUEAPfS3o6rSupSwp": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     970
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fully-remodeled-mission/h9iByEUEAPfS3o6rSupSwp"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
