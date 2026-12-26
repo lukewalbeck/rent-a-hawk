@@ -11648,6 +11648,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2233 north point|?1bd": {
+   "address": "2233 north point",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "marina district",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:81GYeC9byz37NEexWP79Hg": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     910
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-apartment-available-for/81GYeC9byz37NEexWP79Hg"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2240 bryant|49": {
    "address": "2240 bryant",
    "beds": null,
