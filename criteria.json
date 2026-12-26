@@ -186,7 +186,9 @@
     "Scams: 3035 Baker (Dec 24), 2101 Beach, 851 Lombard; 73 Valparaiso is a likely scam.",
     "Walked away Dec 22: 5-65 Rodeo / Sausalito Towers. Don't resurface.",
     "1059 Union: shared laundry, likely not rent-controlled.",
-    "Previously rejected: 1234 Jones, 899 Pine. 1234 Jones is actually north of California St, so it's blocked by address."
+    "Previously rejected: 1234 Jones, 899 Pine. 1234 Jones is actually north of California St, so it's blocked by address.",
+    "SCAM (Dec 25): 1 Mallorca Way Craigslist post claimed 2BR $3,075 with in-unit W/D; Progressive's actual listing is 1bd #302 at $5,075-5,300, street parking only. Never push.",
+    "1165 Francisco #07 (Dec 26): $5,800 2BR 1,188 sq ft in-unit W/D rent-controlled, but body says 'No Parking Available' contradicting the off-street tag. Near-miss, fails parking; body beats tag at this address."
   ],
   "reject_phrases": [
     "3150 franklin",
@@ -212,7 +214,8 @@
     "sausalito towers",
     "1059 union",
     "1234 jones",
-    "899 pine"
+    "899 pine",
+    "1 mallorca"
   ],
   "_reject_phrases": "Exact phrases (lowercase). A post containing any is rejected by the scripts and by Claude.",
   "_dealbreakers": "Plain-English rules for Claude to judge (e.g. 'no units on Geary or Lombard'). Scripts can't check these; Claude's hourly check and report do."
