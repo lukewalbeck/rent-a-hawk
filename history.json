@@ -19407,6 +19407,35 @@
    "sqft": null,
    "unit": ""
   },
+  "5311 ridgeview cir|?1bd": {
+   "address": "5311 ridgeview cir",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:t34EfkGj4nfCKDPtcT9hRa": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/el-sobrante-spacious-with-open-floor/t34EfkGj4nfCKDPtcT9hRa"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "535 leavenworth|?bd": {
    "address": "535 leavenworth",
    "beds": null,
