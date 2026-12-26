@@ -18227,6 +18227,33 @@
    "sqft": null,
    "unit": ""
   },
+  "449 duboce|?1bd": {
+   "address": "449 duboce",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": null,
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/449-Duboce-Ave-94117/apartment/198033475?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTgyNTA5MTBfMTcmbGlscl9zY29yZT0wLjU5NTAwMDAyODYxMDIyOTUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTImcHJvcGVydHlfaWQ9MTk4MDMzNDc1JnJlbnRhbF9pZD1lMDAzZmFmMS02ZWFkLTRjM2MtYTFhOC1jNTM4Zjc2YzVkYWYmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 500,
+   "unit": ""
+  },
   "45 bartlett|?bd": {
    "address": "45 bartlett",
    "beds": null,
@@ -22855,6 +22882,33 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://redfin.com/CA/San-Francisco/721-Geary-St-94109/apartment/1699137"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "723 haight|?0bd": {
+   "address": "723 haight",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": null,
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3232
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/723-Haight-St-94117/unit-A/home/207479903?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTgyNTA5MTBfMTcmbGlscl9zY29yZT0wLjU4NDk5OTk3ODU0MjMyNzkmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTMmcHJvcGVydHlfaWQ9MjA3NDc5OTAzJnJlbnRhbF9pZD1mMGM3NWRlMy0wZmQzLTRmYjYtYTk2MC1kMjcxM2IwN2NhNjgmej0w"
    ],
    "sources": [
     "email"
