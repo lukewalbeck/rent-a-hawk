@@ -10839,6 +10839,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2038 divisadero|?2bd": {
+   "address": "2038 divisadero",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:tQXmAh137afPH7hL8FF9R5": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6040
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-2038-divisadero-15ba-wd/tQXmAh137afPH7hL8FF9R5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2038 divisadero|?bd": {
    "address": "2038 divisadero",
    "beds": null,
@@ -27028,6 +27057,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "875 california|606": {
+   "address": "875 california",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:mBjYp5J6yQcFzPz8LvCTZd": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3284
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-residence-at/mBjYp5J6yQcFzPz8LvCTZd"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "606"
   },
   "875 la playa|381": {
    "address": "875 la playa",
