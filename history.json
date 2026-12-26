@@ -20440,7 +20440,8 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:6NSpiTciSC5Hwc5ShR5hzj": "2026-12-26"
+    "craigslist:6NSpiTciSC5Hwc5ShR5hzj": "2026-12-26",
+    "craigslist:nrJk7QBJmjMiXv59QXhQ69": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
@@ -20451,7 +20452,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-recently-remodeled-great/6NSpiTciSC5Hwc5ShR5hzj"
+    "https://www.craigslist.org/view/d/san-francisco-recently-remodeled-great/6NSpiTciSC5Hwc5ShR5hzj",
+    "https://www.craigslist.org/view/d/san-francisco-recently-remodeled-great/nrJk7QBJmjMiXv59QXhQ69"
    ],
    "sources": [
     "craigslist"
