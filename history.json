@@ -1,5 +1,36 @@
 {
- "backfill": {},
+ "backfill": {
+  "https://www.redfin.com/CA/San-Francisco/1150-Union-St-94109/home/968784": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  },
+  "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  },
+  "https://www.redfin.com/CA/San-Francisco/1890-Clay-St-94109/home/1506947": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  },
+  "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  },
+  "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  },
+  "https://www.redfin.com/CA/San-Francisco/Broadway-Crown-Towers-Apartments/apartment/563470": {
+   "checked": "2026-12-26",
+   "events": 0,
+   "status": "HTTP 405"
+  }
+ },
  "seeded_from_seen": "2026-12-26",
  "units": {
   "096 lower pacific heights|?bd": {
@@ -850,14 +881,23 @@
   },
   "1035 sutter|6": {
    "address": "1035 sutter",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1035-sutter-6": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 3295,
    "source_urls": [
@@ -890,6 +930,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1036 polk|408a": {
+   "address": "1036 polk",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "downtown",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1030-polk-408a": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3095
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/1030-polk-408a"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "408a"
   },
   "1039 scott|1039a": {
    "address": "1039 scott",
@@ -1866,6 +1935,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1145 rhode island|?2bd": {
+   "address": "1145 rhode island",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94107",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:ggproperties:27c6b367-6f5c-4d60-8f4d-dcca375c6597": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://ggproperties.appfolio.com/listings/detail/27c6b367-6f5c-4d60-8f4d-dcca375c6597"
+   ],
+   "sources": [
+    "appfolio:ggproperties"
+   ],
+   "sqft": 850,
+   "unit": ""
+  },
   "115 haight|14": {
    "address": "115 haight",
    "beds": null,
@@ -2394,14 +2492,23 @@
   },
   "1201 pine|7": {
    "address": "1201 pine",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1201-pine-7": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 3995,
    "source_urls": [
@@ -2777,14 +2884,23 @@
   },
   "1234 jones|1": {
    "address": "1234 jones",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1234-jones-1": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4795,
    "source_urls": [
@@ -2842,14 +2958,23 @@
   },
   "1240 hayes|10": {
    "address": "1240 hayes",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "alamo square",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1240-hayes-10": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4795,
    "source_urls": [
@@ -3422,14 +3547,23 @@
   },
   "1320 lombard|404": {
    "address": "1320 lombard",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1320-lombard-404": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6095
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 6095,
    "source_urls": [
@@ -3487,21 +3621,30 @@
   },
   "1332 california|10": {
    "address": "1332 california",
-   "beds": null,
+   "beds": 1,
    "first_seen": "2026-12-21",
-   "hood": null,
-   "last_seen": "2026-12-21",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-21"
    ],
-   "live_on": {},
+   "live_on": {
+    "appfolio:thehousingguild:b9f1a85f-f46d-431f-8a6b-dcd32599b98d": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3550
+    ]
+   ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://redfin.com/CA/San-Francisco/1332-California-St-94109/unit-10/home/206860947"
+    "https://redfin.com/CA/San-Francisco/1332-California-St-94109/unit-10/home/206860947",
+    "https://thehousingguild.appfolio.com/listings/detail/b9f1a85f-f46d-431f-8a6b-dcd32599b98d"
    ],
    "sources": [
+    "appfolio:thehousingguild",
     "email"
    ],
    "sqft": null,
@@ -3617,14 +3760,23 @@
   },
   "1340 lombard|304": {
    "address": "1340 lombard",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-304": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4995,
    "source_urls": [
@@ -3936,14 +4088,23 @@
   },
   "1369 hyde|31": {
    "address": "1369 hyde",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-31": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     7295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 7295,
    "source_urls": [
@@ -3957,14 +4118,23 @@
   },
   "1369 hyde|4": {
    "address": "1369 hyde",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-4": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5295,
    "source_urls": [
@@ -4022,14 +4192,23 @@
   },
   "1369 hyde|b": {
    "address": "1369 hyde",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-b": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4295,
    "source_urls": [
@@ -4086,14 +4265,23 @@
   },
   "1395 union|8": {
    "address": "1395 union",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1395-union-8": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     7495
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 7495,
    "source_urls": [
@@ -4640,14 +4828,23 @@
   },
   "1424 valencia|7": {
    "address": "1424 valencia",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "mission",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1424-valencia-7": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2995,
    "source_urls": [
@@ -5071,14 +5268,23 @@
   },
   "1469 pine|4": {
    "address": "1469 pine",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-4": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1595
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 1595,
    "source_urls": [
@@ -5113,14 +5319,23 @@
   },
   "1469 pine|6": {
    "address": "1469 pine",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-6": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 1795,
    "source_urls": [
@@ -5199,14 +5414,23 @@
   },
   "1474 sacramento|107": {
    "address": "1474 sacramento",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-107": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4445
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4445,
    "source_urls": [
@@ -5220,14 +5444,23 @@
   },
   "1474 sacramento|208": {
    "address": "1474 sacramento",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-208": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4495
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4495,
    "source_urls": [
@@ -5241,14 +5474,23 @@
   },
   "1474 sacramento|403": {
    "address": "1474 sacramento",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-403": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4845
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4845,
    "source_urls": [
@@ -5262,14 +5504,23 @@
   },
   "1474 sacramento|408": {
    "address": "1474 sacramento",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-408": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4795,
    "source_urls": [
@@ -6097,6 +6348,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1555 innes|?bd": {
+   "address": "1555 innes",
+   "beds": null,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94124",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:b085657b-0fd9-4844-a585-0c5e9d64b834": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/b085657b-0fd9-4844-a585-0c5e9d64b834"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
    ],
    "sqft": null,
    "unit": ""
@@ -7156,14 +7436,23 @@
   },
   "1700 bush|12": {
    "address": "1700 bush",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "lower pacific heights",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1700-bush-12": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4795,
    "source_urls": [
@@ -7349,14 +7638,23 @@
   },
   "1720 golden gate|1": {
    "address": "1720 golden gate",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nopa",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1720-golden-gate-1": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4295,
    "source_urls": [
@@ -7714,6 +8012,35 @@
    ],
    "sqft": null,
    "unit": "01"
+  },
+  "1750 golden gate|1": {
+   "address": "1750 golden gate",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nopa",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1750-golden-gate-01": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/1750-golden-gate-01"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "1"
   },
   "1750 golden gate|14": {
    "address": "1750 golden gate",
@@ -8380,6 +8707,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1821 irving|?bd": {
+   "address": "1821 irving",
+   "beds": null,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94122",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:7277d648-f313-4875-85c1-4b7f747b186e": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/7277d648-f313-4875-85c1-4b7f747b186e"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": 928,
    "unit": ""
   },
   "1825 mission|?bd": {
@@ -9898,6 +10254,35 @@
    "sqft": null,
    "unit": ""
   },
+  "207 gough|53": {
+   "address": "207 gough",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94102",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://chandlerproperties.appfolio.com/listings/detail/0cc239ad-4b08-4f5c-940c-3777b1222ec6"
+   ],
+   "sources": [
+    "appfolio:chandlerproperties"
+   ],
+   "sqft": null,
+   "unit": "53"
+  },
   "2079 market|?bd": {
    "address": "2079 market",
    "beds": null,
@@ -9986,6 +10371,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2111 26th st|101": {
+   "address": "2111 26th st",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94107",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5395
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://chandlerproperties.appfolio.com/listings/detail/6cf5af90-22c6-492b-b476-f97a35ae9a76"
+   ],
+   "sources": [
+    "appfolio:chandlerproperties"
+   ],
+   "sqft": 1800,
+   "unit": "101"
+  },
   "2111 26th st|?bd": {
    "address": "2111 26th st",
    "beds": null,
@@ -10029,16 +10443,54 @@
    "sqft": null,
    "unit": "2112"
   },
+  "2112 mason|2116": {
+   "address": "2112 mason",
+   "beds": 3,
+   "first_seen": "2026-12-26",
+   "hood": "north beach",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2112-mason-2112": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     11500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/2112-mason-2112"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "2116"
+  },
   "2120 clement|11": {
    "address": "2120 clement",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "outer richmond",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-11": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5295,
    "source_urls": [
@@ -10052,14 +10504,23 @@
   },
   "2120 clement|7": {
    "address": "2120 clement",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "outer richmond",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-7": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4295,
    "source_urls": [
@@ -10117,14 +10578,23 @@
   },
   "2128 van ness|105": {
    "address": "2128 van ness",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2128-van-ness-105": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5095
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5095,
    "source_urls": [
@@ -11255,14 +11725,23 @@
   },
   "2355 leavenworth|101": {
    "address": "2355 leavenworth",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2355-leavenworth-101": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4095
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4095,
    "source_urls": [
@@ -11276,14 +11755,23 @@
   },
   "2355 leavenworth|606": {
    "address": "2355 leavenworth",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2355-leavenworth-606": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 6995,
    "source_urls": [
@@ -11839,14 +12327,23 @@
   },
   "2459 larkin|1": {
    "address": "2459 larkin",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2459-larkin-1": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5195
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5195,
    "source_urls": [
@@ -11946,14 +12443,23 @@
   },
   "25 capra|201": {
    "address": "25 capra",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "marina",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/25-capra-201": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5595
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5595,
    "source_urls": [
@@ -12033,14 +12539,23 @@
   },
   "250 fell|24": {
    "address": "250 fell",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "hayes valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/250-fell-24": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4745
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4745,
    "source_urls": [
@@ -12587,14 +13102,23 @@
   },
   "2619 mission|29": {
    "address": "2619 mission",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "mission",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2619-mission-29": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2895
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2895,
    "source_urls": [
@@ -13962,14 +14486,23 @@
   },
   "305 oak|5": {
    "address": "305 oak",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "hayes valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/305-oak-5": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 3995,
    "source_urls": [
@@ -14756,14 +15289,23 @@
   },
   "3201 23rd st|302": {
    "address": "3201 23rd st",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "mission",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3201-23rd-street-302": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4695
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4695,
    "source_urls": [
@@ -14862,14 +15404,23 @@
   },
   "324 larkin|43": {
    "address": "324 larkin",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "tenderloin",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/324-larkin-43": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2795,
    "source_urls": [
@@ -15072,6 +15623,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "3280 mission|4": {
+   "address": "3280 mission",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94110",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": null,
+   "unit": "4"
   },
   "33 8th st|?bd": {
    "address": "33 8th st",
@@ -15401,21 +15981,30 @@
   },
   "340 baker|8": {
    "address": "340 baker",
-   "beds": null,
+   "beds": 2,
    "first_seen": "2026-12-07",
-   "hood": null,
-   "last_seen": "2026-12-07",
+   "hood": "zip 94117",
+   "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-07"
    ],
-   "live_on": {},
+   "live_on": {
+    "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6495
+    ]
+   ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://redfin.com/CA/San-Francisco/340-Baker-St-94117/unit-8/home/207262164"
+    "https://redfin.com/CA/San-Francisco/340-Baker-St-94117/unit-8/home/207262164",
+    "https://chandlerproperties.appfolio.com/listings/detail/ec14e649-439d-40e0-bb18-9f9306998758"
    ],
    "sources": [
+    "appfolio:chandlerproperties",
     "email"
    ],
    "sqft": null,
@@ -15487,24 +16076,33 @@
   },
   "340 ritch|5": {
    "address": "340 ritch",
-   "beds": null,
+   "beds": 1,
    "first_seen": "2026-12-08",
-   "hood": null,
-   "last_seen": "2026-12-08",
+   "hood": "zip 94107",
+   "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-08"
    ],
-   "live_on": {},
+   "live_on": {
+    "appfolio:thehousingguild:0246f589-b959-4a82-a21e-b7f3190ef70d": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5500
+    ]
+   ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://redfin.com/CA/San-Francisco/340-Ritch-St-94107/unit-5/home/12396287"
+    "https://redfin.com/CA/San-Francisco/340-Ritch-St-94107/unit-5/home/12396287",
+    "https://thehousingguild.appfolio.com/listings/detail/0246f589-b959-4a82-a21e-b7f3190ef70d"
    ],
    "sources": [
+    "appfolio:thehousingguild",
     "email"
    ],
-   "sqft": null,
+   "sqft": 942,
    "unit": "5"
   },
   "340 ritch|?bd": {
@@ -16387,14 +16985,23 @@
   },
   "3735 anza|7": {
    "address": "3735 anza",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 9,
+   "first_seen": "2026-12-26",
+   "hood": "outer richmond",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3735-anza-7": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     15950
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 15950,
    "source_urls": [
@@ -16584,14 +17191,23 @@
   },
   "390 liberty|1": {
    "address": "390 liberty",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "mission dolores",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/390-liberty-1": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6845
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 6845,
    "source_urls": [
@@ -16846,14 +17462,23 @@
   },
   "409 laguna|2b": {
    "address": "409 laguna",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "hayes valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/409-laguna-2b": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5495
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5495,
    "source_urls": [
@@ -17333,6 +17958,35 @@
    "sqft": null,
    "unit": ""
   },
+  "43 mccoppin|43": {
+   "address": "43 mccoppin",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94103",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://chandlerproperties.appfolio.com/listings/detail/e8b24d56-e21d-496c-80e0-4de922af6ae1"
+   ],
+   "sources": [
+    "appfolio:chandlerproperties"
+   ],
+   "sqft": null,
+   "unit": "43"
+  },
   "430 baker|14": {
    "address": "430 baker",
    "beds": null,
@@ -17738,6 +18392,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "464 linden|?1bd": {
+   "address": "464 linden",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "hayes valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/464-linden": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/464-linden"
+   ],
+   "sources": [
+    "rentsfnow"
    ],
    "sqft": null,
    "unit": ""
@@ -18427,6 +19110,35 @@
    "sqft": null,
    "unit": "5035"
   },
+  "5035 geary|?1bd": {
+   "address": "5035 geary",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "inner richmond / presidio hts",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:009cbcc3-01a5-4da0-9ce9-64debf659a0a": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/009cbcc3-01a5-4da0-9ce9-64debf659a0a"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "5035 geary|?bd": {
    "address": "5035 geary",
    "beds": null,
@@ -18556,6 +19268,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "52 varennes|52": {
+   "address": "52 varennes",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "north beach",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/52-56-varennes-52": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/52-56-varennes-52"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": 850,
+   "unit": "52"
   },
   "520 buchanan|?bd": {
    "address": "520 buchanan",
@@ -19374,14 +20115,23 @@
   },
   "561 41st ave|2": {
    "address": "561 41st ave",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "outer richmond",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/561-41st-avenue-2": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4495
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4495,
    "source_urls": [
@@ -20296,6 +21046,35 @@
    "sqft": null,
    "unit": ""
   },
+  "620 a spruce|?1bd": {
+   "address": "620 a spruce",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94080",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:ae02e239-8236-495c-a63a-7d16096b25d9": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/ae02e239-8236-495c-a63a-7d16096b25d9"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "622 shrader|2": {
    "address": "622 shrader",
    "beds": null,
@@ -20382,6 +21161,35 @@
    "sqft": null,
    "unit": ""
   },
+  "625 scott|205": {
+   "address": "625 scott",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94117",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://chandlerproperties.appfolio.com/listings/detail/2790ba00-91fb-422d-87d6-10b0742c528c"
+   ],
+   "sources": [
+    "appfolio:chandlerproperties"
+   ],
+   "sqft": null,
+   "unit": "205"
+  },
   "626 powell|?bd": {
    "address": "626 powell",
    "beds": null,
@@ -20449,14 +21257,23 @@
   },
   "635 ellis|103": {
    "address": "635 ellis",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "tenderloin",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/635-ellis-103": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 1995,
    "source_urls": [
@@ -20617,6 +21434,35 @@
    "sqft": null,
    "unit": "08"
   },
+  "642 alvarado|1": {
+   "address": "642 alvarado",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-01": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/642-alvarado-01"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "1"
+  },
   "642 alvarado|101": {
    "address": "642 alvarado",
    "beds": null,
@@ -20640,14 +21486,23 @@
   },
   "642 alvarado|2": {
    "address": "642 alvarado",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-2": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5995
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5995,
    "source_urls": [
@@ -20661,14 +21516,23 @@
   },
   "642 alvarado|3": {
    "address": "642 alvarado",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-3": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6195
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 6195,
    "source_urls": [
@@ -20682,14 +21546,23 @@
   },
   "642 alvarado|4": {
    "address": "642 alvarado",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-4": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5395
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5395,
    "source_urls": [
@@ -20703,14 +21576,23 @@
   },
   "642 alvarado|5": {
    "address": "642 alvarado",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-5": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5395
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5395,
    "source_urls": [
@@ -20743,16 +21625,83 @@
    "sqft": null,
    "unit": "6"
   },
+  "642 alvarado|7": {
+   "address": "642 alvarado",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-07": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/642-alvarado-07"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "7"
+  },
+  "642 alvarado|8": {
+   "address": "642 alvarado",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-08": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/642-alvarado-08"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "8"
+  },
   "642 alvarado|9": {
    "address": "642 alvarado",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "noe valley",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-9": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5795
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 5795,
    "source_urls": [
@@ -20874,14 +21823,23 @@
   },
   "650 ellis|29": {
    "address": "650 ellis",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "tenderloin",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/650-ellis-29": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2295,
    "source_urls": [
@@ -20982,14 +21940,23 @@
   },
   "655 powell|208": {
    "address": "655 powell",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/655-powell-208": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3395
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 3395,
    "source_urls": [
@@ -21879,14 +22846,23 @@
   },
   "735 taylor|105": {
    "address": "735 taylor",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-105": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2495
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2495,
    "source_urls": [
@@ -21921,14 +22897,23 @@
   },
   "735 taylor|3": {
    "address": "735 taylor",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-3": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2595
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2595,
    "source_urls": [
@@ -22000,6 +22985,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "735 waller|?0bd": {
+   "address": "735 waller",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94117",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:1894be15-4c8c-40d0-99fe-1a1044b6ae9c": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2985
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/1894be15-4c8c-40d0-99fe-1a1044b6ae9c"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
    ],
    "sqft": null,
    "unit": ""
@@ -22264,6 +23278,35 @@
    "sqft": null,
    "unit": ""
   },
+  "750 van ness|1304": {
+   "address": "750 van ness",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "zip 94102",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:2d649992-3766-45c4-b54a-62b7ae1eaaff": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/2d649992-3766-45c4-b54a-62b7ae1eaaff"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": 1075,
+   "unit": "1304"
+  },
   "751 spruce|?bd": {
    "address": "751 spruce",
    "beds": null,
@@ -22331,14 +23374,23 @@
   },
   "755 bush|305": {
    "address": "755 bush",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/755-bush-305": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4095
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 4095,
    "source_urls": [
@@ -22700,14 +23752,23 @@
   },
   "795 pine|34": {
    "address": "795 pine",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/795-pine-34": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6095
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 6095,
    "source_urls": [
@@ -22937,6 +23998,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "800 lyon|806": {
+   "address": "800 lyon",
+   "beds": 3,
+   "first_seen": "2026-12-26",
+   "hood": "nopa",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/806-lyon": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     6495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/806-lyon"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "806"
   },
   "801 bush|?bd": {
    "address": "801 bush",
@@ -23217,14 +24307,23 @@
   },
   "816 geary|33": {
    "address": "816 geary",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "downtown",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/816-geary-33": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2295
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 2295,
    "source_urls": [
@@ -23812,6 +24911,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": "22"
+  },
+  "845 o'farrell|22": {
+   "address": "845 o'farrell",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:chandlerproperties:e77bd778-0533-4339-abe5-4154e95e5a97": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1925
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://chandlerproperties.appfolio.com/listings/detail/e77bd778-0533-4339-abe5-4154e95e5a97"
+   ],
+   "sources": [
+    "appfolio:chandlerproperties"
    ],
    "sqft": null,
    "unit": "22"
@@ -24682,6 +25810,35 @@
    "sqft": null,
    "unit": ""
   },
+  "965 geary|41": {
+   "address": "965 geary",
+   "beds": 0,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:e7394726-f74d-46b6-a4e0-464cdf22ecc2": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2050
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/e7394726-f74d-46b6-a4e0-464cdf22ecc2"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": 540,
+   "unit": "41"
+  },
   "969 bush downtown|?bd": {
    "address": "969 bush downtown",
    "beds": null,
@@ -25074,41 +26231,13 @@
   }
  },
  "unresolved_ids": {
-  "009cbcc3-01a5-4da0-9ce9-64debf659a0a": {
-   "price": "2795",
-   "source": "appfolio:thehousingguild"
-  },
-  "0246f589-b959-4a82-a21e-b7f3190ef70d": {
-   "price": "5500",
-   "source": "appfolio:thehousingguild"
-  },
-  "0cc239ad-4b08-4f5c-940c-3777b1222ec6": {
-   "price": "3500",
-   "source": "appfolio:chandlerproperties"
-  },
-  "1894be15-4c8c-40d0-99fe-1a1044b6ae9c": {
-   "price": "2985",
-   "source": "appfolio:thehousingguild"
-  },
   "21bddf86-8c97-4ee3-9b8e-dca3fdf44620": {
    "price": "5150",
    "source": "appfolio:thehousingguild"
   },
-  "2790ba00-91fb-422d-87d6-10b0742c528c": {
-   "price": "3495",
-   "source": "appfolio:chandlerproperties"
-  },
-  "27c6b367-6f5c-4d60-8f4d-dcca375c6597": {
-   "price": "5500",
-   "source": "appfolio:ggproperties"
-  },
   "2c55671a-59a4-45e8-a039-2ed2b854c6c4": {
    "price": "4195",
    "source": "appfolio:chandlerproperties"
-  },
-  "2d649992-3766-45c4-b54a-62b7ae1eaaff": {
-   "price": "5695",
-   "source": "appfolio:thehousingguild"
   },
   "3096ea0b-44f8-48ea-9b14-fbf9c3d06d94": {
    "price": "4795",
@@ -25138,25 +26267,13 @@
    "price": "3095",
    "source": "appfolio:chandlerproperties"
   },
-  "6cf5af90-22c6-492b-b476-f97a35ae9a76": {
-   "price": "5395",
-   "source": "appfolio:chandlerproperties"
-  },
   "7087a479-8d1b-41a5-99ad-610b975a21ae": {
    "price": "6495",
-   "source": "appfolio:thehousingguild"
-  },
-  "7277d648-f313-4875-85c1-4b7f747b186e": {
-   "price": "3600",
    "source": "appfolio:thehousingguild"
   },
   "7751b95d-450c-4f1e-b3e0-d2e27081ef0e": {
    "price": "3100",
    "source": "appfolio:chandlerproperties"
-  },
-  "79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b": {
-   "price": "4750",
-   "source": "appfolio:thehousingguild"
   },
   "85204d13-5632-47e7-bb00-5bd388be5d87": {
    "price": "3495",
@@ -25174,21 +26291,9 @@
    "price": "3295",
    "source": "appfolio:chandlerproperties"
   },
-  "ae02e239-8236-495c-a63a-7d16096b25d9": {
-   "price": "2750",
-   "source": "appfolio:thehousingguild"
-  },
-  "b085657b-0fd9-4844-a585-0c5e9d64b834": {
-   "price": "795",
-   "source": "appfolio:thehousingguild"
-  },
   "b8b0912d-afc6-416c-9dac-3012ab4266f1": {
    "price": "3995",
    "source": "appfolio:chandlerproperties"
-  },
-  "b9f1a85f-f46d-431f-8a6b-dcd32599b98d": {
-   "price": "3550",
-   "source": "appfolio:thehousingguild"
   },
   "c3d41ad6-c9d1-4414-9c23-97acca991e0c": {
    "price": "3500",
@@ -25208,22 +26313,6 @@
   },
   "e6f4a2e0-a3fc-4f40-9c91-51002d51d88e": {
    "price": "3895",
-   "source": "appfolio:chandlerproperties"
-  },
-  "e7394726-f74d-46b6-a4e0-464cdf22ecc2": {
-   "price": "2050",
-   "source": "appfolio:thehousingguild"
-  },
-  "e77bd778-0533-4339-abe5-4154e95e5a97": {
-   "price": "1925",
-   "source": "appfolio:chandlerproperties"
-  },
-  "e8b24d56-e21d-496c-80e0-4de922af6ae1": {
-   "price": "3695",
-   "source": "appfolio:chandlerproperties"
-  },
-  "ec14e649-439d-40e0-bb18-9f9306998758": {
-   "price": "6495",
    "source": "appfolio:chandlerproperties"
   },
   "edc713d4-d54d-476b-aeaa-1ed720c2b149": {

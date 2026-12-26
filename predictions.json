@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T00:00:20+00:00",
+ "generated_at": "2026-12-26T00:02:11+00:00",
  "horizon_days": 60,
  "caveat": "Scores rank what to check first; they are not probabilities. Rented dates are inferred from listings disappearing, 12-month leases are assumed, and rent-controlled tenants often stay well past month 12.",
  "predictions": [
@@ -391,6 +391,23 @@
  "listed_now": [
   {
    "address": "3101 Laguna St",
+   "unit": "205B",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "beds": 2,
+   "rent": 6995,
+   "listed": "2026-11-28",
+   "confirmed_live": false,
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,995 is over $5,800"
+   ],
+   "sources": [
+    "https://www.zillow.com/homedetails/3101-Laguna-St-205B-San-Francisco-CA-94123/466830340_zpid/"
+   ]
+  },
+  {
+   "address": "3101 Laguna St",
    "unit": null,
    "building": "3101 Laguna",
    "tier": "A",
@@ -405,23 +422,6 @@
    ],
    "sources": [
     "https://redfin.com/CA/San-Francisco/3101-Laguna-St-94123/apartment/562270"
-   ]
-  },
-  {
-   "address": "3101 Laguna St",
-   "unit": "205B",
-   "building": "3101 Laguna",
-   "tier": "A",
-   "beds": 2,
-   "rent": 6995,
-   "listed": "2026-11-28",
-   "confirmed_live": false,
-   "fit": "reject",
-   "fit_reasons": [
-    "$6,995 is over $5,800"
-   ],
-   "sources": [
-    "https://www.zillow.com/homedetails/3101-Laguna-St-205B-San-Francisco-CA-94123/466830340_zpid/"
    ]
   }
  ],
