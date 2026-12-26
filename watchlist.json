@@ -1,0 +1,430 @@
+{
+ "_about": "Buildings predict.py follows. tier_a is ranked for turnover; tier_b is watched for price drops only. 'events' are dated facts looked up by hand on Dec 25, 2026, each with its source; 'approx' marks a date read from a page's age or a move-in date rather than a listing record. Building facts come from public listings and may be out of date.",
+ "researched": "2026-12-25",
+ "tier_a": [
+  {
+   "name": "Clay Park Tower",
+   "address": "1890 Clay St",
+   "hood": "pacific heights",
+   "units": 76,
+   "built": 1962,
+   "laundry": "in-unit",
+   "parking": true,
+   "manager_url": "https://www.greystar.com/clay-park-tower-san-francisco-ca/p_20669",
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1890-Clay-St-94109/home/1506947"
+   ],
+   "note": "No dated history found for any 2BR.",
+   "events": []
+  },
+  {
+   "name": "1515 Greenwich",
+   "address": "1515 Greenwich St",
+   "hood": "cow hollow",
+   "units": 35,
+   "built": 1906,
+   "laundry": "shared",
+   "parking": true,
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+   ],
+   "note": "Every dated listing is a studio-priced unit ($2,195-$2,995), and the listings describe a shared laundry room.",
+   "events": [
+    {
+     "unit": "",
+     "beds": 0,
+     "events": [
+      {
+       "date": "2023-08-02",
+       "event": "listed",
+       "price": 2995,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2023-08-13",
+       "event": "removed",
+       "price": 2995,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2023-12-07",
+       "event": "listed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2023-12-15",
+       "event": "removed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-01-31",
+       "event": "listed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-02-05",
+       "event": "removed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-03-13",
+       "event": "listed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-03-18",
+       "event": "removed",
+       "price": 2295,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-03-30",
+       "event": "listed",
+       "price": 2195,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2024-04-07",
+       "event": "removed",
+       "price": 2195,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2025-01-14",
+       "event": "listed",
+       "price": 2395,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2025-01-17",
+       "event": "removed",
+       "price": 2395,
+       "url": "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166"
+      },
+      {
+       "date": "2026-02-01",
+       "event": "listed",
+       "price": 2895,
+       "url": "https://www.rentler.com/places-for-rent/ca/san-francisco/1515-greenwich-st/12246769",
+       "approx": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1150 Union",
+   "address": "1150 Union St",
+   "hood": "russian hill",
+   "units": 51,
+   "built": 1930,
+   "laundry": "shared",
+   "parking": true,
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1150-Union-St-94109/home/968784"
+   ],
+   "note": "Listings describe free laundry on site, not in the unit.",
+   "events": [
+    {
+     "unit": "901",
+     "beds": 1,
+     "events": [
+      {
+       "date": "2025-05-27",
+       "event": "listed",
+       "price": 5150,
+       "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-new-remodeled-9th-fl-apt/7853508940.html",
+       "approx": true,
+       "sqft": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nob Hill Tower",
+   "address": "1221 Jones St",
+   "hood": "nob hill",
+   "laundry": "in-unit",
+   "parking": true,
+   "backfill_urls": [],
+   "note": "Recent asks were well over the cap: about $6,900 for a 1BR and $8,625 for a 2BR.",
+   "events": [
+    {
+     "unit": "08g",
+     "beds": 1,
+     "events": [
+      {
+       "date": "2026-07-22",
+       "event": "listed",
+       "price": 6908,
+       "url": "https://www.apartments.com/nob-hill-tower-san-francisco-ca/kwtkhp9/",
+       "approx": true,
+       "sqft": 900
+      }
+     ]
+    },
+    {
+     "unit": "",
+     "beds": 2,
+     "events": [
+      {
+       "date": "2026-10-06",
+       "event": "listed",
+       "price": 8625,
+       "url": "https://www.apartments.com/1221-jones-st-san-francisco-ca/9dv9dq6/",
+       "approx": true,
+       "sqft": 1250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Broadway Crown Towers",
+   "address": "1770 Broadway",
+   "hood": "pacific heights",
+   "units": 36,
+   "built": 1925,
+   "built_approx": true,
+   "rent_controlled": true,
+   "laundry": "varies",
+   "parking": true,
+   "manager_url": "https://www.copelandparkproperties.com/1770-broadway/",
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/Broadway-Crown-Towers-Apartments/apartment/563470"
+   ],
+   "note": "Studios and 1BRs only. Central laundry, though some remodeled units advertise their own W/D. #405 (studio, $4,795) was listed on Dec 24, 2026.",
+   "events": []
+  },
+  {
+   "name": "1890 Broadway",
+   "address": "1890 Broadway",
+   "hood": "pacific heights",
+   "units": 43,
+   "built": 1938,
+   "laundry": "varies",
+   "parking": true,
+   "backfill_urls": [],
+   "note": "Managed by Epp Properties, which keeps a waiting list: worth joining. The remodeled 2BR had its own W/D.",
+   "events": [
+    {
+     "unit": "",
+     "beds": 2,
+     "laundry": "in-unit",
+     "events": [
+      {
+       "date": "2026-03-01",
+       "event": "listed",
+       "price": 6475,
+       "url": "https://www.trulia.com/building/1890-broadway-street-1890-broadway-san-francisco-ca-94109-1011242536",
+       "approx": true,
+       "sqft": 1560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "1435 Clement",
+   "address": "1435 Clement St",
+   "hood": "inner richmond",
+   "backfill_urls": [],
+   "note": "No listing history found. It sits near 15th Ave, west of the Inner Richmond box in criteria.json, so live listings there may be rejected as Central Richmond.",
+   "events": []
+  },
+  {
+   "name": "434-440 Lombard",
+   "address": "434-440 Lombard St",
+   "hood": "telegraph hill",
+   "units": 12,
+   "built": 1911,
+   "laundry": "varies",
+   "parking": true,
+   "backfill_urls": [],
+   "note": "A 2BR at 440 was advertised at $4,195 with in-unit W/D and $300 parking, but the page gives no date.",
+   "events": []
+  },
+  {
+   "name": "3101 Laguna",
+   "address": "3101 Laguna St",
+   "hood": "cow hollow",
+   "units": 14,
+   "built": 1964,
+   "laundry": "varies",
+   "parking": true,
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+   ],
+   "note": "Remodeled 2BRs have in-unit W/D; older units use coin-op.",
+   "events": [
+    {
+     "unit": "204",
+     "beds": 2,
+     "laundry": "in-unit",
+     "events": [
+      {
+       "date": "2025-04-01",
+       "event": "listed",
+       "price": 4795,
+       "url": "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+      },
+      {
+       "date": "2025-04-02",
+       "event": "price",
+       "price": 4995,
+       "url": "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+      },
+      {
+       "date": "2025-04-07",
+       "event": "removed",
+       "price": 4995,
+       "url": "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+      }
+     ]
+    },
+    {
+     "unit": "202",
+     "beds": 1,
+     "laundry": "shared",
+     "events": [
+      {
+       "date": "2024-01-19",
+       "event": "removed",
+       "price": 3495,
+       "url": "https://www.trulia.com/home/3101-laguna-st-202-san-francisco-ca-94123-2079360491"
+      }
+     ]
+    },
+    {
+     "unit": "205b",
+     "beds": 2,
+     "laundry": "in-unit",
+     "events": [
+      {
+       "date": "2026-11-28",
+       "event": "listed",
+       "price": 6995,
+       "url": "https://www.zillow.com/homedetails/3101-Laguna-St-205B-San-Francisco-CA-94123/466830340_zpid/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "50 Moulton",
+   "address": "50 Moulton St",
+   "hood": "cow hollow",
+   "rent_controlled": true,
+   "parking": true,
+   "backfill_urls": [
+    "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+   ],
+   "note": "Turned over almost exactly 12 months apart (May 2025, June 2026).",
+   "events": [
+    {
+     "unit": "50",
+     "beds": 2,
+     "events": [
+      {
+       "date": "2025-05-10",
+       "event": "listed",
+       "price": 5500,
+       "url": "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+      },
+      {
+       "date": "2025-05-25",
+       "event": "removed",
+       "price": 5500,
+       "url": "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+      },
+      {
+       "date": "2026-06-05",
+       "event": "listed",
+       "price": 6500,
+       "url": "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+      },
+      {
+       "date": "2026-06-17",
+       "event": "removed",
+       "price": 6500,
+       "url": "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tier_b": [
+  {
+   "name": "Marina Cove",
+   "address": "1550 Bay St",
+   "hood": "marina"
+  },
+  {
+   "name": "1000 Chestnut",
+   "address": "1000 Chestnut St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "1000 Green",
+   "address": "1000 Green St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "Crystal Tower",
+   "address": "2140 Taylor St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "2133 Stockton",
+   "address": "2133 Stockton St",
+   "hood": "north beach"
+  },
+  {
+   "name": "2000 Broadway",
+   "address": "2000 Broadway",
+   "hood": "pacific heights"
+  },
+  {
+   "name": "2030 Vallejo",
+   "address": "2030 Vallejo St",
+   "hood": "pacific heights"
+  },
+  {
+   "name": "1808 Pacific",
+   "address": "1808 Pacific Ave",
+   "hood": "pacific heights"
+  },
+  {
+   "name": "1040 Greenwich",
+   "address": "1040 Greenwich St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "990 Bay",
+   "address": "990 Bay St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "1455 Filbert",
+   "address": "1455 Filbert St",
+   "hood": "russian hill"
+  },
+  {
+   "name": "2401 Chestnut",
+   "address": "2401 Chestnut St",
+   "hood": "marina"
+  },
+  {
+   "name": "4918 California",
+   "address": "4918 California St",
+   "hood": "inner richmond"
+  }
+ ]
+}

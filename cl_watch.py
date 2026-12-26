@@ -31,6 +31,8 @@ from urllib.parse import urlencode, urljoin
 import requests
 from bs4 import BeautifulSoup
 
+import history  # per-unit listing history, for predict.py
+
 # ============================================================
 # YOUR SEARCH — edit these
 # ============================================================
@@ -38,7 +40,31 @@ SEARCH_BASE = "https://sfbay.craigslist.org/search/sfc/apa"
 MARIN_BASE = "https://sfbay.craigslist.org/search/nby/apa"
 # What counts as a match lives in criteria.json (shared with email_watch.py and
 # Claude's hourly check). Edit that file, not these lines.
-CRITERIA = json.loads(Path(__file__).with_name("criteria.json").read_text())
+DEFAULT_CRITERIA = Path(__file__).with_name("criteria.json")
+
+
+def criteria_path():
+    """--criteria is read here, before argparse, because the settings below (and in
+    every script that imports this one) are built from the file at import time."""
+    for i, a in enumerate(sys.argv):
+        if a.startswith("--criteria="):
+            return Path(a.split("=", 1)[1])
+        if a == "--criteria" and i + 1 < len(sys.argv):
+            return Path(sys.argv[i + 1])
+    return DEFAULT_CRITERIA
+
+
+def add_criteria_arg(ap):
+    ap.add_argument("--criteria", default="criteria.json", metavar="FILE",
+                    help="use another criteria file, to try out changes (default: criteria.json)")
+
+
+CRITERIA_FILE = criteria_path()
+CUSTOM_CRITERIA = CRITERIA_FILE.resolve() != DEFAULT_CRITERIA.resolve()
+try:
+    CRITERIA = json.loads(CRITERIA_FILE.read_text())
+except (OSError, json.JSONDecodeError) as e:
+    sys.exit(f"Can't read criteria file {CRITERIA_FILE}: {e}")
 COW = CRITERIA["cow_hollow"]
 SAUS = CRITERIA["sausalito"]
 SEARCH_PARAMS = [
@@ -70,6 +96,7 @@ GENERIC_HOODS = {"", "san francisco", "sf", "city of san francisco", "san franci
 ALERT_AFTER_FAILURES = 4    # consecutive blocked runs (~1 hour) before alerting
 MAX_DETAIL_FETCHES = 25      # per run, to stay polite; leftovers go next run
 STATE_FILE = Path(__file__).with_name("seen.json")
+SIZES_FILE = Path(__file__).with_name(".rsfn_sizes.json")   # dry runs only; not committed
 NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh")
 # ============================================================
 
@@ -615,6 +642,32 @@ def evidence(d):
     return [f"      {d['address']} pin={d['lat']},{d['lon']}"] + ["      " + o.replace("\n", " ") for o in out[:9]]
 
 
+JSON_OUT = None        # the real stdout, once start_dry_run() has taken it over
+
+
+def start_dry_run():
+    """In a dry run stdout carries JSON lines only; the usual log goes to stderr."""
+    global JSON_OUT
+    JSON_OUT, sys.stdout = sys.stdout, sys.stderr
+
+
+def emit(source, tier, reasons, flags, title, url, d, would_push=True):
+    """One would-push listing as a JSON line. Fields are documented in README.md;
+    add new ones if needed, but never rename or remove any."""
+    if JSON_OUT is None:
+        return
+    print(json.dumps({
+        "source": source, "tier": tier, "reasons": reasons, "flags": flags, "title": title,
+        "price": d.get("price"), "beds": d.get("beds"), "sqft": d.get("sqft"),
+        "neighborhood": d.get("hood") or None, "address": d.get("address") or None,
+        "url": url, "would_push": would_push}, ensure_ascii=False), file=JSON_OUT, flush=True)
+
+
+# Exit code for a dry run that couldn't read its source, so "no matches" and
+# "couldn't check" look different to whatever is calling.
+UNREADABLE = 2
+
+
 def push_format(tier, reasons, title, msg):
     """Title, message, tags and priority, so near-misses never look like matches."""
     if tier == "near":
@@ -675,7 +728,10 @@ def main():
     ap.add_argument("--notify-existing", action="store_true")
     ap.add_argument("--recheck", action="store_true",
                     help="with --dry-run: judge every current post, even ones already seen")
+    add_criteria_arg(ap)
     args = ap.parse_args()
+    if args.dry_run:
+        start_dry_run()
     if args.recheck and not args.dry_run:
         ap.error("--recheck only works with --dry-run (it would re-push old listings)")
 
@@ -691,6 +747,8 @@ def main():
         return
 
     state = load_state()
+    if args.recheck and SIZES_FILE.exists():   # sizes from an rsfn_watch dry run just before
+        state.setdefault("rsfn", {})["sizes"] = json.loads(SIZES_FILE.read_text())
     first_run = not state["seen"]
 
     search_url = f"{SEARCH_BASE}?{urlencode(SEARCH_PARAMS)}"
@@ -717,7 +775,7 @@ def main():
             state["blocked_alerted"] = True
         if not args.dry_run:
             save_state(state)
-        return
+        return UNREADABLE if args.dry_run else None
     if state["blocked_alerted"]:
         send(args, topic, "Craigslist watcher recovered",
              "Back to checking every 15 minutes.", tags=["white_check_mark"], priority=2)
@@ -732,6 +790,9 @@ def main():
     marin = [it for it in marin if is_sausalito(it["hood"], it["title"])]
     print(f"Found {len(marin)} Sausalito / Marin City posts.")
     items += marin
+
+    live = {listing_key(it["url"]): it.get("price") for it in items}
+    observed = []
 
     new = [it for it in items if args.recheck or listing_key(it["url"]) not in state["seen"]]
     print(f"{len(new)} new since last run.")
@@ -787,6 +848,8 @@ def main():
             print(f"  - gone: {it['title']}")
             continue
 
+        observed.append({"id": key, "address": d["address"], "price": d["price"] or it.get("price"), "beds": d["beds"],
+                         "sqft": d["sqft"], "hood": d["hood"] or it.get("hood"), "url": it["url"]})
         d["known_sizes"] = state.get("rsfn", {}).get("sizes", {}).get(building_key(d["address"]))
         tier, reasons, flags = evaluate(it, d)
         if args.dry_run and (tier != "reject" or len(reasons) == 1):
@@ -813,12 +876,17 @@ def main():
             msg += "\n" + "\n".join(f"• {f}" for f in flags)
         title, msg, tags, prio = push_format(tier, reasons, it["title"] or d["header"], msg)
         send(args, topic, title, msg, url=it["url"], tags=tags, priority=prio)
+        emit("craigslist", tier, reasons, flags, it["title"] or d["header"], it["url"],
+             {**d, "price": price, "hood": d["hood"] or it.get("hood")})
         print(f"  {log_tag(tier, reasons)}: {it['title']} | {price or '?'} | {it['url']}")
 
+    # Page 1 holds only the newest ~350 posts, so when it's full an older post can drop
+    # off while still up. Only a short page proves that a missing post is gone.
+    history.record("craigslist", observed, live, complete=len(items) < 300)
     print(f"Done. {matches} match(es), {nears} near-miss(es) sent.")
     if not args.dry_run:
         save_state(state)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

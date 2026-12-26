@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-26T00:02:53+00:00",
+ "horizon_days": 60,
+ "caveat": "Scores rank what to check first; they are not probabilities. Rented dates are inferred from listings disappearing, 12-month leases are assumed, and rent-controlled tenants often stay well past month 12.",
+ "predictions": [
+  {
+   "address": "3101 Laguna St",
+   "unit": "204",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "score": 40.4,
+   "confidence": "medium",
+   "beds": 2,
+   "sqft": null,
+   "last_rent": 4995,
+   "months_since_last_rented": 20.6,
+   "next_window": [
+    "2027-03-08",
+    "2027-05-08"
+   ],
+   "fit": "match",
+   "fit_reasons": [],
+   "evidence": {
+    "last_date": "2025-04-07",
+    "last_date_type": "removed",
+    "listings_last_24_months": 3,
+    "sources": [
+     "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+    ],
+    "notes": [
+     "Listing disappeared 2025-04-07; assumed rented then"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask what's coming up",
+   "rank": 1
+  },
+  {
+   "address": "1150 Union St",
+   "unit": "901",
+   "building": "1150 Union",
+   "tier": "A",
+   "score": 23.1,
+   "confidence": "low",
+   "beds": 1,
+   "sqft": 1000,
+   "last_rent": 5150,
+   "months_since_last_rented": 19.0,
+   "next_window": [
+    "2027-04-27",
+    "2027-06-27"
+   ],
+   "fit": "near",
+   "fit_reasons": [
+    "shared laundry"
+   ],
+   "evidence": {
+    "last_date": "2025-05-27",
+    "last_date_type": "listed",
+    "listings_last_24_months": 1,
+    "sources": [
+     "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-new-remodeled-9th-fl-apt/7853508940.html"
+    ],
+    "notes": [
+     "Listed 2025-05-27 (approximate); no end date seen, assumed rented soon after"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask what's coming up",
+   "rank": 2
+  },
+  {
+   "address": "1515 Greenwich St",
+   "unit": null,
+   "building": "1515 Greenwich",
+   "tier": "A",
+   "score": 10.5,
+   "confidence": "low",
+   "beds": 0,
+   "sqft": null,
+   "last_rent": 2895,
+   "months_since_last_rented": 10.8,
+   "next_window": [
+    "2027-01-01",
+    "2027-03-03"
+   ],
+   "fit": "reject",
+   "fit_reasons": [
+    "0 bd",
+    "shared laundry"
+   ],
+   "evidence": {
+    "last_date": "2026-02-01",
+    "last_date_type": "listed",
+    "listings_last_24_months": 2,
+    "sources": [
+     "https://www.redfin.com/CA/San-Francisco/1515-Greenwich-St-94123/home/881166",
+     "https://www.rentler.com/places-for-rent/ca/san-francisco/1515-greenwich-st/12246769"
+    ],
+    "notes": [
+     "Listed 2026-02-01 (approximate); no end date seen, assumed rented soon after",
+     "The listing didn't name a unit"
+    ]
+   },
+   "suggested_action": "Look up the manager's page (low priority: the last known unit doesn't fit your criteria)",
+   "rank": 3
+  },
+  {
+   "address": "3101 Laguna St",
+   "unit": "202",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "score": 10.1,
+   "confidence": "medium",
+   "beds": 1,
+   "sqft": null,
+   "last_rent": 3495,
+   "months_since_last_rented": 35.2,
+   "next_window": [
+    "2026-12-19",
+    "2027-02-18"
+   ],
+   "fit": "near",
+   "fit_reasons": [
+    "Cow Hollow: shared laundry"
+   ],
+   "evidence": {
+    "last_date": "2024-01-19",
+    "last_date_type": "removed",
+    "listings_last_24_months": 3,
+    "sources": [
+     "https://www.trulia.com/home/3101-laguna-st-202-san-francisco-ca-94123-2079360491"
+    ],
+    "notes": [
+     "Listing disappeared 2024-01-19; assumed rented then"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask what's coming up",
+   "rank": 4
+  },
+  {
+   "address": "1435 Clement St",
+   "unit": null,
+   "building": "1435 Clement",
+   "tier": "A",
+   "score": 9.0,
+   "confidence": "none",
+   "beds": null,
+   "sqft": null,
+   "last_rent": null,
+   "months_since_last_rented": null,
+   "next_window": null,
+   "fit": "near",
+   "fit_reasons": [
+    "in-unit laundry not stated",
+    "rent control unconfirmed",
+    "bedroom count unknown"
+   ],
+   "evidence": {
+    "last_date": null,
+    "last_date_type": null,
+    "listings_last_24_months": 0,
+    "sources": [],
+    "notes": [
+     "No dated listing found"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask about upcoming vacancies",
+   "rank": 5
+  },
+  {
+   "address": "1770 Broadway",
+   "unit": null,
+   "building": "Broadway Crown Towers",
+   "tier": "A",
+   "score": 9.0,
+   "confidence": "none",
+   "beds": null,
+   "sqft": null,
+   "last_rent": null,
+   "months_since_last_rented": null,
+   "next_window": null,
+   "fit": "near",
+   "fit_reasons": [
+    "in-unit laundry not stated",
+    "bedroom count unknown"
+   ],
+   "evidence": {
+    "last_date": null,
+    "last_date_type": null,
+    "listings_last_24_months": 0,
+    "sources": [],
+    "notes": [
+     "No dated listing found"
+    ]
+   },
+   "suggested_action": "Check the manager's page: https://www.copelandparkproperties.com/1770-broadway/, and email to ask about upcoming vacancies",
+   "rank": 6
+  },
+  {
+   "address": "1890 Clay St",
+   "unit": null,
+   "building": "Clay Park Tower",
+   "tier": "A",
+   "score": 9.0,
+   "confidence": "none",
+   "beds": null,
+   "sqft": null,
+   "last_rent": null,
+   "months_since_last_rented": null,
+   "next_window": null,
+   "fit": "near",
+   "fit_reasons": [
+    "bedroom count unknown"
+   ],
+   "evidence": {
+    "last_date": null,
+    "last_date_type": null,
+    "listings_last_24_months": 0,
+    "sources": [],
+    "notes": [
+     "No dated listing found"
+    ]
+   },
+   "suggested_action": "Check the manager's page: https://www.greystar.com/clay-park-tower-san-francisco-ca/p_20669, and email to ask about upcoming vacancies",
+   "rank": 7
+  },
+  {
+   "address": "434-440 Lombard St",
+   "unit": null,
+   "building": "434-440 Lombard",
+   "tier": "A",
+   "score": 9.0,
+   "confidence": "none",
+   "beds": null,
+   "sqft": null,
+   "last_rent": null,
+   "months_since_last_rented": null,
+   "next_window": null,
+   "fit": "near",
+   "fit_reasons": [
+    "in-unit laundry not stated",
+    "bedroom count unknown"
+   ],
+   "evidence": {
+    "last_date": null,
+    "last_date_type": null,
+    "listings_last_24_months": 0,
+    "sources": [],
+    "notes": [
+     "No dated listing found"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask about upcoming vacancies",
+   "rank": 8
+  },
+  {
+   "address": "1890 Broadway",
+   "unit": null,
+   "building": "1890 Broadway",
+   "tier": "A",
+   "score": 5.3,
+   "confidence": "low",
+   "beds": 2,
+   "sqft": 1560,
+   "last_rent": 6475,
+   "months_since_last_rented": 9.9,
+   "next_window": [
+    "2027-01-29",
+    "2027-03-31"
+   ],
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,475 is over $5,800"
+   ],
+   "evidence": {
+    "last_date": "2026-03-01",
+    "last_date_type": "listed",
+    "listings_last_24_months": 1,
+    "sources": [
+     "https://www.trulia.com/building/1890-broadway-street-1890-broadway-san-francisco-ca-94109-1011242536"
+    ],
+    "notes": [
+     "Listed 2026-03-01 (approximate); no end date seen, assumed rented soon after",
+     "The listing didn't name a unit"
+    ]
+   },
+   "suggested_action": "Look up the manager's page (low priority: the last known unit doesn't fit your criteria)",
+   "rank": 9
+  },
+  {
+   "address": "50 Moulton St",
+   "unit": "50",
+   "building": "50 Moulton",
+   "tier": "A",
+   "score": 4.3,
+   "confidence": "medium",
+   "beds": 2,
+   "sqft": null,
+   "last_rent": 6500,
+   "months_since_last_rented": 6.3,
+   "next_window": [
+    "2027-05-17",
+    "2027-07-17"
+   ],
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,500 is over $5,800"
+   ],
+   "evidence": {
+    "last_date": "2026-06-17",
+    "last_date_type": "removed",
+    "listings_last_24_months": 2,
+    "sources": [
+     "https://www.redfin.com/CA/San-Francisco/50-Moulton-St-94123/unit-50-Moulton/apartment/195743456"
+    ],
+    "notes": [
+     "Listing disappeared 2026-06-17; assumed rented then"
+    ]
+   },
+   "suggested_action": "Look up the manager's page (low priority: the last known unit doesn't fit your criteria)",
+   "rank": 10
+  },
+  {
+   "address": "1221 Jones St",
+   "unit": null,
+   "building": "Nob Hill Tower",
+   "tier": "A",
+   "score": 2.4,
+   "confidence": "low",
+   "beds": 2,
+   "sqft": 1250,
+   "last_rent": 8625,
+   "months_since_last_rented": 2.7,
+   "next_window": [
+    "2027-09-05",
+    "2027-11-05"
+   ],
+   "fit": "reject",
+   "fit_reasons": [
+    "$8,625 is over $5,800"
+   ],
+   "evidence": {
+    "last_date": "2026-10-06",
+    "last_date_type": "listed",
+    "listings_last_24_months": 2,
+    "sources": [
+     "https://www.apartments.com/1221-jones-st-san-francisco-ca/9dv9dq6/"
+    ],
+    "notes": [
+     "Listed 2026-10-06 (approximate); no end date seen, assumed rented soon after",
+     "The listing didn't name a unit"
+    ]
+   },
+   "suggested_action": "Look up the manager's page (low priority: the last known unit doesn't fit your criteria)",
+   "rank": 11
+  },
+  {
+   "address": "1221 Jones St",
+   "unit": "08G",
+   "building": "Nob Hill Tower",
+   "tier": "A",
+   "score": 2.4,
+   "confidence": "low",
+   "beds": 1,
+   "sqft": 900,
+   "last_rent": 6908,
+   "months_since_last_rented": 5.2,
+   "next_window": [
+    "2027-06-21",
+    "2027-08-21"
+   ],
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,908 is over $5,800"
+   ],
+   "evidence": {
+    "last_date": "2026-07-22",
+    "last_date_type": "listed",
+    "listings_last_24_months": 2,
+    "sources": [
+     "https://www.apartments.com/nob-hill-tower-san-francisco-ca/kwtkhp9/"
+    ],
+    "notes": [
+     "Listed 2026-07-22 (approximate); no end date seen, assumed rented soon after"
+    ]
+   },
+   "suggested_action": "Look up the manager's page (low priority: the last known unit doesn't fit your criteria)",
+   "rank": 12
+  }
+ ],
+ "listed_now": [
+  {
+   "address": "3101 Laguna St",
+   "unit": "205B",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "beds": 2,
+   "rent": 6995,
+   "listed": "2026-11-28",
+   "confirmed_live": false,
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,995 is over $5,800"
+   ],
+   "sources": [
+    "https://www.zillow.com/homedetails/3101-Laguna-St-205B-San-Francisco-CA-94123/466830340_zpid/"
+   ]
+  },
+  {
+   "address": "3101 Laguna St",
+   "unit": null,
+   "building": "3101 Laguna",
+   "tier": "A",
+   "beds": null,
+   "rent": null,
+   "listed": "2026-12-17",
+   "confirmed_live": false,
+   "fit": "near",
+   "fit_reasons": [
+    "in-unit laundry not stated",
+    "bedroom count unknown"
+   ],
+   "sources": [
+    "https://redfin.com/CA/San-Francisco/3101-Laguna-St-94123/apartment/562270"
+   ]
+  }
+ ],
+ "price_drops": []
+}
