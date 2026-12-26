@@ -20218,6 +20218,35 @@
    "sqft": null,
    "unit": ""
   },
+  "518 11th ave|?1bd": {
+   "address": "518 11th ave",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "inner richmond",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:eJ186oXwXUPMYWUjGLrUMy": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-wonderful-bed-bath/eJ186oXwXUPMYWUjGLrUMy"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "52 varennes|52": {
    "address": "52 varennes",
    "beds": 2,
@@ -22157,6 +22186,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "623 wisconsin|?1bd": {
+   "address": "623 wisconsin",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:eQHkYGPE2J4k7XuPU8ZWMF": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     908
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-wonderful-san-francisco/eQHkYGPE2J4k7XuPU8ZWMF"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
