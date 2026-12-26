@@ -3951,6 +3951,7 @@
    ],
    "live_on": {
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-26",
+    "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-26",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-26"
    },
    "removed_dates": [],
@@ -3967,7 +3968,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/5gMrzzxJiz8o1bYFa1XMVr",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG"
    ],
    "sources": [
     "craigslist"
@@ -6906,6 +6908,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-26",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-26"
    },
    "removed_dates": [],
@@ -6917,7 +6920,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC"
    ],
    "sources": [
     "craigslist"
@@ -11563,6 +11567,35 @@
      "source": "HotPads listing verified 2026-12-25"
     }
    ]
+  },
+  "2140 taylor|?1bd": {
+   "address": "2140 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5771
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-north-beach/fz1wwthox2ehhUX7obbBJp"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "2140 taylor|?bd": {
    "address": "2140 taylor",
