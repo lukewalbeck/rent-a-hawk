@@ -26791,6 +26791,35 @@
    "sqft": null,
    "unit": ""
   },
+  "935 kearny|?1bd": {
+   "address": "935 kearny",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "north beach / telegraph hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:8CP76gAVsB157wKfRxNKgL": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1020
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-vivienda-en-san-francisco/8CP76gAVsB157wKfRxNKgL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "945 larkin|36": {
    "address": "945 larkin",
    "beds": null,
