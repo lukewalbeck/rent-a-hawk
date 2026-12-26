@@ -4563,6 +4563,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1400 jones|304": {
+   "address": "1400 jones",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:eF2NoEtaoJLvXsFcYJfSQ5": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautifully-top-floor-bed/eF2NoEtaoJLvXsFcYJfSQ5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "304"
+  },
   "1401 jones apartments suites nob|?bd": {
    "address": "1401 jones apartments suites nob",
    "beds": null,
