@@ -2339,6 +2339,41 @@
    "sqft": null,
    "unit": ""
   },
+  "1187 oak|?2bd": {
+   "address": "1187 oak",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:9b5qi6YahUv8X8eDzFndym": "2026-12-26",
+    "craigslist:skMphXagDoUsPNdbjwPFek": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1898
+    ],
+    [
+     "2026-12-26",
+     1916
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-2br2ba-apartment/skMphXagDoUsPNdbjwPFek",
+    "https://www.craigslist.org/view/d/san-francisco-bright-bed-bath-apartment/9b5qi6YahUv8X8eDzFndym"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1188 mission|?bd": {
    "address": "1188 mission",
    "beds": null,
@@ -23001,6 +23036,35 @@
    ],
    "sqft": null,
    "unit": "500"
+  },
+  "698 bush|?1bd": {
+   "address": "698 bush",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:pYEFqopmXryUPiGixNJgY2": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1598
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1bedroom1bathroom-nob/pYEFqopmXryUPiGixNJgY2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "698 bush|?bd": {
    "address": "698 bush",
