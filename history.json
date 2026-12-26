@@ -76,6 +76,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1 bluxome|?1bd": {
+   "address": "1 bluxome",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:cDf8dmXRj49D42nbuSFHvX": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     930
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-stylish-live-work-loft/cDf8dmXRj49D42nbuSFHvX"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1 bluxome|?bd": {
    "address": "1 bluxome",
    "beds": null,
@@ -9404,6 +9433,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1855 oak|?1bd": {
+   "address": "1855 oak",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:gSDktMVVZfefNTfu6ZMXxw": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     960
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-top-floor/gSDktMVVZfefNTfu6ZMXxw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1863 mission|?bd": {
    "address": "1863 mission",
    "beds": null,
@@ -13996,6 +14054,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "2754 pierce|?2bd": {
+   "address": "2754 pierce",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:rF7Npzk1uUwABDw85ksfCC": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1570
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-pacific-heights/rF7Npzk1uUwABDw85ksfCC"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -25023,6 +25110,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "805 rutland|?1bd": {
+   "address": "805 rutland",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:p5ZJgPXXaDkKfAuUczhDQe": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     980
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-55-senior-housing-modern/p5ZJgPXXaDkKfAuUczhDQe"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
