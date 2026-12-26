@@ -41,7 +41,7 @@ The first run records alerts already in your inbox without pushing them.
 
 ## Craigslist watcher
 
-Checks Craigslist every 15 minutes (6am–11pm Pacific), opens every **new** post, and
+Checks Craigslist every 15 minutes, opens every **new** post, and
 pushes matches and near-misses to your phone. Free: GitHub Actions + ntfy. It runs two
 searches: San Francisco, and Sausalito / Marin City. Laundry, parking and rent control are
 read from each post's text, not Craigslist's checkboxes.
@@ -50,11 +50,178 @@ read from each post's text, not Craigslist's checkboxes.
 mentioned · rent-controlled ✅ · size unstated · parking unclear · ⚠️ possible scam
 (short description, no address, very low price, "wire money / out of town" language).
 
+## Upcoming listings (predict.py)
+
+Ranks the buildings in `watchlist.json`, plus any other unit with a dated listing in your
+neighborhoods, by how likely they are to come up in the next 60 days.
+
+**The scores say what to check first. They are not probabilities.** A "rented" date is inferred
+from a listing disappearing, a 12-month lease is assumed, and tenants in rent-controlled
+buildings often stay for years.
+
+`score = 100 × fit × (0.75 × lease age + 0.25 × building turnover)`
+
+- **Lease age** peaks 11–13 months after the unit last rented and halves every 6 months after that.
+- **Turnover** is the share of the building's units that came up in the last 24 months.
+- **Fit** is 1.0 for a match with `criteria.json`, 0.6 for a near-miss, 0.15 for a reject.
+
+How it stays current:
+- Every run adds what the watchers saw to `history.json`. `predictions.json` is rebuilt weekly.
+- RentSFNow and AppFolio are read in full, so a unit missing for 2+ days is taken as rented; if it
+  comes back within 30 days, that's undone. Craigslist shows only the newest ~350 posts and an email is
+  a single sighting, so those give listing dates only.
+- Tier A buildings are ranked. Tier B buildings are only watched for price drops.
+- A Tier A building scoring 70+ sends one push, at most every 30 days (tracked in `pushed.json`).
+- `--backfill` asks public pages for past rental dates, if their robots.txt allows it. On Dec 25, 2026
+  Redfin refused every request (HTTP 405), so the past dates come from `watchlist.json`, looked up
+  by hand with a source for each. To add more, append to a building's `events` and change `researched`.
+
+## For Muse / automation
+
+Run from the repo root with Python 3.10+ and `pip install -r requirements.txt`. JSON goes to stdout
+and the log to stderr. Field names are stable: new fields may be added, but none are renamed or removed.
+
+| Command | What it does | Exit code |
+|---|---|---|
+| `python predict.py --json` | Prints `predictions.json`. Changes nothing. | 0 |
+| `python predict.py --building "1515 Greenwich"` | Prints one building's history, score and evidence as JSON. Changes nothing. | 0, or 1 if unknown |
+| `python predict.py --backfill` | Refreshes past listing dates (slow; each page at most every 30 days), then rebuilds predictions. | 0 |
+| `python predict.py` | Rebuilds `predictions.json` and prints a summary. | 0 |
+| `python cl_watch.py --dry-run` | Prints would-push listings as JSON lines. No push, no change to `seen.json`. | 0, or 2 if the source couldn't be read |
+| `python email_watch.py --dry-run` | Same. Needs `GMAIL_USER` and `GMAIL_APP_PASSWORD`; without them, exits 2. | 0 or 2 |
+| `python rsfn_watch.py --dry-run` | Same. | 0 or 2 |
+| `python appfolio_watch.py --dry-run` | Same. | 0 or 2 |
+
+- A dry run covers only listings that are **new since the last saved run**, so no output with exit code 0
+  means nothing new. Add `--recheck` to judge everything listed now (not available for `email_watch.py`).
+- Every script above accepts `--criteria FILE` (default `criteria.json`) to try out other criteria.
+  With a custom file, `predict.py --json` ranks from scratch instead of printing the saved file.
+- `criteria.json` is the source of truth for the search. Read it from here; don't keep a copy.
+
+**Run it remotely**, which rebuilds and commits `predictions.json`:
+
+```bash
+gh api -X POST repos/lukewalbeck/rent-a-hawk/actions/workflows/watch.yml/dispatches \
+  -f ref=main -f 'inputs[mode]=predict'
+```
+
+Other modes: `backfill`, and `dry-run` (re-judges everything; read the JSON lines in the run's log).
+Once the repo is private, the token needs *Actions: write* to run it and *Contents: read* to read the files.
+
+**Dry-run line**, one listing per line (wrapped here):
+
+```json
+{
+ "source": "rentsfnow",
+ "tier": "near",
+ "reasons": [
+  "in-unit laundry not stated"
+ ],
+ "flags": [
+  "rent-controlled ✅",
+  "parking unclear",
+  "no dishwasher mentioned",
+  "over $5,500 target"
+ ],
+ "title": "52-56 Varennes #52",
+ "price": 5750,
+ "beds": 2,
+ "sqft": 850,
+ "neighborhood": "north beach",
+ "address": "52-56 Varennes #52",
+ "url": "https://www.rentsfnow.com/apartments/rental/52-56-varennes-52",
+ "would_push": true
+}
+```
+
+- `source`: `craigslist`, `email`, `rentsfnow` or `appfolio`
+- `tier`: `match` or `near`; `reasons` says why a near-miss isn't a match (empty for a match)
+- `flags`: things to ask about
+- `would_push`: false for `email`, because Claude's hourly check verifies those before pushing
+- `price`, `beds`, `sqft`, `neighborhood`, `address`: null when not given
+
+**predictions.json** (one of each entry shown):
+
+```json
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-26T00:02:53+00:00",
+ "horizon_days": 60,
+ "caveat": "Scores rank what to check first; they are not probabilities. Rented dates are inferred from listings disappearing, 12-month leases are assumed, and rent-controlled tenants often stay well past month 12.",
+ "predictions": [
+  {
+   "address": "3101 Laguna St",
+   "unit": "204",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "score": 40.4,
+   "confidence": "medium",
+   "beds": 2,
+   "sqft": null,
+   "last_rent": 4995,
+   "months_since_last_rented": 20.6,
+   "next_window": [
+    "2027-03-08",
+    "2027-05-08"
+   ],
+   "fit": "match",
+   "fit_reasons": [],
+   "evidence": {
+    "last_date": "2025-04-07",
+    "last_date_type": "removed",
+    "listings_last_24_months": 3,
+    "sources": [
+     "https://www.redfin.com/CA/San-Francisco/3101-Laguna-St-94123/unit-204/home/195222443"
+    ],
+    "notes": [
+     "Listing disappeared 2025-04-07; assumed rented then"
+    ]
+   },
+   "suggested_action": "Look up the manager's page, and email to ask what's coming up",
+   "rank": 1
+  }
+ ],
+ "listed_now": [
+  {
+   "address": "3101 Laguna St",
+   "unit": "205B",
+   "building": "3101 Laguna",
+   "tier": "A",
+   "beds": 2,
+   "rent": 6995,
+   "listed": "2026-11-28",
+   "confirmed_live": false,
+   "fit": "reject",
+   "fit_reasons": [
+    "$6,995 is over $5,800"
+   ],
+   "sources": [
+    "https://www.zillow.com/homedetails/3101-Laguna-St-205B-San-Francisco-CA-94123/466830340_zpid/"
+   ]
+  }
+ ],
+ "price_drops": []
+}
+```
+
+- `tier` is the watchlist tier (`A`), or null for a unit outside the watchlist. `fit` is `match`, `near` or
+  `reject` against `criteria.json`.
+- `confidence`: `medium` = a listing was seen to end; `low` = only a start date, or an approximate one;
+  `none` = nothing dated, listed so the building isn't forgotten.
+- `next_window`: the next 11–13 month stretch, when a new listing is most likely.
+- `listed_now`: watchlist units that are up already. `confirmed_live` is false if that rests on a
+  listing date from the last 45 days rather than a source the watchers can poll.
+- `price_drops`: watchlist rents lowered in the last 30 days: `address`, `unit`, `building`, `tier`,
+  `old_rent`, `new_rent`, `date`, `sources`.
+
+`--building` returns `schema_version`, `caveat`, `building` (facts from `watchlist.json`), `score` (the highest),
+`predictions` (as above, without `rank`) and `history` (that building's raw units from `history.json`).
+
 ## Setup (about 10 minutes, from a computer)
 
 1. **Phone:** install **ntfy** from the App Store. Tap **+** and subscribe to a topic with a
    long random name (e.g. `rah-` plus 16 random letters/numbers). (Anyone who knows the name can read it.)
-2. **GitHub:** create a new **private** repo (`rent-a-hawk`) and upload these files,
+2. **GitHub:** create a new repo (`rent-a-hawk`; see *Cost / limits* on public vs. private) and upload these files,
    keeping the `.github/workflows/watch.yml` path:
    ```bash
    cd rent-a-hawk
@@ -75,14 +242,17 @@ mentioned · rent-controlled ✅ · size unstated · parking unclear · ⚠️ p
 
 Edit `criteria.json`, commit and push; the next run uses the new settings. Keys starting with
 `_` explain the rule next to them. To preview a change without sending anything, run the
-workflow with mode `dry-run`: it re-judges every current listing and prints the verdicts.
+workflow with mode `dry-run`: it re-judges every current listing and prints the verdicts. To test a
+copy locally: `python cl_watch.py --dry-run --criteria my-criteria.json`.
 
 ## Cost / limits
 
-- Private repos get 2,000 free Actions minutes/month; this uses about 1,600. A **public**
-  repo has no limit (code, criteria and seen/pushed listings become visible; the topic and Gmail password stay secret).
-- GitHub's scheduler can run a few minutes late at busy times.
-- Times are in UTC, so in summer (daylight time) the window shifts an hour later.
+- **Public or private?** While the repo is **public**, Actions minutes are free, but anyone can read your
+  criteria, budget, and every listing seen, pushed or predicted. The ntfy topic and Gmail password stay
+  secret either way.
+- **Private** repos get 2,000 free Actions minutes a month. On Dec 25, 2026 this ran 96 times a day at about
+  1.4 billed minutes each, roughly **4,100 a month**, so the free minutes would run out around mid-month.
+  Before going private, change the cron-job.org schedule to every 30 minutes, 6am–11pm: about 1,500 a month.
 
 ## If you get "⚠️ Craigslist watcher can't read results"
 

@@ -54,14 +54,18 @@ jobs:
           esac
 
       - name: Check Zillow/Trulia alert emails
-        if: contains(fromJSON('["normal", "notify-existing", ""]'), inputs.mode)
+        if: contains(fromJSON('["normal", "notify-existing", "dry-run", ""]'), inputs.mode)
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: |
-          if [ "${{ inputs.mode }}" = "notify-existing" ]; then python email_watch.py --notify-existing; else python email_watch.py; fi
+          case "${{ inputs.mode }}" in
+            notify-existing) python email_watch.py --notify-existing ;;
+            dry-run)         python email_watch.py --dry-run ;;
+            *)               python email_watch.py ;;
+          esac
 
       - name: Check landlord sites (AppFolio)
         if: inputs.mode != 'test-notify'
@@ -69,6 +73,10 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python appfolio_watch.py ${{ contains(fromJSON('["dry-run", "predict", "backfill"]'), inputs.mode) && '--dry-run --recheck' || '' }}
+
+      - name: Check the dry run changed nothing
+        if: inputs.mode == 'dry-run'
+        run: git diff --exit-code --stat
 
       # Optional extra: a failure here never blocks the watchers. Every run adds what it saw
       # to history.json; predictions.json is rebuilt weekly, or on demand with mode predict.
