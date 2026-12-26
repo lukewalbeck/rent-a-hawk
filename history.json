@@ -6909,10 +6909,15 @@
    ],
    "live_on": {
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-26",
+    "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-26",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-26",
+     4699
+    ],
     [
      "2026-12-26",
      4999
@@ -6921,7 +6926,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS"
    ],
    "sources": [
     "craigslist"
