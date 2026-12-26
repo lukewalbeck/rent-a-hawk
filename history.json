@@ -2447,6 +2447,35 @@
    "sqft": null,
    "unit": ""
   },
+  "120 lake|?1bd": {
+   "address": "120 lake",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:aYz18BhF54nuJ3BxSaPMsN": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/boulder-creek-charming-one-bedroom/aYz18BhF54nuJ3BxSaPMsN"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1201 brickyard|?bd": {
    "address": "1201 brickyard",
    "beds": null,
@@ -20768,6 +20797,35 @@
    ],
    "sqft": null,
    "unit": "10"
+  },
+  "600 portola|?2bd": {
+   "address": "600 portola",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:s7Ay4UgaWANJtzTLyeeXCf": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1785
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-updated-bedroom-15/s7Ay4UgaWANJtzTLyeeXCf"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "600 portola|?bd": {
    "address": "600 portola",
