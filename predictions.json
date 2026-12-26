@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T00:02:11+00:00",
+ "generated_at": "2026-12-26T00:02:53+00:00",
  "horizon_days": 60,
  "caveat": "Scores rank what to check first; they are not probabilities. Rented dates are inferred from listings disappearing, 12-month leases are assumed, and rent-controlled tenants often stay well past month 12.",
  "predictions": [
