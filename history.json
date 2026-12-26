@@ -13632,21 +13632,30 @@
   },
   "271 clara|1a": {
    "address": "271 clara",
-   "beds": null,
+   "beds": 2,
    "first_seen": "2026-12-24",
-   "hood": null,
-   "last_seen": "2026-12-24",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-24"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:vmvLzLA2sCKJKrRofzH2Ay": "2026-12-26"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     950
+    ]
+   ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://redfin.com/CA/San-Francisco/271-Clara-St-94107/unit-1A/home/182437544"
+    "https://redfin.com/CA/San-Francisco/271-Clara-St-94107/unit-1A/home/182437544",
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-15-bath/vmvLzLA2sCKJKrRofzH2Ay"
    ],
    "sources": [
+    "craigslist",
     "email"
    ],
    "sqft": null,
