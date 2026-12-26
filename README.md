@@ -97,6 +97,9 @@ and the log to stderr. Field names are stable: new fields may be added, but none
 - Every script above accepts `--criteria FILE` (default `criteria.json`) to try out other criteria.
   With a custom file, `predict.py --json` ranks from scratch instead of printing the saved file.
 - `criteria.json` is the source of truth for the search. Read it from here; don't keep a copy.
+- `history.json` units may carry an optional `verified_outcomes` array, hand-verified facts
+  from Muse's checks: `{date, outcome, detail, source}` where outcome is one of
+  `match|near-miss|fail|unknown|scam|walked-away`. Additive only; predict.py ignores it.
 
 **Run it remotely**, which rebuilds and commits `predictions.json`:
 

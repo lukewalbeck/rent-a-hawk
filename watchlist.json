@@ -1,6 +1,6 @@
 {
  "_about": "Buildings predict.py follows. tier_a is ranked for turnover; tier_b is watched for price drops only. 'events' are dated facts looked up by hand on Dec 25, 2026, each with its source; 'approx' marks a date read from a page's age or a move-in date rather than a listing record. Building facts come from public listings and may be out of date.",
- "researched": "2026-12-25",
+ "researched": "2026-12-26",
  "tier_a": [
   {
    "name": "Clay Park Tower",
@@ -15,7 +15,27 @@
     "https://www.redfin.com/CA/San-Francisco/1890-Clay-St-94109/home/1506947"
    ],
    "note": "No dated history found for any 2BR.",
-   "events": []
+   "events": [
+    {
+     "unit": "504",
+     "beds": 0,
+     "events": [
+      {
+       "date": "2026-11-19",
+       "event": "listed",
+       "price": 3067,
+       "url": "https://www.zillow.com/homedetails/1890-Clay-St-APT-504-San-Francisco-CA-94109/2091992630_zpid/"
+      },
+      {
+       "date": "2026-11-24",
+       "event": "price",
+       "price": 3653,
+       "url": "https://www.zillow.com/homedetails/1890-Clay-St-APT-504-San-Francisco-CA-94109/2091992630_zpid/"
+      }
+     ],
+     "note": "Studio; Clay Park rule is 2BR only, so fit=reject, but it is dated turnover evidence. No dated 2BR history found."
+    }
+   ]
   },
   {
    "name": "1515 Greenwich",
@@ -200,7 +220,23 @@
     "https://www.redfin.com/CA/San-Francisco/Broadway-Crown-Towers-Apartments/apartment/563470"
    ],
    "note": "Studios and 1BRs only. Central laundry, though some remodeled units advertise their own W/D. #405 (studio, $4,795) was listed on Dec 24, 2026.",
-   "events": []
+   "events": [
+    {
+     "unit": "405",
+     "beds": 0,
+     "events": [
+      {
+       "approx": true,
+       "date": "2026-12-24",
+       "event": "listed",
+       "price": 4795,
+       "sqft": 500,
+       "url": "https://www.zillow.com/apartments/san-francisco-ca/broadway-crown-towers-apartments/Cgw6f9/"
+      }
+     ],
+     "note": "Watchlist note already says #405 listed Dec 24 2026; encode as event. Also Unit 402 1bd/900 sq ft $6,995 seen in a crawl ~17 days before Dec 26 and absent 3 days before Dec 26: do NOT encode a removed date, crawl dates are not listing dates."
+    }
+   ]
   },
   {
    "name": "1890 Broadway",
@@ -236,7 +272,21 @@
    "hood": "inner richmond",
    "backfill_urls": [],
    "note": "No listing history found. It sits near 15th Ave, west of the Inner Richmond box in criteria.json, so live listings there may be rejected as Central Richmond.",
-   "events": []
+   "events": [
+    {
+     "unit": "1435",
+     "beds": 2,
+     "events": [
+      {
+       "date": "2026-10-29",
+       "event": "listed",
+       "price": 5900,
+       "url": "https://listing-tools.hotpads.com/1435-clement-st-san-francisco-ca-94118-snw2w6/1435/pad"
+      }
+     ],
+     "note": "HotPads Published 2026-10-29; still listed late Dec 2026 at $5,900, in-unit laundry, parking tagged. Over cap before parking. Building 1913, 4 units, likely rent-controlled (AugRented)."
+    }
+   ]
   },
   {
    "name": "434-440 Lombard",
@@ -248,7 +298,21 @@
    "parking": true,
    "backfill_urls": [],
    "note": "A 2BR at 440 was advertised at $4,195 with in-unit W/D and $300 parking, but the page gives no date.",
-   "events": []
+   "events": [
+    {
+     "unit": "434",
+     "beds": 2,
+     "events": [
+      {
+       "date": "2026-11-24",
+       "event": "listed",
+       "price": 7800,
+       "url": "https://www.zillow.com/homedetails/434-Lombard-St-434-San-Francisco-CA-94133/466784954_zpid/"
+      }
+     ],
+     "note": "Rent-controlled, in-unit W/D, Gaetani. Unit 438A also listed $8,100 (no start date found). Both far over cap; turnover evidence only."
+    }
+   ]
   },
   {
    "name": "3101 Laguna",

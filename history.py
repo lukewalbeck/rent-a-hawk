@@ -8,6 +8,8 @@ What the dates mean:
   rented_or_removed_date  INFERRED. The last day a listing was seen before it vanished.
                           Usually that means it rented, but landlords also withdraw,
                           pause and re-post listings.
+  verified_outcomes       optional, hand-verified facts ({date, outcome, detail, source})
+                          contributed by Muse's checks; predict.py ignores them.
 """
 import json
 import re
