@@ -3694,6 +3694,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1333 gough|?1bd": {
+   "address": "1333 gough",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "lower pac hts",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5027
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/5gMrzzxJiz8o1bYFa1XMVr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 762,
+   "unit": ""
+  },
   "1333 gough|?bd": {
    "address": "1333 gough",
    "beds": null,
@@ -6348,6 +6377,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1550 bay|?1bd": {
+   "address": "1550 bay",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4999
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
