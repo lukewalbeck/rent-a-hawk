@@ -25,6 +25,7 @@ import time
 from bs4 import BeautifulSoup
 
 import cl_watch as cw
+import history
 
 # subdomain -> display name. Add more SF landlords here.
 SITES = {
@@ -123,14 +124,17 @@ def main():
                     help="judge current listings on a site's first run instead of seeding silently")
     ap.add_argument("--recheck", action="store_true",
                     help="with --dry-run: judge every current listing, even ones already seen")
+    cw.add_criteria_arg(ap)
     args = ap.parse_args()
+    if args.dry_run:
+        cw.start_dry_run()
     if args.recheck and not args.dry_run:
         ap.error("--recheck only works with --dry-run")
     topic = os.environ.get("NTFY_TOPIC", "").strip()
 
     state = cw.load_state()
     st = state.setdefault("appfolio", {})
-    sent = 0
+    sent = failed = 0
     for site, name in SITES.items():
         s = st.setdefault(site, {"seen": {}, "fail_streak": 0, "alerted": False})
         first_run = not s["seen"] and not args.notify_existing
@@ -141,6 +145,7 @@ def main():
                 raise RuntimeError("no listings parsed (page layout may have changed)")
         except Exception as e:  # noqa: BLE001
             s["fail_streak"] = s.get("fail_streak", 0) + 1
+            failed += 1
             print(f"{name}: failed ({e}); streak {s['fail_streak']}.")
             if s["fail_streak"] >= 12 and not s.get("alerted"):
                 cw.send(args, topic, f"rent-a-hawk can't read {name}",
@@ -150,6 +155,10 @@ def main():
             continue
         s["fail_streak"], s["alerted"] = 0, False
         print(f"{name}: {len(listings)} listings.")
+        history.record(f"appfolio:{site}", [
+            {"id": uid, "address": d["address"], "price": d["price"], "beds": d["beds"], "sqft": d["sqft"],
+             "hood": d["hood"], "url": f"https://{site}.appfolio.com/listings/detail/{uid}"}
+            for uid, d in listings if re.search(r"san francisco|sausalito|marin city", d["address"], re.I)], complete=True)
 
         for uid, d in listings:
             detail = f"https://{site}.appfolio.com/listings/detail/{uid}"
@@ -181,6 +190,7 @@ def main():
             if flags:
                 msg += "\n" + "\n".join(f"• {f}" for f in flags)
             msg += f"\n{name} (landlord's own site)"
+            cw.emit("appfolio", tier, reasons, flags, label, detail, d)
             print(f"  {cw.log_tag(tier, reasons)}: {label} | {d['price'] or '?'} | {detail}")
             title, msg, tags, prio = cw.push_format(tier, reasons, label, msg)
             cw.send(args, topic, title, msg, url=detail, tags=tags, priority=prio)
@@ -192,6 +202,7 @@ def main():
     if not args.dry_run:
         cw.save_state(state)
     print(f"Done. {sent} AppFolio listing(s) sent.")
+    return cw.UNREADABLE if args.dry_run and failed == len(SITES) else None
 
 
 if __name__ == "__main__":

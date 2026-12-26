@@ -27,6 +27,7 @@ from urllib.parse import urlsplit, urlunsplit
 import requests
 from bs4 import BeautifulSoup
 
+import history
 import cl_watch as cw  # shared: notify/send, state, settings
 
 # ============================================================
@@ -260,14 +261,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--notify-existing", action="store_true")
+    cw.add_criteria_arg(ap)
     args = ap.parse_args()
+    if args.dry_run:
+        cw.start_dry_run()
 
     user = os.environ.get("GMAIL_USER", "").strip()
     pw = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not (user and pw):
         print("GMAIL_USER / GMAIL_APP_PASSWORD not set; skipping email check.")
-        return
+        return cw.UNREADABLE if args.dry_run else None
 
     state = cw.load_state()
     est = state.setdefault("email", {"msgs": {}, "listings": {}, "addrs": {}, "auth_alerted": False})
@@ -285,7 +289,7 @@ def main():
             est["auth_alerted"] = True
             if not args.dry_run:
                 cw.save_state(state)
-        return
+        return cw.UNREADABLE if args.dry_run else None
     est["auth_alerted"] = False
 
     M.select('"[Gmail]/All Mail"', readonly=True)
@@ -303,6 +307,7 @@ def main():
     print(f"{len(new_msgs)} new.")
 
     sent = 0
+    observed = []
     for i, mid, subject in new_msgs:
         typ, raw = M.fetch(i, "(BODY.PEEK[])")
         if typ != "OK":
@@ -322,6 +327,9 @@ def main():
                 print(f"    = already seen: {li['address'] or li['url']}")
                 continue
             est["listings"][li["key"]] = cw.now_iso()
+            if history.parse_url(li["url"]) or re.search(r"san francisco|sausalito", li["address"], re.I):
+                observed.append({"id": li["key"], "address": li["address"], "price": li["price"], "beds": li["beds"],
+                                 "sqft": li["sqft"], "hood": None, "url": li["url"]})
             if akey:
                 est["addrs"][akey] = cw.now_iso()
             if first_run and not args.notify_existing:
@@ -341,10 +349,13 @@ def main():
                 ptitle, body, tags, prio = cw.push_format(tier, reasons, title, body)
                 cw.send(args, topic, ptitle, body, url=li["url"], tags=tags, priority=prio)
                 sent += 1
+            # would_push is False while the hourly check does the pushing (PUSH_FROM_EMAIL).
+            cw.emit("email", tier, reasons, flags, title, li["url"], li, would_push=PUSH_FROM_EMAIL)
             print(f"    {cw.log_tag(tier, reasons)}: {title} | {li['price'] or '?'} | {li['url']}")
         est["msgs"][mid] = cw.now_iso()
 
     M.logout()
+    history.record("email", observed)
     for k in ("msgs", "listings", "addrs"):  # keep state small
         if len(est[k]) > 2000:
             est[k] = dict(sorted(est[k].items(), key=lambda kv: kv[1], reverse=True)[:2000])
@@ -356,4 +367,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

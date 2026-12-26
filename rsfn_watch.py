@@ -9,10 +9,12 @@ ntfy. The first run seeds silently.
 """
 import argparse
 import html
+import json
 import os
 import re
 import sys
 
+import history
 import cl_watch as cw
 
 BASE = "https://www.rentsfnow.com"
@@ -105,7 +107,10 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--recheck", action="store_true",
                     help="with --dry-run: judge every current unit, even ones already seen")
+    cw.add_criteria_arg(ap)
     args = ap.parse_args()
+    if args.dry_run:
+        cw.start_dry_run()
     if args.recheck and not args.dry_run:
         ap.error("--recheck only works with --dry-run")
     topic = os.environ.get("NTFY_TOPIC", "").strip()
@@ -126,7 +131,7 @@ def main():
             st["alerted"] = True
         if not args.dry_run:
             cw.save_state(state)
-        return
+        return cw.UNREADABLE if args.dry_run else None
     st["fail_streak"], st["alerted"] = 0, False
     print(f"{len(units)} RentSFNow SF units.")
 
@@ -169,6 +174,7 @@ def main():
         msg = (f"${price:,} · {beds} bd · {size} · {u.get('neightborhood')}\n"
                + "".join(f"• {f}\n" for f in flags if f != "size unstated")
                + "RentSFNow (landlord's own site)")
+        cw.emit("rentsfnow", tier, reasons, flags, u["post_title"], url, d)
         print(f"{cw.log_tag(tier, reasons)}: {u['post_title']} | ${price:,} | {url}")
         title, msg, tags, prio = cw.push_format(tier, reasons, u["post_title"], msg)
         cw.send(args, topic, title, msg, url, tags=tags, priority=prio)
@@ -180,9 +186,15 @@ def main():
             by_building.setdefault(bldg, []).append([price, sqft])
     st["unit_sizes"], st["sizes"] = sizes, by_building
     if args.recheck:                   # hand the sizes to a cl_watch dry run
-        clean = cw.load_state()
-        clean.setdefault("rsfn", {"seen": {}})["sizes"] = by_building
-        cw.save_state(clean)
+        cw.SIZES_FILE.write_text(json.dumps(by_building) + "\n")
+
+    observed = []
+    for u in units:
+        beds, price = summary(u)
+        url = BASE + u["url"]
+        observed.append({"id": url, "address": u["post_title"], "price": price, "beds": beds,
+                         "sqft": (sizes.get(url) or [None] * 3)[2], "hood": (u.get("neightborhood") or "").lower(), "url": url})
+    history.record("rentsfnow", observed, complete=bool(units))
 
     if first_run:
         print("First run: seeded current units without notifying.")

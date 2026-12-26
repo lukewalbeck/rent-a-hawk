@@ -9,7 +9,7 @@ on:
         description: "Run mode"
         type: choice
         default: normal
-        options: [normal, test-notify, notify-existing, dry-run]
+        options: [normal, test-notify, notify-existing, dry-run, predict, backfill]
 
 permissions:
   contents: write
@@ -38,9 +38,10 @@ jobs:
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python rsfn_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
+        run: python rsfn_watch.py ${{ contains(fromJSON('["dry-run", "predict", "backfill"]'), inputs.mode) && '--dry-run --recheck' || '' }}
 
       - name: Check Craigslist
+        if: inputs.mode != 'predict' && inputs.mode != 'backfill'
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -53,7 +54,7 @@ jobs:
           esac
 
       - name: Check Zillow/Trulia alert emails
-        if: inputs.mode != 'test-notify' && inputs.mode != 'dry-run'
+        if: contains(fromJSON('["normal", "notify-existing", ""]'), inputs.mode)
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -67,14 +68,29 @@ jobs:
         continue-on-error: true
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python appfolio_watch.py ${{ inputs.mode == 'dry-run' && '--dry-run --recheck' || '' }}
+        run: python appfolio_watch.py ${{ contains(fromJSON('["dry-run", "predict", "backfill"]'), inputs.mode) && '--dry-run --recheck' || '' }}
+
+      # Optional extra: a failure here never blocks the watchers. Every run adds what it saw
+      # to history.json; predictions.json is rebuilt weekly, or on demand with mode predict.
+      - name: Update history and predictions
+        if: inputs.mode != 'test-notify' && inputs.mode != 'dry-run'
+        continue-on-error: true
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          case "${{ inputs.mode }}" in
+            predict)  python predict.py --push ;;
+            backfill) python predict.py --backfill ;;
+            *)        python predict.py --update --push ;;
+          esac
 
       - name: Save seen listings
         if: inputs.mode != 'dry-run'
         run: |
           git config user.name "rent-a-hawk-bot"
           git config user.email "rent-a-hawk-bot@users.noreply.github.com"
-          git add seen.json
+          git add seen.json pushed.json
+          for f in history.json predictions.json; do [ -f $f ] && git add $f; done
           git diff --cached --quiet && exit 0
           git commit -m "Update seen listings [skip ci]"
           for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep 5; done
