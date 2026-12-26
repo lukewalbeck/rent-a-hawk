@@ -6567,12 +6567,13 @@
    "address": "1547 clay",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "city of san francisco",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:8KRo9jvxLQSH7KQBsh4Rkn": "2026-12-26",
     "craigslist:wuNmCt7itXVkXiK8qgrQYT": "2026-12-26"
    },
    "removed_dates": [],
@@ -6584,7 +6585,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill/wuNmCt7itXVkXiK8qgrQYT"
+    "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill/wuNmCt7itXVkXiK8qgrQYT",
+    "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill/8KRo9jvxLQSH7KQBsh4Rkn"
    ],
    "sources": [
     "craigslist"
@@ -25118,12 +25120,13 @@
    "address": "805 rutland",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "city of san francisco",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:aMD1zsw31u33bXGcRXQCk6": "2026-12-26",
     "craigslist:p5ZJgPXXaDkKfAuUczhDQe": "2026-12-26"
    },
    "removed_dates": [],
@@ -25131,11 +25134,16 @@
     [
      "2026-12-26",
      980
+    ],
+    [
+     "2026-12-26",
+     1000
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-55-senior-housing-modern/p5ZJgPXXaDkKfAuUczhDQe"
+    "https://www.craigslist.org/view/d/san-francisco-55-senior-housing-modern/p5ZJgPXXaDkKfAuUczhDQe",
+    "https://www.craigslist.org/view/d/san-francisco-55-senior-housing-modern/aMD1zsw31u33bXGcRXQCk6"
    ],
    "sources": [
     "craigslist"
