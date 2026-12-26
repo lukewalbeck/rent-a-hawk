@@ -13750,6 +13750,35 @@
    "sqft": null,
    "unit": ""
   },
+  "269 frederick|?2bd": {
+   "address": "269 frederick",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:h2TPSorxLyqBWQtJqyFxES": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2155
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautiful-2br-2ba-flat-in/h2TPSorxLyqBWQtJqyFxES"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "27 midway|?bd": {
    "address": "27 midway",
    "beds": null,
