@@ -5455,6 +5455,35 @@
    "sqft": null,
    "unit": "7"
   },
+  "1471 washington|202": {
+   "address": "1471 washington",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:xbNgeHQ6TX2MC17HgGEZDE": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1145
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-premier-nob-hill/xbNgeHQ6TX2MC17HgGEZDE"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "202"
+  },
   "1472 filbert russian hill|?bd": {
    "address": "1472 filbert russian hill",
    "beds": null,
@@ -14831,6 +14860,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "3099 washington|?2bd": {
+   "address": "3099 washington",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:xe9T8ABRn7SUTATWhiQ61P": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/xe9T8ABRn7SUTATWhiQ61P"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
