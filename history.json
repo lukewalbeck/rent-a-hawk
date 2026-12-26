@@ -9154,6 +9154,35 @@
    "sqft": 928,
    "unit": ""
   },
+  "1825 beach|?2bd": {
+   "address": "1825 beach",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:eDwFkBx8EmdXQWnjCxcdvw": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-recently-updated-bedroom/eDwFkBx8EmdXQWnjCxcdvw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1825 mission|?bd": {
    "address": "1825 mission",
    "beds": null,
@@ -20109,6 +20138,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "5141 geary|?4bd": {
+   "address": "5141 geary",
+   "beds": 4,
+   "first_seen": "2026-12-26",
+   "hood": null,
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/5139-5141-Geary-Blvd-94118/home/190668252?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODI5MzU5OF82JmxpbHJfc2NvcmU9MC4wODMzODQyNjc5ODU4MjA3NyZsaXN0aW5nX2lkPTIyODcwMzM2NyZwb3NpdGlvbj0wJnByb3BlcnR5X2lkPTE5MDY2ODI1MiZ1cGRhdGVfdHlwZT05Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 3180,
    "unit": ""
   },
   "516 ellis|?bd": {
