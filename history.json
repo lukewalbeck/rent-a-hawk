@@ -14571,6 +14571,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3042 california|?1bd": {
+   "address": "3042 california",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:6jDH5Pmjjj7QP4Py2FjQXA": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1390
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-cozy-touch-to-the-living/6jDH5Pmjjj7QP4Py2FjQXA"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "305 oak|5": {
    "address": "305 oak",
    "beds": 1,
