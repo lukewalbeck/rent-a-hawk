@@ -5173,6 +5173,35 @@
    "sqft": null,
    "unit": ""
   },
+  "143 byxbee|?1bd": {
+   "address": "143 byxbee",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:fYEquatrsuqRxrmA8HnHuv": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1380
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/daly-city-single-newly-furnished-fully/fYEquatrsuqRxrmA8HnHuv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1431 grove|?bd": {
    "address": "1431 grove",
    "beds": null,
@@ -15726,6 +15755,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "312 avalon|?2bd": {
+   "address": "312 avalon",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:78DhxTUJZpqzigij6o6edF": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-mid-century-home/78DhxTUJZpqzigij6o6edF"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 225,
    "unit": ""
   },
   "312 baker|314a": {
