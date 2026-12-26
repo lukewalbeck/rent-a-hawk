@@ -6088,6 +6088,35 @@
    "sqft": null,
    "unit": "7"
   },
+  "1524 jackson|?2bd": {
+   "address": "1524 jackson",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:1u1w6wiHkhDqX5vMajHXwU": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-title-luxury-bedroom/1u1w6wiHkhDqX5vMajHXwU"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1524 jackson|?bd": {
    "address": "1524 jackson",
    "beds": null,
@@ -11806,6 +11835,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "2345 jackson|?1bd": {
+   "address": "2345 jackson",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:43nfkQmCzLm4WQGhbSo168": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1020
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-feel-at-home-in-this/43nfkQmCzLm4WQGhbSo168"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -20335,6 +20393,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "564 lombard|?2bd": {
+   "address": "564 lombard",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:6NSpiTciSC5Hwc5ShR5hzj": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1450
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-recently-remodeled-great/6NSpiTciSC5Hwc5ShR5hzj"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 230,
    "unit": ""
   },
   "565 geary|?bd": {
