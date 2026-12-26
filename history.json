@@ -2339,6 +2339,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1187 oak|?1bd": {
+   "address": "1187 oak",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:76vgdHvSigwrXSPCdsrC6U": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-and-inviting-bed/76vgdHvSigwrXSPCdsrC6U"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1187 oak|?2bd": {
    "address": "1187 oak",
    "beds": 2,
@@ -24596,6 +24625,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "799 s van ness|?1bd": {
+   "address": "799 s van ness",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:vp4T3dUNUdyBmjjij5CRSi": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1050
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-brand-new-luxury-bedroom/vp4T3dUNUdyBmjjij5CRSi"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
