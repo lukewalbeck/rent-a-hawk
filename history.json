@@ -6127,7 +6127,8 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:1u1w6wiHkhDqX5vMajHXwU": "2026-12-26"
+    "craigslist:1u1w6wiHkhDqX5vMajHXwU": "2026-12-26",
+    "craigslist:sbNfE8wiHJ6ZifZnYzF1Gs": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6138,7 +6139,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-title-luxury-bedroom/1u1w6wiHkhDqX5vMajHXwU"
+    "https://www.craigslist.org/view/d/san-francisco-title-luxury-bedroom/1u1w6wiHkhDqX5vMajHXwU",
+    "https://www.craigslist.org/view/d/san-francisco-title-luxury-bedroom/sbNfE8wiHJ6ZifZnYzF1Gs"
    ],
    "sources": [
     "craigslist"
@@ -18491,6 +18493,35 @@
    "sqft": null,
    "unit": ""
   },
+  "450 loma vista|?2bd": {
+   "address": "450 loma vista",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "pacifica, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:6xYDn5d7ziqcmpb4jAgFdG": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-desirable/6xYDn5d7ziqcmpb4jAgFdG"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "4533 20th st|?bd": {
    "address": "4533 20th st",
    "beds": null,
@@ -22796,6 +22827,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "698 bush|500": {
+   "address": "698 bush",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:evfUBvLZXRDotzpnfV9PRi": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     960
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/evfUBvLZXRDotzpnfV9PRi"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "500"
   },
   "698 bush|?bd": {
    "address": "698 bush",
