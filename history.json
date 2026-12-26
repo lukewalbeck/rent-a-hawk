@@ -14639,10 +14639,15 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:6jDH5Pmjjj7QP4Py2FjQXA": "2026-12-26"
+    "craigslist:6jDH5Pmjjj7QP4Py2FjQXA": "2026-12-26",
+    "craigslist:r6Kqxvn2HjqrnHZFj1Joj6": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-26",
+     1150
+    ],
     [
      "2026-12-26",
      1390
@@ -14650,7 +14655,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-cozy-touch-to-the-living/6jDH5Pmjjj7QP4Py2FjQXA"
+    "https://www.craigslist.org/view/d/san-francisco-cozy-touch-to-the-living/6jDH5Pmjjj7QP4Py2FjQXA",
+    "https://www.craigslist.org/view/d/san-francisco-cozy-touch-to-the-living/r6Kqxvn2HjqrnHZFj1Joj6"
    ],
    "sources": [
     "craigslist"
@@ -17500,6 +17506,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "400 davey glen|?1bd": {
+   "address": "400 davey glen",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:jMLTd31iz2thhDGzzJryLg": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/belmont-the-community-is-located-in-the/jMLTd31iz2thhDGzzJryLg"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -20945,16 +20980,21 @@
    "address": "600 portola",
    "beds": 2,
    "first_seen": "2026-12-26",
-   "hood": "city of san francisco",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-26",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:3atRzqmLgX9stEcKQfGJUh": "2026-12-26",
     "craigslist:s7Ay4UgaWANJtzTLyeeXCf": "2026-12-26"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-26",
+     1450
+    ],
     [
      "2026-12-26",
      1785
@@ -20962,7 +21002,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-updated-bedroom-15/s7Ay4UgaWANJtzTLyeeXCf"
+    "https://www.craigslist.org/view/d/san-francisco-updated-bedroom-15/s7Ay4UgaWANJtzTLyeeXCf",
+    "https://www.craigslist.org/view/d/san-francisco-beautifully-updated/3atRzqmLgX9stEcKQfGJUh"
    ],
    "sources": [
     "craigslist"
