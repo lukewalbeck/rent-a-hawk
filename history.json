@@ -3995,6 +3995,35 @@
    "sqft": null,
    "unit": "606"
   },
+  "1340 lombard|?1bd": {
+   "address": "1340 lombard",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "russian hill / polk gulch",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:xzeqsNqskan3ELvPuDdqoW": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4895
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/xzeqsNqskan3ELvPuDdqoW"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1344 eddy|?bd": {
    "address": "1344 eddy",
    "beds": null,
@@ -4870,6 +4899,35 @@
    ],
    "sqft": null,
    "unit": "607"
+  },
+  "1405 franklin|?1bd": {
+   "address": "1405 franklin",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "lower pac heights",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:tHADQws8SRxedJohgACvFA": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     3795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-lafayette-park/tHADQws8SRxedJohgACvFA"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1405 franklin|?bd": {
    "address": "1405 franklin",
@@ -11070,6 +11128,35 @@
    "sqft": null,
    "unit": "7"
   },
+  "2120 clement|?1bd": {
+   "address": "2120 clement",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "richmond / 21st ave @ clement",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:3ahUzg2oxgLbprZFcU7TDw": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-and-sunny-south/3ahUzg2oxgLbprZFcU7TDw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2126 43rd ave|?bd": {
    "address": "2126 43rd ave",
    "beds": null,
@@ -13066,6 +13153,35 @@
    ],
    "sqft": 528,
    "unit": "201"
+  },
+  "25 capra|?1bd": {
+   "address": "25 capra",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "marina",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:mZ5Hf5iRDvUiL7LyWTc7Zm": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     5595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/mZ5Hf5iRDvUiL7LyWTc7Zm"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "25 capra|?bd": {
    "address": "25 capra",
@@ -26049,6 +26165,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "835 pine|?1bd": {
+   "address": "835 pine",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:5vMK9PyVHKVi9dCMAUZGUZ": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     4495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-steps-from-fidi-bright/5vMK9PyVHKVi9dCMAUZGUZ"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
