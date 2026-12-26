@@ -6412,6 +6412,35 @@
    "sqft": null,
    "unit": "a"
   },
+  "1545 taylor|?2bd": {
+   "address": "1545 taylor",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:9suirobGd1tLt4fTnSjeHv": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     2995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newly-updated-bed-bath/9suirobGd1tLt4fTnSjeHv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1547 clay|?bd": {
    "address": "1547 clay",
    "beds": null,
@@ -6642,6 +6671,35 @@
    ],
    "sqft": null,
    "unit": "b"
+  },
+  "1560 sacramento|?1bd": {
+   "address": "1560 sacramento",
+   "beds": 1,
+   "first_seen": "2026-12-26",
+   "hood": "nob hill",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:pogyNsZ7BgRkJwZWSRJxQF": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     880
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-classic-bedroom/pogyNsZ7BgRkJwZWSRJxQF"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1560 sacramento|?bd": {
    "address": "1560 sacramento",
@@ -17736,6 +17794,35 @@
    "sqft": null,
    "unit": ""
   },
+  "4041 mission|?2bd": {
+   "address": "4041 mission",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:4DxQphpq8xLo9wBFgWpjCN": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1100-mo-beautifully/4DxQphpq8xLo9wBFgWpjCN"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 170,
+   "unit": ""
+  },
   "409 laguna hayes valley|?bd": {
    "address": "409 laguna hayes valley",
    "beds": null,
@@ -24147,6 +24234,35 @@
    ],
    "sqft": null,
    "unit": "1362-4"
+  },
+  "781 broadway|?2bd": {
+   "address": "781 broadway",
+   "beds": 2,
+   "first_seen": "2026-12-26",
+   "hood": "san francisco",
+   "last_seen": "2026-12-26",
+   "listed_dates": [
+    "2026-12-26"
+   ],
+   "live_on": {
+    "craigslist:wCLvsisVHpGcaw9rmJHcSw": "2026-12-26"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-26",
+     1958
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-experience-two-bedroom/wCLvsisVHpGcaw9rmJHcSw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "782 sanches|?bd": {
    "address": "782 sanches",
