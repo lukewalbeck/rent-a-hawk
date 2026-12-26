@@ -5447,6 +5447,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1435 clement|1435": {
+   "address": "1435 clement",
+   "beds": 2,
+   "first_seen": "2026-10-29",
+   "hood": null,
+   "last_seen": "2026-10-29",
+   "listed_dates": [
+    "2026-10-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-10-29",
+     5900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://listing-tools.hotpads.com/1435-clement-st-san-francisco-ca-94118-snw2w6/1435/pad"
+   ],
+   "sources": [
+    "research"
+   ],
+   "sqft": null,
+   "unit": "1435"
+  },
   "1440 broadway|304": {
    "address": "1440 broadway",
    "beds": null,
@@ -8832,6 +8859,36 @@
    "sqft": null,
    "unit": ""
   },
+  "1770 broadway|405": {
+   "address": "1770 broadway",
+   "approx_dates": [
+    "2026-12-24"
+   ],
+   "beds": 0,
+   "first_seen": "2026-12-24",
+   "hood": null,
+   "last_seen": "2026-12-24",
+   "listed_dates": [
+    "2026-12-24"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-24",
+     4795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zillow.com/apartments/san-francisco-ca/broadway-crown-towers-apartments/Cgw6f9/"
+   ],
+   "sources": [
+    "research"
+   ],
+   "sqft": 500,
+   "unit": "405"
+  },
   "179 dolores mission dolores|?bd": {
    "address": "179 dolores mission dolores",
    "beds": null,
@@ -9841,6 +9898,37 @@
    ],
    "sqft": 1560,
    "unit": ""
+  },
+  "1890 clay|504": {
+   "address": "1890 clay",
+   "beds": 0,
+   "first_seen": "2026-11-19",
+   "hood": null,
+   "last_seen": "2026-11-24",
+   "listed_dates": [
+    "2026-11-19"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-11-19",
+     3067
+    ],
+    [
+     "2026-11-24",
+     3653
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zillow.com/homedetails/1890-Clay-St-APT-504-San-Francisco-CA-94109/2091992630_zpid/"
+   ],
+   "sources": [
+    "research"
+   ],
+   "sqft": null,
+   "unit": "504"
   },
   "19 rutledge|?bd": {
    "address": "19 rutledge",
@@ -19242,6 +19330,33 @@
    "sqft": null,
    "unit": ""
   },
+  "434 lombard|434": {
+   "address": "434 lombard",
+   "beds": 2,
+   "first_seen": "2026-11-24",
+   "hood": null,
+   "last_seen": "2026-11-24",
+   "listed_dates": [
+    "2026-11-24"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-11-24",
+     7800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zillow.com/homedetails/434-Lombard-St-434-San-Francisco-CA-94133/466784954_zpid/"
+   ],
+   "sources": [
+    "research"
+   ],
+   "sqft": null,
+   "unit": "434"
+  },
   "434 minna|?bd": {
    "address": "434 minna",
    "beds": null,
@@ -28164,5 +28279,5 @@
   }
  },
  "version": 1,
- "watchlist_events": "2026-12-25"
+ "watchlist_events": "2026-12-26"
 }
