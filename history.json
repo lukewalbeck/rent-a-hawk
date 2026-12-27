@@ -2584,12 +2584,13 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "san francisco",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
     "craigslist:9b5qi6YahUv8X8eDzFndym": "2026-12-26",
+    "craigslist:fRZigBKVEEt7X1uNC1afPh": "2026-12-27",
     "craigslist:skMphXagDoUsPNdbjwPFek": "2026-12-26"
    },
    "removed_dates": [],
@@ -2601,12 +2602,17 @@
     [
      "2026-12-26",
      1916
+    ],
+    [
+     "2026-12-27",
+     1800
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-classic-2br2ba-apartment/skMphXagDoUsPNdbjwPFek",
-    "https://www.craigslist.org/view/d/san-francisco-bright-bed-bath-apartment/9b5qi6YahUv8X8eDzFndym"
+    "https://www.craigslist.org/view/d/san-francisco-bright-bed-bath-apartment/9b5qi6YahUv8X8eDzFndym",
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom/fRZigBKVEEt7X1uNC1afPh"
    ],
    "sources": [
     "craigslist"
@@ -7077,6 +7083,7 @@
    "live_on": {
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-27",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-27",
+    "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-27",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-27",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-27"
    },
@@ -7104,7 +7111,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35"
    ],
    "sources": [
     "craigslist"
@@ -12556,6 +12564,35 @@
    "sqft": null,
    "unit": ""
   },
+  "224 guttenberg|1": {
+   "address": "224 guttenberg",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:dFXGWupSKMBY8taU7m5gj6": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1735
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bed-bath-is-conveniently/dFXGWupSKMBY8taU7m5gj6"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "1"
+  },
   "2240 bryant|49": {
    "address": "2240 bryant",
    "beds": null,
@@ -17413,6 +17450,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "3232 gough|?2bd": {
+   "address": "3232 gough",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:pKNjmarGgKcZ7NR8vwrJcZ": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1650
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/pKNjmarGgKcZ7NR8vwrJcZ"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -24544,6 +24610,35 @@
    ],
    "sqft": null,
    "unit": "6"
+  },
+  "655 powell|?1bd": {
+   "address": "655 powell",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "nob hill",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:j3sAPBFfxbkET9vL9SxeCk": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1325
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-bedroom-1bath/j3sAPBFfxbkET9vL9SxeCk"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "655 stockton apartments suites downtown|?bd": {
    "address": "655 stockton apartments suites downtown",
