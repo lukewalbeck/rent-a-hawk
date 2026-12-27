@@ -15288,6 +15288,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2742 pacheco|?2bd": {
+   "address": "2742 pacheco",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:58XFn6L4VAUqTyvs2gRJx5": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1490
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/concord-your-dream-condo-bedroom/58XFn6L4VAUqTyvs2gRJx5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "275 turk|?1bd": {
    "address": "275 turk",
    "beds": 1,
@@ -17745,6 +17774,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "33 midway|301": {
+   "address": "33 midway",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:mpz9WPMYupCfXw4VaiRqwq": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2190
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-2br-15-condo-at/mpz9WPMYupCfXw4VaiRqwq"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "301"
   },
   "330 23rd ave|?bd": {
    "address": "330 23rd ave",
@@ -27249,6 +27307,35 @@
    "sqft": null,
    "unit": ""
   },
+  "822 union|?2bd": {
+   "address": "822 union",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "russian hill",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:nALjNqmfe7n9pucELHTm3y": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1825
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-unique-remodeled-bed-unit/nALjNqmfe7n9pucELHTm3y"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "825 post|106": {
    "address": "825 post",
    "beds": null,
@@ -29020,12 +29107,13 @@
    "address": "975 burnett",
    "beds": 1,
    "first_seen": "2026-12-27",
-   "hood": "san francisco",
+   "hood": "city of san francisco",
    "last_seen": "2026-12-27",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:bxVkwdZJ5FiyKGRrAyBP8z": "2026-12-27",
     "craigslist:ofbBXYmvBEdJBxtkUroHS9": "2026-12-27"
    },
    "removed_dates": [],
@@ -29033,11 +29121,16 @@
     [
      "2026-12-27",
      945
+    ],
+    [
+     "2026-12-27",
+     1365
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-top-floor-one-bedroom/ofbBXYmvBEdJBxtkUroHS9"
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-one-bedroom/ofbBXYmvBEdJBxtkUroHS9",
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-one-bedroom/bxVkwdZJ5FiyKGRrAyBP8z"
    ],
    "sources": [
     "craigslist"
