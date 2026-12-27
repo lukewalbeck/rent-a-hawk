@@ -14755,6 +14755,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2715 franklin|?1bd": {
+   "address": "2715 franklin",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:dby1CfY8oKwmS71g11vMAU": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautiful-1br-apartment/dby1CfY8oKwmS71g11vMAU"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2719 hyde|?bd": {
    "address": "2719 hyde",
    "beds": null,
