@@ -9413,6 +9413,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1812 broadway|?7bd": {
+   "address": "1812 broadway",
+   "beds": 7,
+   "first_seen": "2026-12-27",
+   "hood": null,
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1812-Broadway-94109/home/2018118?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODM5NDkzNV82JmxpbHJfc2NvcmU9MC4wMjk0MjAwNzk2NjMzOTU4OCZsaXN0aW5nX2lkPTIyNDk4MjE1MSZwb3NpdGlvbj0wJnByb3BlcnR5X2lkPTIwMTgxMTgmdXBkYXRlX3R5cGU9NSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 5108,
+   "unit": ""
+  },
   "1814 broadway|?bd": {
    "address": "1814 broadway",
    "beds": null,
@@ -12810,6 +12837,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2301 polk|7": {
+   "address": "2301 polk",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:nxxfrFKWjbJwsNiCq2bd45": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-nice-one-bedroom/nxxfrFKWjbJwsNiCq2bd45"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "7"
   },
   "2305 webster|?bd": {
    "address": "2305 webster",
