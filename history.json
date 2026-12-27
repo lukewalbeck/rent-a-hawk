@@ -3952,7 +3952,8 @@
    "live_on": {
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-27",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-27",
-    "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-27"
+    "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-27",
+    "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3977,12 +3978,13 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/5gMrzzxJiz8o1bYFa1XMVr",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 762,
+   "sqft": 773,
    "unit": ""
   },
   "1333 gough|?bd": {
@@ -6918,6 +6920,7 @@
    "live_on": {
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-27",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-27",
+    "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-27",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-27"
    },
    "removed_dates": [],
@@ -6943,7 +6946,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P"
    ],
    "sources": [
     "craigslist"
@@ -11600,7 +11604,8 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-27"
+    "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-27",
+    "craigslist:jkoUge2S4pxocP1svDFZvL": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
@@ -11611,7 +11616,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-north-beach/fz1wwthox2ehhUX7obbBJp"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-north-beach/fz1wwthox2ehhUX7obbBJp",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/jkoUge2S4pxocP1svDFZvL"
    ],
    "sources": [
     "craigslist"
