@@ -25053,6 +25053,33 @@
    "sqft": null,
    "unit": ""
   },
+  "747 19th ave|?3bd": {
+   "address": "747 19th ave",
+   "beds": 3,
+   "first_seen": "2026-12-27",
+   "hood": null,
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     7995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/747-19th-Ave-94121/apartment/622119?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTgzMzczMTFfMTcmbGlscl9zY29yZT0wLjU3NDk5OTk4ODA3OTA3MSZsb2dpbl9pZD0xMTIzNDUyNTMmcG9zaXRpb249NSZwcm9wZXJ0eV9pZD02MjIxMTkmcmVudGFsX2lkPWVmNGJjMjlhLWZhMTUtNDMyNC1iZDAyLTNhZTY1MWNkZDgwMiZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1500,
+   "unit": ""
+  },
   "747 geary|?bd": {
    "address": "747 geary",
    "beds": null,
