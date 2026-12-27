@@ -7874,6 +7874,35 @@
    "sqft": null,
    "unit": ""
   },
+  "167 fair oaks|2": {
+   "address": "167 fair oaks",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:o9HBH663oeDF6EFZtbksg5": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-2ba-with-in/o9HBH663oeDF6EFZtbksg5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "2"
+  },
   "167 fair oaks|?bd": {
    "address": "167 fair oaks",
    "beds": null,
@@ -13535,6 +13564,35 @@
    ],
    "sqft": null,
    "unit": "1"
+  },
+  "2425 buchanan|201": {
+   "address": "2425 buchanan",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:9uyk7irbp4XtbATtL4LTPg": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5195
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-1br-1ba/9uyk7irbp4XtbATtL4LTPg"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "201"
   },
   "2425 buchanan|?bd": {
    "address": "2425 buchanan",
