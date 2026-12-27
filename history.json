@@ -4170,10 +4170,15 @@
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:dxAhpAAGmPMW48a6Qnu3dk": "2026-12-27",
     "craigslist:iz27FdQmbwUCETEeskTuMi": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-27",
+     2260
+    ],
     [
      "2026-12-27",
      2795
@@ -4181,7 +4186,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-1ba/iz27FdQmbwUCETEeskTuMi"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-1ba/iz27FdQmbwUCETEeskTuMi",
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-top-floor-2br/dxAhpAAGmPMW48a6Qnu3dk"
    ],
    "sources": [
     "craigslist"
