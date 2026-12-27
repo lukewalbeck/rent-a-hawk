@@ -9575,6 +9575,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1832 mason|?1bd": {
+   "address": "1832 mason",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:2z7PEG1Ff1mszFuaRMBhUY": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-located-on-mason-street/2z7PEG1Ff1mszFuaRMBhUY"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1835 franklin|802": {
    "address": "1835 franklin",
    "beds": null,
