@@ -20334,6 +20334,35 @@
    "sqft": null,
    "unit": ""
   },
+  "495 3rd ave|?1bd": {
+   "address": "495 3rd ave",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2040
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba-apartment/ouD1NNHLdk7jzgS6GSgCF9"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "495 frederick|1": {
    "address": "495 frederick",
    "beds": null,
