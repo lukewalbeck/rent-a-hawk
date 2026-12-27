@@ -18015,6 +18015,35 @@
    "sqft": null,
    "unit": "a"
   },
+  "3515 fillmore|?1bd": {
+   "address": "3515 fillmore",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:1o4Hgo1MpzTqHmHWUkrtj8": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/1o4Hgo1MpzTqHmHWUkrtj8"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3525 clay|?bd": {
    "address": "3525 clay",
    "beds": null,
