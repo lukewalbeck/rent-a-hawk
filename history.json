@@ -1505,6 +1505,35 @@
    "sqft": null,
    "unit": ""
   },
+  "108 mallorca|?2bd": {
+   "address": "108 mallorca",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "marina district",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:coBZ5tsNGfRWgR37uA5nR2": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     2040
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-2br-1ba/coBZ5tsNGfRWgR37uA5nR2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "108 stanford|?bd": {
    "address": "108 stanford",
    "beds": null,
