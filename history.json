@@ -5122,6 +5122,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1408 california|302": {
+   "address": "1408 california",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "nob hill",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:vfRb7vG4tVDqSFy9VQcuaR": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     3295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "302"
+  },
   "1408 california|?bd": {
    "address": "1408 california",
    "beds": null,
@@ -11414,6 +11443,93 @@
    "sqft": null,
    "unit": ""
   },
+  "2110 market|305": {
+   "address": "2110 market",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:pGS1KLsmTyLEu68Y8tDh73": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4895
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-modern-1br-in-castro-in/pGS1KLsmTyLEu68Y8tDh73"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "305"
+  },
+  "2110 market|411": {
+   "address": "2110 market",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:vSy7iSWmxBXCX4F6icqDuS": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-1br-1ba-in-unit/vSy7iSWmxBXCX4F6icqDuS"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "411"
+  },
+  "2110 market|506": {
+   "address": "2110 market",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:6bNVx71AQfnHqNNPEqfKFe": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-stylish-1br-in-castro-in/6bNVx71AQfnHqNNPEqfKFe"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "506"
+  },
   "2111 26th st|101": {
    "address": "2111 26th st",
    "beds": 2,
@@ -15444,6 +15560,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2942 franklin|5": {
+   "address": "2942 franklin",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:xjaXKjvVtq8ZsVzHvJ5m6y": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-2942-franklin-street/xjaXKjvVtq8ZsVzHvJ5m6y"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "5"
   },
   "2942 franklin|?bd": {
    "address": "2942 franklin",
@@ -24689,11 +24834,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:5XmJS3PYiGAJuivngSfLLY": "2026-12-27",
     "craigslist:evfUBvLZXRDotzpnfV9PRi": "2026-12-26"
    },
    "removed_dates": [],
@@ -24701,11 +24847,16 @@
     [
      "2026-12-26",
      960
+    ],
+    [
+     "2026-12-27",
+     3495
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/evfUBvLZXRDotzpnfV9PRi"
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/evfUBvLZXRDotzpnfV9PRi",
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
    ],
    "sources": [
     "craigslist"
@@ -27856,6 +28007,64 @@
    "sqft": null,
    "unit": ""
   },
+  "90 alhambra|204": {
+   "address": "90 alhambra",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:gexrJETZFcUEVKqaAaYUGT": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-marina-district-escape/gexrJETZFcUEVKqaAaYUGT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "204"
+  },
+  "90 alhambra|205": {
+   "address": "90 alhambra",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:pdGqPUhUzRhtohDakgUHxr": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-marina-district-living/pdGqPUhUzRhtohDakgUHxr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "205"
+  },
   "90 alhambra|?bd": {
    "address": "90 alhambra",
    "beds": null,
@@ -28597,6 +28806,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "975 burnett|12": {
+   "address": "975 burnett",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:6vA9jcqVnNXxoKpdJEP3P7": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-one-bedroom/6vA9jcqVnNXxoKpdJEP3P7"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "12"
   },
   "975 burnett|?bd": {
    "address": "975 burnett",
