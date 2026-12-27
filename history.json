@@ -7085,6 +7085,7 @@
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-27",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-27",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-27",
+    "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-27",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-27"
    },
    "removed_dates": [],
@@ -7112,7 +7113,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9"
    ],
    "sources": [
     "craigslist"
@@ -17931,6 +17933,8 @@
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:tT1zxWqYZWs3b7tQNG9Zok": "2026-12-27",
+    "craigslist:x5BPFSEeewGLvYXxFLhvPH": "2026-12-27",
     "craigslist:xzGWijCRVAkjCfcWrn9vyT": "2026-12-27"
    },
    "removed_dates": [],
@@ -17942,7 +17946,9 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-newer-3rd-floor-view/xzGWijCRVAkjCfcWrn9vyT"
+    "https://www.craigslist.org/view/d/san-francisco-newer-3rd-floor-view/xzGWijCRVAkjCfcWrn9vyT",
+    "https://www.craigslist.org/view/d/san-francisco-newer-bed-2bath-flat/tT1zxWqYZWs3b7tQNG9Zok",
+    "https://www.craigslist.org/view/d/san-francisco-view-apartment-to-rent/x5BPFSEeewGLvYXxFLhvPH"
    ],
    "sources": [
     "craigslist"
