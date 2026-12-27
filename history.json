@@ -4954,28 +4954,34 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:eF2NoEtaoJLvXsFcYJfSQ5": "2026-12-26"
+    "craigslist:eF2NoEtaoJLvXsFcYJfSQ5": "2026-12-26",
+    "craigslist:s7sfURbEBW4shpHoTS4Cuy": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-26",
      3000
+    ],
+    [
+     "2026-12-27",
+     3200
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-beautifully-top-floor-bed/eF2NoEtaoJLvXsFcYJfSQ5"
+    "https://www.craigslist.org/view/d/san-francisco-beautifully-top-floor-bed/eF2NoEtaoJLvXsFcYJfSQ5",
+    "https://www.craigslist.org/view/d/san-francisco-beautiful-top-floor-two/s7sfURbEBW4shpHoTS4Cuy"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": null,
+   "sqft": 905,
    "unit": "304"
   },
   "1401 jones apartments suites nob|?bd": {
@@ -29009,6 +29015,35 @@
    ],
    "sqft": null,
    "unit": "12"
+  },
+  "975 burnett|?1bd": {
+   "address": "975 burnett",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:ofbBXYmvBEdJBxtkUroHS9": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     945
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-one-bedroom/ofbBXYmvBEdJBxtkUroHS9"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "975 burnett|?bd": {
    "address": "975 burnett",
