@@ -8587,6 +8587,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1739 washington|?1bd": {
+   "address": "1739 washington",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:sJfzcavWgzqppMSAuNpzoL": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-apt-is/sJfzcavWgzqppMSAuNpzoL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1743 golden gate|?bd": {
    "address": "1743 golden gate",
    "beds": null,
