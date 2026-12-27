@@ -13620,6 +13620,35 @@
    "sqft": null,
    "unit": ""
   },
+  "24874 joyce|?1bd": {
+   "address": "24874 joyce",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:nbMtW2WMR1ydhcntEPsme6": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/hayward-well-maintained-in-law-unit/nbMtW2WMR1ydhcntEPsme6"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "25 bronte|?bd": {
    "address": "25 bronte",
    "beds": null,
@@ -14812,6 +14841,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "275 turk|?1bd": {
+   "address": "275 turk",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:75C2z7L1N6PLCBzHfmwAme": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-apartment/75C2z7L1N6PLCBzHfmwAme"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
