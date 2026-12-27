@@ -503,6 +503,33 @@
    "sqft": null,
    "unit": ""
   },
+  "101 crescent|2104": {
+   "address": "101 crescent",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": null,
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/101-Crescent-Way-94134/unit-2104/home/1795543?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQxMzAwMF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 814,
+   "unit": "2104"
+  },
   "101 polk|?bd": {
    "address": "101 polk",
    "beds": null,
@@ -10880,6 +10907,33 @@
    "sqft": null,
    "unit": ""
   },
+  "2001 mcallister|?2bd": {
+   "address": "2001 mcallister",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": null,
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     7200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2001-McAllister-St-94118/unit-151/home/12399748?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MTI5MDRfMTcmbGlscl9zY29yZT0wLjU3NzQ5OTk4NTY5NDg4NTMmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTMmcHJvcGVydHlfaWQ9MTIzOTk3NDgmcmVudGFsX2lkPWJhYzQ5YjYwLTFjNzItNGNkOC1hMTdhLTJiMDFlZGJiZWU3NCZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 989,
+   "unit": ""
+  },
   "2002 3rd st|117": {
    "address": "2002 3rd st",
    "beds": null,
@@ -18748,6 +18802,33 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "351 buena vista|e": {
+   "address": "351 buena vista",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": null,
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1320
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/351-Buena-Vista-Ave-E-94117/unit-101/home/207482633?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MTI5MDRfMTcmbGlscl9zY29yZT0wLjU3MjQ5OTk5MDQ2MzI1NjgmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTQmcHJvcGVydHlfaWQ9MjA3NDgyNjMzJnJlbnRhbF9pZD04ZTg4YTg0NS0wNGRjLTQ2NjEtOTU1Yy1mODIwODEwNDA1NWQmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 827,
+   "unit": "e"
   },
   "351 valley|?bd": {
    "address": "351 valley",
