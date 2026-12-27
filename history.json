@@ -18112,10 +18112,15 @@
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:1o4Hgo1MpzTqHmHWUkrtj8": "2026-12-27"
+    "craigslist:1o4Hgo1MpzTqHmHWUkrtj8": "2026-12-27",
+    "craigslist:729moJ5HJKWsPNUiabK36f": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-27",
+     1500
+    ],
     [
      "2026-12-27",
      2400
@@ -18123,7 +18128,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/1o4Hgo1MpzTqHmHWUkrtj8"
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/1o4Hgo1MpzTqHmHWUkrtj8",
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-1br-1ba/729moJ5HJKWsPNUiabK36f"
    ],
    "sources": [
     "craigslist"
@@ -20402,10 +20408,15 @@
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27"
+    "craigslist:ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27",
+    "craigslist:xxVhEYbYD5sAy6AWgDfAXp": "2026-12-27"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-27",
+     1540
+    ],
     [
      "2026-12-27",
      2040
@@ -20413,7 +20424,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba-apartment/ouD1NNHLdk7jzgS6GSgCF9"
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba-apartment/ouD1NNHLdk7jzgS6GSgCF9",
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/xxVhEYbYD5sAy6AWgDfAXp"
    ],
    "sources": [
     "craigslist"
