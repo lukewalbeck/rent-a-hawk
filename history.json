@@ -17145,6 +17145,35 @@
    "sqft": null,
    "unit": ""
   },
+  "331 richland|?2bd": {
+   "address": "331 richland",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "bernal heights",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:xzGWijCRVAkjCfcWrn9vyT": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newer-3rd-floor-view/xzGWijCRVAkjCfcWrn9vyT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3315 octavia|?bd": {
    "address": "3315 octavia",
    "beds": null,
