@@ -1888,6 +1888,35 @@
    "sqft": null,
    "unit": ""
   },
+  "112 columbus|?2bd": {
+   "address": "112 columbus",
+   "beds": 2,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:298tBL287eKqZJz6wWDW1G": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-bath/298tBL287eKqZJz6wWDW1G"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1120 jackson|7": {
    "address": "1120 jackson",
    "beds": null,
@@ -3871,6 +3900,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1330 union|3": {
+   "address": "1330 union",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "russian hill",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:jAQ2Df3besYfk7mNU3bQ77": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-haven-in/jAQ2Df3besYfk7mNU3bQ77"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "3"
   },
   "1330 union|?bd": {
    "address": "1330 union",
@@ -12640,6 +12698,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2242 polk|403": {
+   "address": "2242 polk",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "russian hill",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:qnDVW1NAXTzMYxxG2spA5x": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4895
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-polk-street-perfection/qnDVW1NAXTzMYxxG2spA5x"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "403"
   },
   "2242 polk|?bd": {
    "address": "2242 polk",
@@ -25067,6 +25154,64 @@
    "sqft": null,
    "unit": ""
   },
+  "706 presidio|308": {
+   "address": "706 presidio",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:nsvRTJpFCKj27WQN1St9m7": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-corner-1br-dishwasher/nsvRTJpFCKj27WQN1St9m7"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "308"
+  },
+  "706 presidio|?1bd": {
+   "address": "706 presidio",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:k9UVGwqT23s9tXggCv9Uqn": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     1295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-welcoming-bedroom/k9UVGwqT23s9tXggCv9Uqn"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "708 21st ave|?bd": {
    "address": "708 21st ave",
    "beds": null,
@@ -25701,6 +25846,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "750 guerrero|10": {
+   "address": "750 guerrero",
+   "beds": 1,
+   "first_seen": "2026-12-27",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-27",
+   "listed_dates": [
+    "2026-12-27"
+   ],
+   "live_on": {
+    "craigslist:qSYBbVcrXgvqYDbUQK5WY3": "2026-12-27"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-27",
+     5495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom/qSYBbVcrXgvqYDbUQK5WY3"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "10"
   },
   "750 guerrero|?bd": {
    "address": "750 guerrero",
