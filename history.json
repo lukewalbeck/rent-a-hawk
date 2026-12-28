@@ -24971,6 +24971,35 @@
    "sqft": null,
    "unit": ""
   },
+  "655 powell|?2bd": {
+   "address": "655 powell",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:cxfKkYCkbamZoESLnuw9op": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-residence-2bed/cxfKkYCkbamZoESLnuw9op"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "655 stockton apartments suites downtown|?bd": {
    "address": "655 stockton apartments suites downtown",
    "beds": null,
