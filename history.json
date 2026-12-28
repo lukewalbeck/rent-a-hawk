@@ -8027,6 +8027,35 @@
    "sqft": null,
    "unit": "4"
   },
+  "160 mallorca|?1bd": {
+   "address": "160 mallorca",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:mdtnAsgzNJMfarXCkLGcNa": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautifully-redone-bd-in/mdtnAsgzNJMfarXCkLGcNa"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "160 mallorca|?bd": {
    "address": "160 mallorca",
    "beds": null,
@@ -19112,6 +19141,7 @@
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:4iBFEzaS77mGUdDR6n3HYs": "2026-12-28",
     "craigslist:tT1zxWqYZWs3b7tQNG9Zok": "2026-12-28",
     "craigslist:x5BPFSEeewGLvYXxFLhvPH": "2026-12-28",
     "craigslist:xzGWijCRVAkjCfcWrn9vyT": "2026-12-28"
@@ -19127,7 +19157,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-newer-3rd-floor-view/xzGWijCRVAkjCfcWrn9vyT",
     "https://www.craigslist.org/view/d/san-francisco-newer-bed-2bath-flat/tT1zxWqYZWs3b7tQNG9Zok",
-    "https://www.craigslist.org/view/d/san-francisco-view-apartment-to-rent/x5BPFSEeewGLvYXxFLhvPH"
+    "https://www.craigslist.org/view/d/san-francisco-view-apartment-to-rent/x5BPFSEeewGLvYXxFLhvPH",
+    "https://www.craigslist.org/view/d/san-francisco-bed-bath-appartment-for/4iBFEzaS77mGUdDR6n3HYs"
    ],
    "sources": [
     "craigslist"
