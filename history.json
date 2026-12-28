@@ -2359,6 +2359,35 @@
     }
    ]
   },
+  "1165 francisco|?2bd": {
+   "address": "1165 francisco",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:suAGCtsUACT2QB2kHxNeRy": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newly-remodeled-bedroom/suAGCtsUACT2QB2kHxNeRy"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1165 francisco|?bd": {
    "address": "1165 francisco",
    "beds": null,
@@ -5706,6 +5735,35 @@
    "sqft": null,
    "unit": "304"
   },
+  "1445 lyon|?1bd": {
+   "address": "1445 lyon",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:bY9bmE2PLk1V4rU6f6QPAE": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-victorian/bY9bmE2PLk1V4rU6f6QPAE"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "145 fell|?bd": {
    "address": "145 fell",
    "beds": null,
@@ -7119,6 +7177,7 @@
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-28",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-28",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-28",
+    "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-28",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-28",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-28",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28"
@@ -7157,7 +7216,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven"
    ],
    "sources": [
     "craigslist"
@@ -20942,6 +21002,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "467 42nd st|a": {
+   "address": "467 42nd st",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "richmond, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:v3Pu7uWp8x4n1nEM3pdxnT": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     935
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/richmond-brand-new-bedroom-bathroom-adu/v3Pu7uWp8x4n1nEM3pdxnT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "a"
   },
   "467 paris|?bd": {
    "address": "467 paris",
