@@ -1711,6 +1711,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1096 pine|503": {
+   "address": "1096 pine",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:aP8t5NKsRticaRiHuh6tfJ": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     3388
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-top-floor-two/aP8t5NKsRticaRiHuh6tfJ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 900,
+   "unit": "503"
+  },
   "11 belden|?bd": {
    "address": "11 belden",
    "beds": null,
@@ -24836,7 +24865,8 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:c49QwCtQKGvoRGR4CKs7MD": "2026-12-28"
+    "craigslist:c49QwCtQKGvoRGR4CKs7MD": "2026-12-28",
+    "craigslist:ofCqKvWSCiCu1YDTNdkf82": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
@@ -24847,7 +24877,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/c49QwCtQKGvoRGR4CKs7MD"
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/c49QwCtQKGvoRGR4CKs7MD",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/ofCqKvWSCiCu1YDTNdkf82"
    ],
    "sources": [
     "craigslist"
