@@ -3616,6 +3616,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1271 9th ave|?2bd": {
+   "address": "1271 9th ave",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:nHhAbthu8Qi8oPCVZiCg6H": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     880
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-with/nHhAbthu8Qi8oPCVZiCg6H"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1273 ruckman|?bd": {
    "address": "1273 ruckman",
    "beds": null,
@@ -8834,6 +8863,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1730 vallejo|4": {
+   "address": "1730 vallejo",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:rBULUGjZTbUPhBataiCpPS": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-bedroom-in/rBULUGjZTbUPhBataiCpPS"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "4"
+  },
   "1731 15th st|?bd": {
    "address": "1731 15th st",
    "beds": null,
@@ -9467,6 +9525,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1795 chestnut|7": {
+   "address": "1795 chestnut",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:1NTtgM1dppCu8dCA3GTFbX": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bd-ba-in-prime/1NTtgM1dppCu8dCA3GTFbX"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "7"
   },
   "1795 chestnut|?2bd": {
    "address": "1795 chestnut",
@@ -10717,6 +10804,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1915 california|202": {
+   "address": "1915 california",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:gSqQLCbFrMa5qYjqR1rCf7": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-br-ba-apartment-in/gSqQLCbFrMa5qYjqR1rCf7"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "202"
   },
   "1915 green|105": {
    "address": "1915 green",
@@ -23166,6 +23282,35 @@
    ],
    "sqft": 850,
    "unit": "52"
+  },
+  "560 26th ave|?2bd": {
+   "address": "560 26th ave",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:xAZ23pdJxFNyH3FP2MWwYc": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-2br-1ba-with/xAZ23pdJxFNyH3FP2MWwYc"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 0,
+   "unit": ""
   },
   "561 41st ave|2": {
    "address": "561 41st ave",
