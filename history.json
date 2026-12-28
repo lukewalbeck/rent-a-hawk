@@ -364,6 +364,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1000 chestnut|?1bd": {
+   "address": "1000 chestnut",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5508
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/982dDwLEw2BzrQSMiRbDAt"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1000 chestnut|?bd": {
    "address": "1000 chestnut",
    "beds": null,
@@ -16204,6 +16233,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2620 mcallister|b": {
+   "address": "2620 mcallister",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:fxVar2bFJqdPT1qRHshkV7": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     3005
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-my-beloved-would-you-like/fxVar2bFJqdPT1qRHshkV7"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 900,
+   "unit": "b"
   },
   "2650 franklin|?bd": {
    "address": "2650 franklin",
