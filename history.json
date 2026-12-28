@@ -8026,6 +8026,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1624 vallejo|2": {
+   "address": "1624 vallejo",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:x8PuCEFRo6hZfyWJXSG5wh": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-stunning-one-bedroom-one/x8PuCEFRo6hZfyWJXSG5wh"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 654,
+   "unit": "2"
+  },
   "1630 california|?bd": {
    "address": "1630 california",
    "beds": null,
@@ -9393,12 +9422,13 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.zumper.com/apartment-buildings/2194667/1750-greenwich-st-7-cow-hollow-san-francisco-ca?C=alert6zn_MAP%2C%2C%2C&origin=MAP%2C%2C%2C&template=2026Q3-no-call&utm_campaign=alert6zn&T=email&utm_source=email&utm_medium=email&utm_content=similar_image&gallery"
+    "https://www.zumper.com/apartment-buildings/2194667/1750-greenwich-st-7-cow-hollow-san-francisco-ca?C=alert6zn_MAP%2C%2C%2C&origin=MAP%2C%2C%2C&template=2026Q3-no-call&utm_campaign=alert6zn&T=email&utm_source=email&utm_medium=email&utm_content=similar_image&gallery",
+    "https://www.redfin.com/CA/San-Francisco/1750-Greenwich-St-94123/unit-7/home/207483329?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ0NTM5NV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
    ],
    "sources": [
     "email"
    ],
-   "sqft": null,
+   "sqft": 1000,
    "unit": ""
   },
   "1751 market|?bd": {
@@ -19915,6 +19945,35 @@
    "sqft": null,
    "unit": "7"
   },
+  "378 ralston|?2bd": {
+   "address": "378 ralston",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:9KcdyZphfqUNa2sdkBwuFP": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-cozy-bed-bath-home/9KcdyZphfqUNa2sdkBwuFP"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3783 20th st|?bd": {
    "address": "3783 20th st",
    "beds": null,
@@ -28401,24 +28460,30 @@
    "address": "822 union",
    "beds": 2,
    "first_seen": "2026-12-27",
-   "hood": "russian hill",
+   "hood": "north beach / telegraph hill",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:nALjNqmfe7n9pucELHTm3y": "2026-12-28"
+    "craigslist:nALjNqmfe7n9pucELHTm3y": "2026-12-28",
+    "craigslist:tThQUxaWuPFaeC2twcDEey": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-27",
      1825
+    ],
+    [
+     "2026-12-28",
+     3379
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-unique-remodeled-bed-unit/nALjNqmfe7n9pucELHTm3y"
+    "https://www.craigslist.org/view/d/san-francisco-unique-remodeled-bed-unit/nALjNqmfe7n9pucELHTm3y",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom/tThQUxaWuPFaeC2twcDEey"
    ],
    "sources": [
     "craigslist"
