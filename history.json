@@ -8328,6 +8328,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1656 leavenworth|?1bd": {
+   "address": "1656 leavenworth",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:sL9ddHBJpbVt3dVVct5iFU": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     3900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1656 leavenworth|?bd": {
    "address": "1656 leavenworth",
    "beds": null,
