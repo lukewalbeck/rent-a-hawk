@@ -3626,7 +3626,8 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:nHhAbthu8Qi8oPCVZiCg6H": "2026-12-28"
+    "craigslist:nHhAbthu8Qi8oPCVZiCg6H": "2026-12-28",
+    "craigslist:rVrHJpEeViY892nVDBW9Cx": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3637,7 +3638,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-with/nHhAbthu8Qi8oPCVZiCg6H"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-with/nHhAbthu8Qi8oPCVZiCg6H",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-with/rVrHJpEeViY892nVDBW9Cx"
    ],
    "sources": [
     "craigslist"
@@ -9313,6 +9315,33 @@
    ],
    "sqft": null,
    "unit": "c"
+  },
+  "1750 greenwich|?1bd": {
+   "address": "1750 greenwich",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     6395
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zumper.com/apartment-buildings/2194667/1750-greenwich-st-7-cow-hollow-san-francisco-ca?C=alert6zn_MAP%2C%2C%2C&origin=MAP%2C%2C%2C&template=2026Q3-no-call&utm_campaign=alert6zn&T=email&utm_source=email&utm_medium=email&utm_content=similar_image&gallery"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1751 market|?bd": {
    "address": "1751 market",
@@ -20545,6 +20574,35 @@
    "sqft": null,
    "unit": ""
   },
+  "4211 moraga|?1bd": {
+   "address": "4211 moraga",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:59MZjT6MCqC89Uyq7BctSx": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beachside-1br-home-with/59MZjT6MCqC89Uyq7BctSx"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 650,
+   "unit": ""
+  },
   "4236 25th st|07": {
    "address": "4236 25th st",
    "beds": null,
@@ -23293,6 +23351,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:idA7PYML3Yo7TbJbbwui7n": "2026-12-28",
     "craigslist:xAZ23pdJxFNyH3FP2MWwYc": "2026-12-28"
    },
    "removed_dates": [],
@@ -23304,7 +23363,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-bright-2br-1ba-with/xAZ23pdJxFNyH3FP2MWwYc"
+    "https://www.craigslist.org/view/d/san-francisco-bright-2br-1ba-with/xAZ23pdJxFNyH3FP2MWwYc",
+    "https://www.craigslist.org/view/d/san-francisco-bright-2br-1ba-with/idA7PYML3Yo7TbJbbwui7n"
    ],
    "sources": [
     "craigslist"
@@ -26943,6 +27003,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "752 80th st|?2bd": {
+   "address": "752 80th st",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "jackson heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:bCdf5YcD8sBYLoUBxLW4gA": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1270
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/jackson-heights-charming-house-rent/bCdf5YcD8sBYLoUBxLW4gA"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
