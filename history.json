@@ -908,6 +908,35 @@
    "sqft": null,
    "unit": "408a"
   },
+  "1030 post|112": {
+   "address": "1030 post",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/ieDnZwaaiW9EeHEU1X6DPv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 525,
+   "unit": "112"
+  },
   "1031 western addition|?bd": {
    "address": "1031 western addition",
    "beds": null,
@@ -21084,6 +21113,35 @@
     "craigslist"
    ],
    "sqft": 915,
+   "unit": ""
+  },
+  "40 wanda|?2bd": {
+   "address": "40 wanda",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:k4p4uwaT694AgPLJ3diVQ4": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2450
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-1933-mission/k4p4uwaT694AgPLJ3diVQ4"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
    "unit": ""
   },
   "400 clementina|332": {
