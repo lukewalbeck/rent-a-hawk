@@ -11493,6 +11493,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2045 clinton|32": {
+   "address": "2045 clinton",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:iW1kFUhsLkKv7dihKZ7b8f": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     850
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/alameda-corner-unit-bed-bath-in-alameda/iW1kFUhsLkKv7dihKZ7b8f"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "32"
+  },
   "205 9th st|16": {
    "address": "205 9th st",
    "beds": null,
