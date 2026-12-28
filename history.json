@@ -17361,6 +17361,35 @@
    "sqft": null,
    "unit": ""
   },
+  "31 29th st|?2bd": {
+   "address": "31 29th st",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "bernal heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:iE9dGAnGVaPFu42feoEVmS": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment/iE9dGAnGVaPFu42feoEVmS"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 900,
+   "unit": ""
+  },
   "31 bay vista|?bd": {
    "address": "31 bay vista",
    "beds": null,
