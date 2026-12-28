@@ -3479,6 +3479,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1255 taylor|?1bd": {
+   "address": "1255 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:b5m1eAshV9AYpqFiniprfs": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-large-one-bedroom/b5m1eAshV9AYpqFiniprfs"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1256 bush|2": {
    "address": "1256 bush",
    "beds": null,
