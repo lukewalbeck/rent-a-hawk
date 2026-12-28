@@ -9375,6 +9375,7 @@
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:paxJbuThnD1DqAPJVS9Dk4": "2026-12-28",
     "craigslist:q9hX4sGSqpKNjS7QWvxcRF": "2026-12-28"
    },
    "removed_dates": [],
@@ -9382,11 +9383,20 @@
     [
      "2026-12-27",
      1590
+    ],
+    [
+     "2026-12-28",
+     1590
+    ],
+    [
+     "2026-12-28",
+     1892
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/q9hX4sGSqpKNjS7QWvxcRF"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/q9hX4sGSqpKNjS7QWvxcRF",
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill-jr-1bd-hrwd/paxJbuThnD1DqAPJVS9Dk4"
    ],
    "sources": [
     "craigslist"
