@@ -3497,6 +3497,35 @@
    "sqft": 452,
    "unit": "1"
   },
+  "1238 sutter|?2bd": {
+   "address": "1238 sutter",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:781ZpAFBP7g1uV69DuJ3Kn": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 675,
+   "unit": ""
+  },
   "124 mason|?bd": {
    "address": "124 mason",
    "beds": null,
