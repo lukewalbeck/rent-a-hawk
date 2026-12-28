@@ -2628,6 +2628,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1180 filbert|?2bd": {
+   "address": "1180 filbert",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:gALop7MkABmEtaU6hAahZn": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-welcome-to-this-beautiful/gALop7MkABmEtaU6hAahZn"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1186 treat|1196": {
    "address": "1186 treat",
    "beds": null,
@@ -16736,6 +16765,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "301 ellsworth|?2bd": {
+   "address": "301 ellsworth",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "bernal heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:pMccq2HYncqVSz8zFqYQGU": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2360
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-experience-luxurious-and/pMccq2HYncqVSz8zFqYQGU"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
