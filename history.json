@@ -8690,6 +8690,35 @@
    "sqft": null,
    "unit": ""
   },
+  "172 locksley|?2bd": {
+   "address": "172 locksley",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:9RxN2wgVHNqbJvNfpsaDyQ": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1965
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-unit-is-in-the/9RxN2wgVHNqbJvNfpsaDyQ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "172 los palmos|1": {
    "address": "172 los palmos",
    "beds": null,
