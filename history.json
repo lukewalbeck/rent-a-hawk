@@ -13009,6 +13009,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-28",
     "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-28",
     "craigslist:jkoUge2S4pxocP1svDFZvL": "2026-12-28"
    },
@@ -13017,12 +13018,21 @@
     [
      "2026-12-26",
      5771
+    ],
+    [
+     "2026-12-28",
+     4586
+    ],
+    [
+     "2026-12-28",
+     5771
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-north-beach/fz1wwthox2ehhUX7obbBJp",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/jkoUge2S4pxocP1svDFZvL"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/jkoUge2S4pxocP1svDFZvL",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-high-rise/8ZZziC16LpELqN7wPGbLRv"
    ],
    "sources": [
     "craigslist"
@@ -31623,6 +31633,35 @@
    ],
    "sqft": null,
    "unit": "402"
+  },
+  "980 bush|?1bd": {
+   "address": "980 bush",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:1UDpRbXF6zuAjivdW3zbXY": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1560
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-inviting-bedroom/1UDpRbXF6zuAjivdW3zbXY"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "980 bush|?bd": {
    "address": "980 bush",
