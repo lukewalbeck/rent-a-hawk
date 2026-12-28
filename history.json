@@ -4167,6 +4167,37 @@
    "sqft": null,
    "unit": ""
   },
+  "1331 cayuga|?2bd": {
+   "address": "1331 cayuga",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:rWtBg541mS4tYmoQmEqfn4": "2026-12-28",
+    "craigslist:x46cXNd4nyNWQcqNx6BqZV": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-2br-1ba-home/rWtBg541mS4tYmoQmEqfn4",
+    "https://www.craigslist.org/view/d/san-francisco-charming-2br-1ba-home/x46cXNd4nyNWQcqNx6BqZV"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1332 california|10": {
    "address": "1332 california",
    "beds": 1,
@@ -9486,13 +9517,14 @@
    "address": "1754 leavenworth",
    "beds": 1,
    "first_seen": "2026-12-27",
-   "hood": "city of san francisco",
+   "hood": "san francisco",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
     "craigslist:hpsKFquCmAdGqVK1KKAbSS": "2026-12-28",
+    "craigslist:jfeJ1HJVjEeXPiof9CBwYb": "2026-12-28",
     "craigslist:paxJbuThnD1DqAPJVS9Dk4": "2026-12-28",
     "craigslist:q9hX4sGSqpKNjS7QWvxcRF": "2026-12-28"
    },
@@ -9501,6 +9533,10 @@
     [
      "2026-12-27",
      1590
+    ],
+    [
+     "2026-12-28",
+     1340
     ],
     [
      "2026-12-28",
@@ -9519,7 +9555,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/q9hX4sGSqpKNjS7QWvxcRF",
     "https://www.craigslist.org/view/d/san-francisco-russian-hill-jr-1bd-hrwd/paxJbuThnD1DqAPJVS9Dk4",
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/hpsKFquCmAdGqVK1KKAbSS"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/hpsKFquCmAdGqVK1KKAbSS",
+    "https://www.craigslist.org/view/d/san-francisco-this-beautifully-one/jfeJ1HJVjEeXPiof9CBwYb"
    ],
    "sources": [
     "craigslist"
@@ -12789,6 +12826,35 @@
    "sqft": null,
    "unit": ""
   },
+  "216 fair oaks|?2bd": {
+   "address": "216 fair oaks",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "dolores heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:mV5k8EAWyh7Rj21dMn7hmm": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2270
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-2bd-2br-in/mV5k8EAWyh7Rj21dMn7hmm"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2171 pacific pacific heights|?bd": {
    "address": "2171 pacific pacific heights",
    "beds": null,
@@ -14167,6 +14233,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "239 elk|a": {
+   "address": "239 elk",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "~629 sq ft",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:twjNgrg9ddJyNq9nnV4xHF": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/santa-cruz-new-detached-bedroom-bath/twjNgrg9ddJyNq9nnV4xHF"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 629,
+   "unit": "a"
   },
   "239 shipley|201": {
    "address": "239 shipley",
@@ -18952,6 +19047,35 @@
    "sqft": null,
    "unit": ""
   },
+  "34 bishop|?2bd": {
+   "address": "34 bishop",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:ocFsRkQrY1VC6QoJCswPrs": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1230
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-ground-floor-bedroom/ocFsRkQrY1VC6QoJCswPrs"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "34 princess|3": {
    "address": "34 princess",
    "beds": null,
@@ -19953,6 +20077,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3659 20th st|3677a": {
+   "address": "3659 20th st",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "dolores heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:fNTz7VUfSS26rSMUZhCxgF": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-inviting-bedroom-bathroom/fNTz7VUfSS26rSMUZhCxgF"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "3677a"
+  },
   "3659 20th st|?bd": {
    "address": "3659 20th st",
    "beds": null,
@@ -20225,6 +20378,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "381 laurel|?2bd": {
+   "address": "381 laurel",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific grove",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:udoeuiXneKF5o1h9ErJj5F": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1650
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/pacific-grove-furnished-spanish-style/udoeuiXneKF5o1h9ErJj5F"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -29822,6 +30004,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "91 norton|?2bd": {
+   "address": "91 norton",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:wLtLeWZhMd9QYgpVpooy9s": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1725
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-jose-duplex-two-comfortable/wLtLeWZhMd9QYgpVpooy9s"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
