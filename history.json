@@ -18187,12 +18187,13 @@
    "address": "3232 gough",
    "beds": 2,
    "first_seen": "2026-12-27",
-   "hood": "san francisco",
+   "hood": "marina",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:2CjcDxTRqPErrLhYzvzt3a": "2026-12-28",
     "craigslist:pKNjmarGgKcZ7NR8vwrJcZ": "2026-12-28"
    },
    "removed_dates": [],
@@ -18200,11 +18201,20 @@
     [
      "2026-12-27",
      1650
+    ],
+    [
+     "2026-12-28",
+     1250
+    ],
+    [
+     "2026-12-28",
+     1650
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/pKNjmarGgKcZ7NR8vwrJcZ"
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/pKNjmarGgKcZ7NR8vwrJcZ",
+    "https://www.craigslist.org/view/d/san-francisco-charming-bed-bath-in/2CjcDxTRqPErrLhYzvzt3a"
    ],
    "sources": [
     "craigslist"
