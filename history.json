@@ -22841,6 +22841,35 @@
    "sqft": null,
    "unit": ""
   },
+  "4532 irving|?2bd": {
+   "address": "4532 irving",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:gcCdHmrRsVTGooXCDo6ABR": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2180
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-move-in-ready-bedroom/gcCdHmrRsVTGooXCDo6ABR"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "4533 20th st|?bd": {
    "address": "4533 20th st",
    "beds": null,
