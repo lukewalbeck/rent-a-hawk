@@ -27568,6 +27568,35 @@
    "sqft": null,
    "unit": "3"
   },
+  "735 taylor|301": {
+   "address": "735 taylor",
+   "beds": 0,
+   "first_seen": "2026-12-28",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-301": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/735-taylor-301"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "301"
+  },
   "735 taylor|307": {
    "address": "735 taylor",
    "beds": null,
@@ -27609,6 +27638,35 @@
    ],
    "sqft": null,
    "unit": "309"
+  },
+  "735 taylor|7": {
+   "address": "735 taylor",
+   "beds": 0,
+   "first_seen": "2026-12-28",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-7": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/735-taylor-7"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "7"
   },
   "735 taylor|?bd": {
    "address": "735 taylor",
