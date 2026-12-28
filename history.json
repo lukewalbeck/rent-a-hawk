@@ -9486,12 +9486,13 @@
    "address": "1754 leavenworth",
    "beds": 1,
    "first_seen": "2026-12-27",
-   "hood": "russian hill",
+   "hood": "city of san francisco",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:hpsKFquCmAdGqVK1KKAbSS": "2026-12-28",
     "craigslist:paxJbuThnD1DqAPJVS9Dk4": "2026-12-28",
     "craigslist:q9hX4sGSqpKNjS7QWvxcRF": "2026-12-28"
    },
@@ -9500,6 +9501,10 @@
     [
      "2026-12-27",
      1590
+    ],
+    [
+     "2026-12-28",
+     1570
     ],
     [
      "2026-12-28",
@@ -9513,7 +9518,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/q9hX4sGSqpKNjS7QWvxcRF",
-    "https://www.craigslist.org/view/d/san-francisco-russian-hill-jr-1bd-hrwd/paxJbuThnD1DqAPJVS9Dk4"
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill-jr-1bd-hrwd/paxJbuThnD1DqAPJVS9Dk4",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-one/hpsKFquCmAdGqVK1KKAbSS"
    ],
    "sources": [
     "craigslist"
@@ -10285,6 +10291,35 @@
    "sqft": null,
    "unit": ""
   },
+  "183 randall|?2bd": {
+   "address": "183 randall",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:hvcJ66sXFrTRgudB14DkxC": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     6100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fairmont-heights-sf/hvcJ66sXFrTRgudB14DkxC"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 280,
+   "unit": ""
+  },
   "1830 alemany|104": {
    "address": "1830 alemany",
    "beds": null,
@@ -10600,6 +10635,35 @@
     "craigslist"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "186 lippard|?2bd": {
+   "address": "186 lippard",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:5qVJ2Cngy66LFWcFQeZ8PZ": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-glen-park-sf-victorian/5qVJ2Cngy66LFWcFQeZ8PZ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 500,
    "unit": ""
   },
   "1863 mission|?bd": {
