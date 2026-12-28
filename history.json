@@ -7467,6 +7467,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1551 innes|?2bd": {
+   "address": "1551 innes",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:iyzi9qVLEeS8Sc4ZFL1KNB": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2765
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bathroom-single/iyzi9qVLEeS8Sc4ZFL1KNB"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1555 innes|?bd": {
    "address": "1555 innes",
    "beds": null,
@@ -12140,6 +12169,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2063 ascot|114": {
+   "address": "2063 ascot",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:mCEtW45L8Dmhc9tqxRgXi1": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1570
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/moraga-spacious-bedrooms-bath-1070/mCEtW45L8Dmhc9tqxRgXi1"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 1070,
+   "unit": "114"
   },
   "207 gough|53": {
    "address": "207 gough",
@@ -22381,11 +22439,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:4RcdyAd9ofKXqwudAeNJy1": "2026-12-28",
     "craigslist:ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27",
     "craigslist:xxVhEYbYD5sAy6AWgDfAXp": "2026-12-27"
    },
@@ -22398,12 +22457,17 @@
     [
      "2026-12-27",
      2040
+    ],
+    [
+     "2026-12-28",
+     1585
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba-apartment/ouD1NNHLdk7jzgS6GSgCF9",
-    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/xxVhEYbYD5sAy6AWgDfAXp"
+    "https://www.craigslist.org/view/d/san-francisco-gorgeous-1br-1ba/xxVhEYbYD5sAy6AWgDfAXp",
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-with-great/4RcdyAd9ofKXqwudAeNJy1"
    ],
    "sources": [
     "craigslist"
