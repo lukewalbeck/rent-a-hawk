@@ -11982,6 +11982,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2121 sacramento|?2bd": {
+   "address": "2121 sacramento",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:5peSpE2MBTRbqdd2uf3TmG": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-bedroom-bath/5peSpE2MBTRbqdd2uf3TmG"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2126 43rd ave|?bd": {
    "address": "2126 43rd ave",
    "beds": null,
