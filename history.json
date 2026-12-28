@@ -618,6 +618,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1011 plymouth|?1bd": {
+   "address": "1011 plymouth",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:aTqbpyHafCxXvvVPUYYw9S": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-enjoy-refreshed-bedroom/aTqbpyHafCxXvvVPUYYw9S"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1015 pierce|?bd": {
    "address": "1015 pierce",
    "beds": null,
@@ -20317,6 +20346,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "3655 broderick|?1bd": {
+   "address": "3655 broderick",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/3655-Broderick-St-94123/unit-105/home/207483501?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ1OTc5M18xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1089,
    "unit": ""
   },
   "3659 20th st|3677a": {
