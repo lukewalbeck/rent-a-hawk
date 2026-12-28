@@ -22297,6 +22297,33 @@
    "sqft": null,
    "unit": ""
   },
+  "540 leavenworth|?1bd": {
+   "address": "540 leavenworth",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     3800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/540-Leavenworth-St-94109/apartment/1450835?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MjM3OTNfMTUmcHJvcGVydHlfaWQ9MmQyMDlhMDQtOTAzOC00N2ZmLThiZDktMjFmYThlMzU0ZTk4JnJlbnRhbF9pZD0xNDUwODM1Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 335,
+   "unit": ""
+  },
   "540 leavenworth|?bd": {
    "address": "540 leavenworth",
    "beds": null,
@@ -22382,6 +22409,33 @@
    ],
    "sqft": null,
    "unit": "555"
+  },
+  "545 leavenworth|?1bd": {
+   "address": "545 leavenworth",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/545-Leavenworth-St-94109/unit-11/home/1206545?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQyMzc5M18xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 916,
+   "unit": ""
   },
   "549 fell|01": {
    "address": "549 fell",
@@ -22825,6 +22879,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "555 ofarrell|?1bd": {
+   "address": "555 ofarrell",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/555-Ofarrell-St-94102/apartment/1936286?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MjM3OTNfMTUmcHJvcGVydHlfaWQ9NjA3NjM3OWItZWJjYS00YmJlLTk4MjEtNTUxNWJhMDc1NjYzJnJlbnRhbF9pZD0xOTM2Mjg2Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 382,
    "unit": ""
   },
   "56 varennes|52": {
@@ -29162,6 +29243,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "950 harrison|?1bd": {
+   "address": "950 harrison",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/950-Harrison-St-94107/unit-223/home/12397151?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQyMzc5M18xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 933,
    "unit": ""
   },
   "952 sutter|?bd": {
