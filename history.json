@@ -6477,6 +6477,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1472 filbert|?1bd": {
+   "address": "1472 filbert",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4980
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/cNhLvTycNfEXFc67RstqVP"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1472 filbert|?bd": {
    "address": "1472 filbert",
    "beds": null,
@@ -16016,6 +16045,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "2600 van ness|?1bd": {
+   "address": "2600 van ness",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:dxchinpwMfdXjZ64qKkiHU": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4340
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/dxchinpwMfdXjZ64qKkiHU"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
