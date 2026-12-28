@@ -15206,6 +15206,35 @@
    "sqft": null,
    "unit": "646"
   },
+  "250 red hill|2": {
+   "address": "250 red hill",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:hgqV7sgYyoZUudoqDdfnGm": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1670
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-anselmo-large-bed-bath-apartment-in/hgqV7sgYyoZUudoqDdfnGm"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "2"
+  },
   "2522 14th ave|?bd": {
    "address": "2522 14th ave",
    "beds": null,
@@ -20192,6 +20221,35 @@
    "sqft": null,
    "unit": ""
   },
+  "369 28th st|?1bd": {
+   "address": "369 28th st",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:doou8vDhbsygKi7ZRifoZv": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1345
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-unit/doou8vDhbsygKi7ZRifoZv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "37 grand|?bd": {
    "address": "37 grand",
    "beds": null,
@@ -24871,6 +24929,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "61 pixley|?2bd": {
+   "address": "61 pixley",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:vMtYxVmt5Aa3tt2htTpDqV": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1790
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/corte-madera-darling-upper-end-unit/vMtYxVmt5Aa3tt2htTpDqV"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
