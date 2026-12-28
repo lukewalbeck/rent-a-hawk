@@ -10789,6 +10789,35 @@
    "sqft": null,
    "unit": ""
   },
+  "188 corbett|?1bd": {
+   "address": "188 corbett",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:gjAQPtm3TJNCCEWWTdhZ1w": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1290
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-well-appointed-bedroom/gjAQPtm3TJNCCEWWTdhZ1w"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1880 jackson|105": {
    "address": "1880 jackson",
    "beds": null,
@@ -14050,6 +14079,35 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-feel-at-home-in-this/43nfkQmCzLm4WQGhbSo168"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "2351 washington|?2bd": {
+   "address": "2351 washington",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:phixHGBKo9jBEAc4xhmCcu": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     3895
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-2br-1ba/phixHGBKo9jBEAc4xhmCcu"
    ],
    "sources": [
     "craigslist"
@@ -18381,13 +18439,14 @@
    "address": "3232 gough",
    "beds": 2,
    "first_seen": "2026-12-27",
-   "hood": "marina",
+   "hood": "marina district",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
     "craigslist:2CjcDxTRqPErrLhYzvzt3a": "2026-12-28",
+    "craigslist:4hX8boydYfZUkZ2pgWbN3Q": "2026-12-28",
     "craigslist:pKNjmarGgKcZ7NR8vwrJcZ": "2026-12-28"
    },
    "removed_dates": [],
@@ -18403,12 +18462,17 @@
     [
      "2026-12-28",
      1650
+    ],
+    [
+     "2026-12-28",
+     2050
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/pKNjmarGgKcZ7NR8vwrJcZ",
-    "https://www.craigslist.org/view/d/san-francisco-charming-bed-bath-in/2CjcDxTRqPErrLhYzvzt3a"
+    "https://www.craigslist.org/view/d/san-francisco-charming-bed-bath-in/2CjcDxTRqPErrLhYzvzt3a",
+    "https://www.craigslist.org/view/d/san-francisco-bright-and-spacious/4hX8boydYfZUkZ2pgWbN3Q"
    ],
    "sources": [
     "craigslist"
