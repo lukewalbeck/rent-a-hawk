@@ -4249,6 +4249,35 @@
    "sqft": 891,
    "unit": "404"
   },
+  "1320 lombard|?1bd": {
+   "address": "1320 lombard",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     6095
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "133 caine|?bd": {
    "address": "133 caine",
    "beds": null,
@@ -5050,6 +5079,35 @@
    ],
    "sqft": null,
    "unit": "66"
+  },
+  "1369 hyde|?1bd": {
+   "address": "1369 hyde",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:3GdHaF9nzSXnGTjg8wimYN": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill-1369hyde/3GdHaF9nzSXnGTjg8wimYN"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1369 hyde|?bd": {
    "address": "1369 hyde",
@@ -7636,6 +7694,7 @@
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-28",
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-28",
     "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-28",
+    "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-28",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-28",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-28",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28"
@@ -7669,14 +7728,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/sZsRuX9rRDeNBj26MkT27V",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d"
    ],
    "sources": [
     "craigslist"
@@ -10879,6 +10938,35 @@
    "sqft": null,
    "unit": "604"
   },
+  "1835 vallejo|?1bd": {
+   "address": "1835 vallejo",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:kNFWNmxsHp58PMkXvJynVT": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-marina-1835vallejooctavia/kNFWNmxsHp58PMkXvJynVT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1849 chestnut|6": {
    "address": "1849 chestnut",
    "beds": null,
@@ -11638,6 +11726,35 @@
    ],
    "sqft": null,
    "unit": "b"
+  },
+  "1955 leavenworth|?1bd": {
+   "address": "1955 leavenworth",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "russian hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:jPj3KtsD2dcsh4yQTGekD6": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5195
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-coming-soon-2459/jPj3KtsD2dcsh4yQTGekD6"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1985 fulton|?bd": {
    "address": "1985 fulton",
@@ -30090,6 +30207,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:1t3NUSuco4SkQHconQs9YA": "2026-12-28",
     "craigslist:5vMK9PyVHKVi9dCMAUZGUZ": "2026-12-28"
    },
    "removed_dates": [],
@@ -30101,7 +30219,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-steps-from-fidi-bright/5vMK9PyVHKVi9dCMAUZGUZ"
+    "https://www.craigslist.org/view/d/san-francisco-steps-from-fidi-bright/5vMK9PyVHKVi9dCMAUZGUZ",
+    "https://www.craigslist.org/view/d/san-francisco-coming-soon-nob-hill-835/1t3NUSuco4SkQHconQs9YA"
    ],
    "sources": [
     "craigslist"
