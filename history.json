@@ -18791,6 +18791,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3320 21st st|?2bd": {
+   "address": "3320 21st st",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "dolores heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:iojc5UwQoHVHLrzjVqib7P": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1990
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newly-updated-2bd-1ba/iojc5UwQoHVHLrzjVqib7P"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3320 octavia|?bd": {
    "address": "3320 octavia",
    "beds": null,
@@ -21100,6 +21129,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "425 liberty|?2bd": {
+   "address": "425 liberty",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "dolores heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:sY2PdNQzGvmYFgBQ7w7w4d": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4901
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-victorian-2br-2ba-home/sY2PdNQzGvmYFgBQ7w7w4d"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 983,
    "unit": ""
   },
   "429 14th st|1621": {
@@ -28757,6 +28815,35 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-renovated-compact-bedroom/ksJtNinAmxDwPHEBLvDv8b"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "828 anza|?2bd": {
+   "address": "828 anza",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:w2q9QgPNTn2HQGmaBmpDhk": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1435
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-renovated-compact-bedroom/w2q9QgPNTn2HQGmaBmpDhk"
    ],
    "sources": [
     "craigslist"
