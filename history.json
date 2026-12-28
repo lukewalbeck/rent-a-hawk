@@ -2272,17 +2272,23 @@
     [
      "2026-12-28",
      1600
+    ],
+    [
+     "2026-12-28",
+     5500
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/14CPkt5bWKeFxjrTAPEmNx",
-    "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/2oUQyrZhMuHVdzQ8p94iTj"
+    "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/2oUQyrZhMuHVdzQ8p94iTj",
+    "https://www.redfin.com/CA/San-Francisco/1148-Mason-St-94108/home/207488745?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0ODEzNzJfMTcmbGlscl9zY29yZT0wLjYxNTAwMDAwOTUzNjc0MzImbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NDg4NzQ1JnJlbnRhbF9pZD03YzZhNWE0NC0wMGYwLTQ4NjEtYjlkZS0yNzc0ZGI4ZDdlZTAmej0w"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
-   "sqft": null,
+   "sqft": 790,
    "unit": ""
   },
   "115 haight|14": {
@@ -21478,6 +21484,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "415 arkansas|?2bd": {
+   "address": "415 arkansas",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/415-Arkansas-St-94107/home/965678?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ4MTM5OF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1159,
    "unit": ""
   },
   "415 buchanan|?bd": {
