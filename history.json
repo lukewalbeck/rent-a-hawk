@@ -9942,6 +9942,35 @@
    "sqft": 5108,
    "unit": ""
   },
+  "1814 broadway|?1bd": {
+   "address": "1814 broadway",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:r4CMnYP2vdeCS6aRFJ7SBw": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-backyard-access/r4CMnYP2vdeCS6aRFJ7SBw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1814 broadway|?bd": {
    "address": "1814 broadway",
    "beds": null,
