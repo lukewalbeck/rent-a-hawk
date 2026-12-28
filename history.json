@@ -2225,6 +2225,35 @@
    "sqft": 850,
    "unit": ""
   },
+  "1148 mason|?2bd": {
+   "address": "1148 mason",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:14CPkt5bWKeFxjrTAPEmNx": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/14CPkt5bWKeFxjrTAPEmNx"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "115 haight|14": {
    "address": "115 haight",
    "beds": null,
@@ -18534,6 +18563,7 @@
    "live_on": {
     "craigslist:2CjcDxTRqPErrLhYzvzt3a": "2026-12-28",
     "craigslist:4hX8boydYfZUkZ2pgWbN3Q": "2026-12-28",
+    "craigslist:nwyjKiPZAk8bdA4k5ELMzn": "2026-12-28",
     "craigslist:pKNjmarGgKcZ7NR8vwrJcZ": "2026-12-28"
    },
    "removed_dates": [],
@@ -18559,7 +18589,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/pKNjmarGgKcZ7NR8vwrJcZ",
     "https://www.craigslist.org/view/d/san-francisco-charming-bed-bath-in/2CjcDxTRqPErrLhYzvzt3a",
-    "https://www.craigslist.org/view/d/san-francisco-bright-and-spacious/4hX8boydYfZUkZ2pgWbN3Q"
+    "https://www.craigslist.org/view/d/san-francisco-bright-and-spacious/4hX8boydYfZUkZ2pgWbN3Q",
+    "https://www.craigslist.org/view/d/san-francisco-bright-and-spacious/nwyjKiPZAk8bdA4k5ELMzn"
    ],
    "sources": [
     "craigslist"
@@ -18838,6 +18869,35 @@
    ],
    "sqft": null,
    "unit": "4"
+  },
+  "32965 alvarado niles|?1bd": {
+   "address": "32965 alvarado niles",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:wGA9N8KBD2RuwxcHJGF7xd": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/union-city-one-bedroom-apartment/wGA9N8KBD2RuwxcHJGF7xd"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "33 8th st|?bd": {
    "address": "33 8th st",
@@ -29670,6 +29730,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "8460 peninsula|?2bd": {
+   "address": "8460 peninsula",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:2zm5ZKrDBUhxnrkSHiXJF5": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/newark-stunning-two-story-2bd-1ba/2zm5ZKrDBUhxnrkSHiXJF5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 553,
    "unit": ""
   },
   "85 montcalm|?bd": {
