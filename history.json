@@ -6638,6 +6638,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1513 taylor|?2bd": {
+   "address": "1513 taylor",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:hMCZtAYPbAkzH1hb9Hpia2": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1080
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-freshly-renovated-nob/hMCZtAYPbAkzH1hb9Hpia2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1513 taylor|?bd": {
    "address": "1513 taylor",
    "beds": null,
@@ -17381,6 +17410,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3137 broderick|?1bd": {
+   "address": "3137 broderick",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:kx6Yqgy25mYsyddWnxn3sj": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     920
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-updated-bright-top-flr/kx6Yqgy25mYsyddWnxn3sj"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3140 kirkham|?bd": {
    "address": "3140 kirkham",
    "beds": null,
@@ -22086,6 +22144,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "5213 colusa|?1bd": {
+   "address": "5213 colusa",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "richmond",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:pRt2dfUCyjHPPGULw1EVeY": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/albany-spacious-bedroom-bath-residence/pRt2dfUCyjHPPGULw1EVeY"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
