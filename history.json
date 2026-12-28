@@ -24797,6 +24797,35 @@
    "sqft": null,
    "unit": ""
   },
+  "645 stockton|?2bd": {
+   "address": "645 stockton",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:c49QwCtQKGvoRGR4CKs7MD": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1550
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bath/c49QwCtQKGvoRGR4CKs7MD"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "645 stockton|?bd": {
    "address": "645 stockton",
    "beds": null,
