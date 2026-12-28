@@ -5888,6 +5888,35 @@
    "sqft": null,
    "unit": "304"
   },
+  "1445 lyon|3": {
+   "address": "1445 lyon",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:dd5cCuDeCUCJqZw7H4Amd1": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1575
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-classic-old-world/dd5cCuDeCUCJqZw7H4Amd1"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "3"
+  },
   "1445 lyon|?1bd": {
    "address": "1445 lyon",
    "beds": 1,
@@ -17371,10 +17400,15 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:13xMxoabsKo2r1eB3csF67": "2026-12-28",
     "craigslist:iE9dGAnGVaPFu42feoEVmS": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-28",
+     4800
+    ],
     [
      "2026-12-28",
      4995
@@ -17382,7 +17416,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment/iE9dGAnGVaPFu42feoEVmS"
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment/iE9dGAnGVaPFu42feoEVmS",
+    "https://www.craigslist.org/view/d/san-francisco-2br-2ba-apartment-with/13xMxoabsKo2r1eB3csF67"
    ],
    "sources": [
     "craigslist"
@@ -28632,6 +28667,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "828 anza|?1bd": {
+   "address": "828 anza",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:ksJtNinAmxDwPHEBLvDv8b": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     1435
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-renovated-compact-bedroom/ksJtNinAmxDwPHEBLvDv8b"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
