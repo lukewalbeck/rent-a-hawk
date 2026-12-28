@@ -1776,6 +1776,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1100 pennsylvania|?1bd": {
+   "address": "1100 pennsylvania",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "richmond",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:sk3YTq3ZuuRCudfN2jq8rR": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     840
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/richmond-apartments-for-rent-1br-1ba/sk3YTq3ZuuRCudfN2jq8rR"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1101 rhode island|?bd": {
    "address": "1101 rhode island",
    "beds": null,
@@ -2376,16 +2405,22 @@
     [
      "2026-12-28",
      1750
+    ],
+    [
+     "2026-12-28",
+     5800
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-newly-remodeled-bedroom/suAGCtsUACT2QB2kHxNeRy"
+    "https://www.craigslist.org/view/d/san-francisco-newly-remodeled-bedroom/suAGCtsUACT2QB2kHxNeRy",
+    "https://www.redfin.com/CA/San-Francisco/1165-Francisco-St-94109/unit-7/home/207483109?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQyNzQwMF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
-   "sqft": null,
+   "sqft": 1188,
    "unit": ""
   },
   "1165 francisco|?bd": {
@@ -12754,6 +12789,33 @@
    "sqft": null,
    "unit": ""
   },
+  "2238 hyde|?3bd": {
+   "address": "2238 hyde",
+   "beds": 3,
+   "first_seen": "2026-12-28",
+   "hood": null,
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     9995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2238-Hyde-St-94109/apartment/538474?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0Mjc0MDBfMTUmcHJvcGVydHlfaWQ9YjVmZTc4NzctYjExMy00MDUyLTlhOGUtMzYzNTk1YjlhYTVlJnJlbnRhbF9pZD01Mzg0NzQmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1141,
+   "unit": ""
+  },
   "224 guttenberg|1": {
    "address": "224 guttenberg",
    "beds": 2,
@@ -15266,11 +15328,12 @@
    "beds": 2,
    "first_seen": "2026-12-24",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-24"
    ],
    "live_on": {
+    "craigslist:gagFnXTb5dNVJZ8SdeFyxS": "2026-12-28",
     "craigslist:vmvLzLA2sCKJKrRofzH2Ay": "2026-12-26"
    },
    "removed_dates": [],
@@ -15283,7 +15346,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://redfin.com/CA/San-Francisco/271-Clara-St-94107/unit-1A/home/182437544",
-    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-15-bath/vmvLzLA2sCKJKrRofzH2Ay"
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-15-bath/vmvLzLA2sCKJKrRofzH2Ay",
+    "https://www.craigslist.org/view/d/san-francisco-charming-bed-15-bath-home/gagFnXTb5dNVJZ8SdeFyxS"
    ],
    "sources": [
     "craigslist",
