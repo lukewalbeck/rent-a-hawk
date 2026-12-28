@@ -4439,7 +4439,8 @@
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
-    "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-28"
+    "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-28",
+    "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4473,7 +4474,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/5gMrzzxJiz8o1bYFa1XMVr",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv"
    ],
    "sources": [
     "craigslist"
@@ -7602,6 +7604,7 @@
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-28",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-28",
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-28",
+    "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-28",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-28",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-28",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28"
@@ -7641,7 +7644,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK"
    ],
    "sources": [
     "craigslist"
@@ -8990,6 +8994,35 @@
    ],
    "sqft": 572,
    "unit": "12"
+  },
+  "1700 california|?1bd": {
+   "address": "1700 california",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     5738
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-private/iw5NYL6Wqi3Q2wmcQR9JcJ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 639,
+   "unit": ""
   },
   "1700 california|?bd": {
    "address": "1700 california",
