@@ -28788,6 +28788,35 @@
    "sqft": null,
    "unit": "502"
   },
+  "797 bush|?1bd": {
+   "address": "797 bush",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4050
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/6HDvX5Hp68YR1mRaXcfEMZ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "798 post|?bd": {
    "address": "798 post",
    "beds": null,
@@ -31565,6 +31594,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "980 bush|402": {
+   "address": "980 bush",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:kV7aiQ4gnZzZxTfjyG3Gx2": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4195
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-elevated-city-living/kV7aiQ4gnZzZxTfjyG3Gx2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "402"
   },
   "980 bush|?bd": {
    "address": "980 bush",
