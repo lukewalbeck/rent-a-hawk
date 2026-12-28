@@ -949,6 +949,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:3Ldpf92jT9spF77Mj6dhCS": "2026-12-28",
     "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-28"
    },
    "removed_dates": [],
@@ -960,7 +961,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/ieDnZwaaiW9EeHEU1X6DPv"
+    "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/ieDnZwaaiW9EeHEU1X6DPv",
+    "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3Ldpf92jT9spF77Mj6dhCS"
    ],
    "sources": [
     "craigslist"
@@ -4921,6 +4923,35 @@
    "sqft": null,
    "unit": "a201"
   },
+  "135 willard north|?2bd": {
+   "address": "135 willard north",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:tsRFX8xyzR8FuPvrkRUMZT": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2335
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-freshly-renovated-2br-2ba/tsRFX8xyzR8FuPvrkRUMZT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1351 masonic|?bd": {
    "address": "1351 masonic",
    "beds": null,
@@ -6897,6 +6928,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "15 rosemary|?2bd": {
+   "address": "15 rosemary",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:hFXSGftkW6b2CADZHnMgbt": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2260
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-sleek-bed-bath-rental/hFXSGftkW6b2CADZHnMgbt"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -9114,6 +9174,35 @@
    "sqft": 572,
    "unit": "12"
   },
+  "1700 bush|?1bd": {
+   "address": "1700 bush",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "lower pac hts",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:9X9Gev56rZTd31oS6qhqW3": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-lower-pac-heights-1700/9X9Gev56rZTd31oS6qhqW3"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1700 california|?1bd": {
    "address": "1700 california",
    "beds": 1,
@@ -11319,6 +11408,35 @@
    "sqft": null,
    "unit": "105"
   },
+  "1883 union|?1bd": {
+   "address": "1883 union",
+   "beds": 1,
+   "first_seen": "2026-12-28",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     4200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/dmW8hEkdHSRSGaDxHe8uwE"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1888 green|?bd": {
    "address": "1888 green",
    "beds": null,
@@ -11627,6 +11745,35 @@
    ],
    "sqft": null,
    "unit": "202"
+  },
+  "1915 california|?2bd": {
+   "address": "1915 california",
+   "beds": 2,
+   "first_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-28",
+   "listed_dates": [
+    "2026-12-28"
+   ],
+   "live_on": {
+    "craigslist:1EALEq7DE9o2ZewDeRjcJb": "2026-12-28"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-28",
+     2250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-airy-modern-bed-bath/1EALEq7DE9o2ZewDeRjcJb"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1915 green|105": {
    "address": "1915 green",
