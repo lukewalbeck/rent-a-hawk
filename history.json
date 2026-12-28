@@ -18486,12 +18486,13 @@
    "address": "33 midway",
    "beds": 2,
    "first_seen": "2026-12-27",
-   "hood": "city of san francisco",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-28",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:8hxgpKhpBhFJfd6rhk8GB4": "2026-12-28",
     "craigslist:mpz9WPMYupCfXw4VaiRqwq": "2026-12-28"
    },
    "removed_dates": [],
@@ -18499,11 +18500,16 @@
     [
      "2026-12-27",
      2190
+    ],
+    [
+     "2026-12-28",
+     1400
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-top-floor-2br-15-condo-at/mpz9WPMYupCfXw4VaiRqwq"
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-2br-15-condo-at/mpz9WPMYupCfXw4VaiRqwq",
+    "https://www.craigslist.org/view/d/san-francisco-this-top-floor-condo-at/8hxgpKhpBhFJfd6rhk8GB4"
    ],
    "sources": [
     "craigslist"
