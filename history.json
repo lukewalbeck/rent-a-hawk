@@ -375,6 +375,7 @@
     "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-29",
     "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-29",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-29",
+    "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-29",
     "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-29"
    },
    "removed_dates": [],
@@ -389,7 +390,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/982dDwLEw2BzrQSMiRbDAt",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/vmHCW6TNg7TTLCHnDgwQci",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/5iLnXNunRobLBhDBBg2qro",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/2dAvkSGm5MaTCUwwu8AxnU"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/2dAvkSGm5MaTCUwwu8AxnU",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R"
    ],
    "sources": [
     "craigslist"
@@ -9339,6 +9341,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:2iH4WNYieLSmGSqf2uQAbG": "2026-12-29",
     "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-29"
    },
    "removed_dates": [],
@@ -9346,11 +9349,20 @@
     [
      "2026-12-28",
      5738
+    ],
+    [
+     "2026-12-29",
+     5738
+    ],
+    [
+     "2026-12-29",
+     6038
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-private/iw5NYL6Wqi3Q2wmcQR9JcJ"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-private/iw5NYL6Wqi3Q2wmcQR9JcJ",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/2iH4WNYieLSmGSqf2uQAbG"
    ],
    "sources": [
     "craigslist"
@@ -15971,12 +15983,13 @@
    "address": "25 capra",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "marina",
+   "hood": "marina / cow hollow",
    "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:1aoSvfxiqgqo1AcdYsQBiW": "2026-12-29",
     "craigslist:mZ5Hf5iRDvUiL7LyWTc7Zm": "2026-12-29"
    },
    "removed_dates": [],
@@ -15988,7 +16001,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/mZ5Hf5iRDvUiL7LyWTc7Zm"
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/mZ5Hf5iRDvUiL7LyWTc7Zm",
+    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/1aoSvfxiqgqo1AcdYsQBiW"
    ],
    "sources": [
     "craigslist"
@@ -19177,11 +19191,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:6sfpF4PXNwbHgX9aAPHQjw": "2026-12-29",
     "craigslist:kx6Yqgy25mYsyddWnxn3sj": "2026-12-28"
    },
    "removed_dates": [],
@@ -19189,11 +19204,16 @@
     [
      "2026-12-28",
      920
+    ],
+    [
+     "2026-12-29",
+     4750
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-updated-bright-top-flr/kx6Yqgy25mYsyddWnxn3sj"
+    "https://www.craigslist.org/view/d/san-francisco-updated-bright-top-flr/kx6Yqgy25mYsyddWnxn3sj",
+    "https://www.craigslist.org/view/d/san-francisco-updated-bright-top-flr/6sfpF4PXNwbHgX9aAPHQjw"
    ],
    "sources": [
     "craigslist"
