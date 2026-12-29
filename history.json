@@ -4559,6 +4559,7 @@
    ],
    "live_on": {
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
+    "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-29",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
@@ -4607,12 +4608,13 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 762,
+   "sqft": 773,
    "unit": ""
   },
   "1333 gough|?bd": {
@@ -9160,6 +9162,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:88Lx6xXcRdiLteiwBMpUxu": "2026-12-29",
     "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-29"
    },
    "removed_dates": [],
@@ -9171,7 +9174,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/gFjjRF4bQLjKQmXZPuyJLc"
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/gFjjRF4bQLjKQmXZPuyJLc",
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/88Lx6xXcRdiLteiwBMpUxu"
    ],
    "sources": [
     "craigslist"
