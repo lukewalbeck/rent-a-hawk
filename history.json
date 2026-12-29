@@ -10088,6 +10088,35 @@
    "sqft": 1000,
    "unit": ""
   },
+  "1750 greenwich|?2bd": {
+   "address": "1750 greenwich",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:cyJp2oAiFFgs41EGZKPKMr": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2895
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-1ba/cyJp2oAiFFgs41EGZKPKMr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1751 market|?bd": {
    "address": "1751 market",
    "beds": null,
@@ -17701,6 +17730,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "2999 california|46": {
+   "address": "2999 california",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:jNtXW9pWYktR5HLnpHqCJn": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1265
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautiful-brand-new-1br/jNtXW9pWYktR5HLnpHqCJn"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "46"
   },
   "3 bayside village|?bd": {
    "address": "3 bayside village",
