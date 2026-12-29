@@ -21777,6 +21777,35 @@
    "sqft": null,
    "unit": ""
   },
+  "39 cook|?2bd": {
+   "address": "39 cook",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:7BvxqkjtqyUWHfq3TeDcjB": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-upgraded-2br-2ba-urban/7BvxqkjtqyUWHfq3TeDcjB"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "39 tehama|?bd": {
    "address": "39 tehama",
    "beds": null,
@@ -32320,6 +32349,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "950 divisadero|?2bd": {
+   "address": "950 divisadero",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:dxF8UuCPCT4jvSjjcV5tFd": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2450
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-move-in-ready-bedroom/dxF8UuCPCT4jvSjjcV5tFd"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
