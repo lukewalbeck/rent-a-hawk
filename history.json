@@ -4041,7 +4041,8 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-29"
+    "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-29",
+    "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4052,7 +4053,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/mRuD7gwXYzjk7KBmh1wdRr"
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/mRuD7gwXYzjk7KBmh1wdRr",
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/oFV2bXkAWEnH1BSURAjKP7"
    ],
    "sources": [
     "craigslist"
@@ -8750,6 +8752,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:4G8CWGsiZNK3ReDhZ7PgGk": "2026-12-29",
     "craigslist:sL9ddHBJpbVt3dVVct5iFU": "2026-12-29"
    },
    "removed_dates": [],
@@ -8761,7 +8764,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
    ],
    "sources": [
     "craigslist"
@@ -13241,6 +13245,10 @@
     [
      "2026-12-26",
      5395
+    ],
+    [
+     "2026-12-29",
+     5195
     ]
    ],
    "rented_or_removed_date": null,
@@ -32070,6 +32078,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "935 geary|?bd": {
+   "address": "935 geary",
+   "beds": null,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     16995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/935-Geary-St-94109/home/177435103?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU2ODU1Ml82JmxpbHJfc2NvcmU9MC4yMDI3NTg4MzM3NjU5ODM1OCZsaXN0aW5nX2lkPTIyOTIxNTk3NiZwb3NpdGlvbj0wJnByb3BlcnR5X2lkPTE3NzQzNTEwMyZ1cGRhdGVfdHlwZT0xJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 44440,
    "unit": ""
   },
   "935 kearny|?1bd": {
