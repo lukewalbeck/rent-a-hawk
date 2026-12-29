@@ -8310,6 +8310,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1590 26th ave|2": {
+   "address": "1590 26th ave",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:c1wiwS19bZDsAPwj7zuBxQ": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1020
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom/c1wiwS19bZDsAPwj7zuBxQ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "2"
+  },
   "1595 clay|?bd": {
    "address": "1595 clay",
    "beds": null,
