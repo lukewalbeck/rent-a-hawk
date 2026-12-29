@@ -17929,6 +17929,35 @@
    "sqft": null,
    "unit": ""
   },
+  "301 executive park|?1bd": {
+   "address": "301 executive park",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:f4icJ5wwBbhBNe3JeeBpxA": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1790
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-airy-remodeled-bed-bath/f4icJ5wwBbhBNe3JeeBpxA"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "301 mission|23c": {
    "address": "301 mission",
    "beds": null,
@@ -21729,6 +21758,35 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/belmont-the-community-is-located-in-the/jMLTd31iz2thhDGzzJryLg"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "400 duboce|?1bd": {
+   "address": "400 duboce",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:mTyx1sXumbVUynKkfL5FM3": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1875
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-freshly-renovated-1br-1ba/mTyx1sXumbVUynKkfL5FM3"
    ],
    "sources": [
     "craigslist"
