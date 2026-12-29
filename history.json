@@ -23966,6 +23966,33 @@
    "sqft": null,
    "unit": ""
   },
+  "500 lyon|?3bd": {
+   "address": "500 lyon",
+   "beds": 3,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     6495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/500-Lyon-St-94117/unit-518/home/202391863?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1NTcxMzNfMTcmbGlscl9zY29yZT0wLjYyMjUwMDAwMjM4NDE4NTgmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEmcHJvcGVydHlfaWQ9MjAyMzkxODYzJnJlbnRhbF9pZD0xZTMxOTJmYS1lM2RlLTRmMjYtYmVmNC04ZTQ4ZGU2YWZhYjEmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 993,
+   "unit": ""
+  },
   "500 stanyan|?bd": {
    "address": "500 stanyan",
    "beds": null,
@@ -29186,6 +29213,33 @@
    ],
    "sqft": 1075,
    "unit": "1304"
+  },
+  "750 van ness|?2bd": {
+   "address": "750 van ness",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     5200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/750-Van-Ness-Ave-94102/unit-1304/home/17304516?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1NTcxMzNfMTcmbGlscl9zY29yZT0wLjYyNzQ5OTk5NzYxNTgxNDImbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MTczMDQ1MTYmcmVudGFsX2lkPTE0OTFkMTU2LTI3MzgtNGJhYy05NTVlLWQ1MTZjMWYxMTU0NCZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1075,
+   "unit": ""
   },
   "751 spruce|?bd": {
    "address": "751 spruce",
