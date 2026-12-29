@@ -4323,18 +4323,28 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-29"
+    "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-29",
+    "craigslist:i7iwxB3cL8shir87ZfFxJk": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
      6095
+    ],
+    [
+     "2026-12-29",
+     5595
+    ],
+    [
+     "2026-12-29",
+     6095
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf"
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf",
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk"
    ],
    "sources": [
     "craigslist"
@@ -29822,6 +29832,35 @@
    ],
    "sqft": 712,
    "unit": "34"
+  },
+  "795 pine|?2bd": {
+   "address": "795 pine",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "nob hill",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     6095
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/gqyE7HknqzQHGGZARqgzL4"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "795 pine|?bd": {
    "address": "795 pine",
