@@ -4580,6 +4580,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:1uqGsTHkuvVUPfnjTVzroS": "2026-12-29",
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
     "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-29",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
@@ -4631,12 +4632,13 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 773,
+   "sqft": 762,
    "unit": ""
   },
   "1333 gough|?bd": {
@@ -5567,6 +5569,35 @@
    ],
    "sqft": null,
    "unit": "1679"
+  },
+  "140 s van ness|?1bd": {
+   "address": "140 s van ness",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:vQej7JvJMuVCCb66URFWQu": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1720
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-crisp-1bd-1ba-apartment/vQej7JvJMuVCCb66URFWQu"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "140 s van ness|?bd": {
    "address": "140 s van ness",
@@ -7896,6 +7927,7 @@
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-29",
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-29",
     "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-29",
+    "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-29",
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-29",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-29",
@@ -7938,14 +7970,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v"
    ],
    "sources": [
     "craigslist"
@@ -13669,6 +13701,7 @@
    ],
    "live_on": {
     "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-29",
+    "craigslist:dLYGjA1ibprATacYZ5rDuc": "2026-12-29",
     "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-29",
     "craigslist:jkoUge2S4pxocP1svDFZvL": "2026-12-29",
     "craigslist:tFpJwrbHvrsPEvZKLYuKwA": "2026-12-29"
@@ -13701,7 +13734,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-north-beach/fz1wwthox2ehhUX7obbBJp",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/jkoUge2S4pxocP1svDFZvL",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-high-rise/8ZZziC16LpELqN7wPGbLRv",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-youll-fall-in/tFpJwrbHvrsPEvZKLYuKwA"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-youll-fall-in/tFpJwrbHvrsPEvZKLYuKwA",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/dLYGjA1ibprATacYZ5rDuc"
    ],
    "sources": [
     "craigslist"
@@ -18023,6 +18057,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "30 otis|?1bd": {
+   "address": "30 otis",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:n9PamDn2tcXxr5ko1nk94D": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2150
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-airy-1bd-1ba-sanctuary/n9PamDn2tcXxr5ko1nk94D"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -30140,6 +30203,35 @@
    "sqft": null,
    "unit": ""
   },
+  "8 bernice|?1bd": {
+   "address": "8 bernice",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:brXMX5WTPe7FWReMEq1uek": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1960
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-stylish-1bd-1ba-dwelling/brXMX5WTPe7FWReMEq1uek"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "8 buchanan|?bd": {
    "address": "8 buchanan",
    "beds": null,
@@ -30615,6 +30707,35 @@
    ],
    "sqft": null,
    "unit": "53"
+  },
+  "819 garfield|?2bd": {
+   "address": "819 garfield",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:md2925CaQ7kEwTqXPRHZAr": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-renovated-2br-2ba-city/md2925CaQ7kEwTqXPRHZAr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "819 haight|?bd": {
    "address": "819 haight",
@@ -33013,6 +33134,35 @@
    ],
    "sqft": null,
    "unit": "502"
+  },
+  "99 rausch|517b": {
+   "address": "99 rausch",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:uAfhqdF1aHvBTihtUMcobz": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2120
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fresh-1bd-1ba-residence/uAfhqdF1aHvBTihtUMcobz"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "517b"
   },
   "990 bay|?bd": {
    "address": "990 bay",
