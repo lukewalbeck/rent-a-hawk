@@ -11999,18 +11999,24 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:1EALEq7DE9o2ZewDeRjcJb": "2026-12-29"
+    "craigslist:1EALEq7DE9o2ZewDeRjcJb": "2026-12-29",
+    "craigslist:nX1oxkdHvji89bLS5bca7J": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
      2250
+    ],
+    [
+     "2026-12-29",
+     2360
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-airy-modern-bed-bath/1EALEq7DE9o2ZewDeRjcJb"
+    "https://www.craigslist.org/view/d/san-francisco-airy-modern-bed-bath/1EALEq7DE9o2ZewDeRjcJb",
+    "https://www.craigslist.org/view/d/san-francisco-newly-updated-2br-2ba/nX1oxkdHvji89bLS5bca7J"
    ],
    "sources": [
     "craigslist"
@@ -18780,13 +18786,14 @@
    "address": "31 29th st",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": "bernal heights",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
     "craigslist:13xMxoabsKo2r1eB3csF67": "2026-12-29",
+    "craigslist:dBHPDsx9ED5HR6vQeFzLw5": "2026-12-29",
     "craigslist:iE9dGAnGVaPFu42feoEVmS": "2026-12-29"
    },
    "removed_dates": [],
@@ -18801,6 +18808,10 @@
     ],
     [
      "2026-12-29",
+     2260
+    ],
+    [
+     "2026-12-29",
      4800
     ],
     [
@@ -18811,7 +18822,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment/iE9dGAnGVaPFu42feoEVmS",
-    "https://www.craigslist.org/view/d/san-francisco-2br-2ba-apartment-with/13xMxoabsKo2r1eB3csF67"
+    "https://www.craigslist.org/view/d/san-francisco-2br-2ba-apartment-with/13xMxoabsKo2r1eB3csF67",
+    "https://www.craigslist.org/view/d/san-francisco-newly-refreshed-2bd-2ba/dBHPDsx9ED5HR6vQeFzLw5"
    ],
    "sources": [
     "craigslist"
@@ -27026,6 +27038,35 @@
    "sqft": null,
    "unit": ""
   },
+  "641 o'farrell|?1bd": {
+   "address": "641 o'farrell",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:p9c4XgijLoK1pM6uUFwiqK": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1580
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-airy-one-bedroom-home-in/p9c4XgijLoK1pM6uUFwiqK"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "642 alvarado|01": {
    "address": "642 alvarado",
    "beds": null,
@@ -29652,6 +29693,35 @@
    "sqft": null,
    "unit": ""
   },
+  "765 geary|?1bd": {
+   "address": "765 geary",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:6hdUEtbsatGim5m4cTts8v": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1630
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-chic-renovated-single/6hdUEtbsatGim5m4cTts8v"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "765 geary|?bd": {
    "address": "765 geary",
    "beds": null,
@@ -31422,16 +31492,21 @@
    "address": "845 california",
    "beds": 1,
    "first_seen": "2026-12-29",
-   "hood": "nob hill",
+   "hood": "san francisco, ca",
    "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-29"
+    "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-29",
+    "craigslist:x8JSjFjajnXkSFUDNTg2bs": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2026-12-29",
+     1630
+    ],
     [
      "2026-12-29",
      3940
@@ -31439,7 +31514,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
+    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
+    "https://www.craigslist.org/view/d/san-francisco-luminous-bed-suite-with/x8JSjFjajnXkSFUDNTg2bs"
    ],
    "sources": [
     "craigslist"
