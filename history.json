@@ -24548,6 +24548,35 @@
    "sqft": 666,
    "unit": "5"
   },
+  "5431 california|?1bd": {
+   "address": "5431 california",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "richmond / california @ 16th",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:wAcK8VhXfuY1j3Z5nZ6BHF": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-presidio-and-lake/wAcK8VhXfuY1j3Z5nZ6BHF"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "545 hyde|555": {
    "address": "545 hyde",
    "beds": null,
