@@ -10640,6 +10640,28 @@
    "sqft": null,
    "unit": ""
   },
+  "1805 pine|3": {
+   "address": "1805 pine",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1805-Pine-St-94109/unit-3/home/569334?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODUyMDUxNV82JmxpbHJfc2NvcmU9MC4wOTU2MjI5MDQ1OTg3MTI5MiZsaXN0aW5nX2lkPTIyNjY2NzQ3MSZwb3NpdGlvbj00JnByb3BlcnR5X2lkPTU2OTMzNCZ1cGRhdGVfdHlwZT0zJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 669,
+   "unit": "3"
+  },
   "1811 castro|6": {
    "address": "1811 castro",
    "beds": null,
@@ -27671,6 +27693,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "69 crescent|?2bd": {
+   "address": "69 crescent",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/Sausalito/69-Crescent-Ave-94965/home/1394335?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODUyMDUxNV82JmxpbHJfc2NvcmU9MC4xMjc5NDY3NDkzMjk1NjY5NiZsaXN0aW5nX2lkPTIyOTIwODIwMSZwb3NpdGlvbj0xJnByb3BlcnR5X2lkPTEzOTQzMzUmdXBkYXRlX3R5cGU9MSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1220,
    "unit": ""
   },
   "690 chestnut|204": {
