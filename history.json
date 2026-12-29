@@ -30321,13 +30321,15 @@
    "address": "822 union",
    "beds": 2,
    "first_seen": "2026-12-27",
-   "hood": "north beach / telegraph hill",
-   "last_seen": "2026-12-28",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
+    "craigslist:fP1UMVwjErb11Dj3biGy6Q": "2026-12-29",
     "craigslist:nALjNqmfe7n9pucELHTm3y": "2026-12-28",
+    "craigslist:ofpH9uD98viqQ7kaFqTFyA": "2026-12-29",
     "craigslist:tThQUxaWuPFaeC2twcDEey": "2026-12-28"
    },
    "removed_dates": [],
@@ -30339,12 +30341,22 @@
     [
      "2026-12-28",
      3379
+    ],
+    [
+     "2026-12-29",
+     1020
+    ],
+    [
+     "2026-12-29",
+     1050
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-unique-remodeled-bed-unit/nALjNqmfe7n9pucELHTm3y",
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom/tThQUxaWuPFaeC2twcDEey"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom/tThQUxaWuPFaeC2twcDEey",
+    "https://www.craigslist.org/view/d/san-francisco-brand-new-bed-bath/ofpH9uD98viqQ7kaFqTFyA",
+    "https://www.craigslist.org/view/d/san-francisco-brand-new-bed-bath/fP1UMVwjErb11Dj3biGy6Q"
    ],
    "sources": [
     "craigslist"
