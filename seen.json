@@ -2630,7 +2630,7 @@
    "https://www.rentsfnow.com/apartments/rental/1030-polk-408a": "3095",
    "https://www.rentsfnow.com/apartments/rental/1035-sutter-17": "3995",
    "https://www.rentsfnow.com/apartments/rental/1035-sutter-28": "3195",
-   "https://www.rentsfnow.com/apartments/rental/1035-sutter-6": "3295",
+   "https://www.rentsfnow.com/apartments/rental/1035-sutter-6": "3095",
    "https://www.rentsfnow.com/apartments/rental/1060-pine-12": "3895",
    "https://www.rentsfnow.com/apartments/rental/1060-pine-3": "4495",
    "https://www.rentsfnow.com/apartments/rental/11-dolores-10": "2795",
@@ -2783,7 +2783,7 @@
   "sizes": {
    "1035 sutter": [
     [
-     3295,
+     3095,
      421
     ]
    ],
@@ -2895,7 +2895,7 @@
   "unit_sizes": {
    "https://www.rentsfnow.com/apartments/rental/1035-sutter-6": [
     "1035 sutter",
-    3295,
+    3095,
     421
    ],
    "https://www.rentsfnow.com/apartments/rental/1201-pine-7": [
@@ -3348,7 +3348,6 @@
   "4a2bt3HoQieo51mo84ymBW": "2026-12-18T21:30:28+00:00",
   "4bVBoreNvM5RvaxGgQLh8k": "2026-12-19T01:45:19+00:00",
   "4bzhHhSkFXQopoqsSPYNY7": "2026-12-21T18:15:31+00:00",
-  "4cWwGPuQj5CqLfAznpgNbZ": "2026-12-16T20:00:28+00:00",
   "4drC8oAGpcB73884wy73H8": "2026-12-24T05:15:23+00:00",
   "4efWAPAtvoBZEijbT4tYUc": "2026-12-23T15:00:37+00:00",
   "4f1E7nRtx3enA9w1ktEnQL": "2026-12-24T15:15:21+00:00",
@@ -3394,6 +3393,7 @@
   "59AfYdGXtan4qL5UamTyu2": "2026-12-28T14:45:38+00:00",
   "59LpeQzmye8CpgCNNCECvQ": "2026-12-20T21:00:25+00:00",
   "59MZjT6MCqC89Uyq7BctSx": "2026-12-28T06:01:00+00:00",
+  "5ADtsX6S6FscrcwZUwP62E": "2026-12-29T23:30:46+00:00",
   "5BUlZIz88RGyVv4GwJnrmA": "2026-12-20T16:00:25+00:00",
   "5BseEa6EQN4vGZx7LhA51c": "2026-12-27T22:30:39+00:00",
   "5CdHnshoNajY7jwRLn3KbZ": "2026-12-21T05:45:21+00:00",
@@ -3460,6 +3460,7 @@
   "5rESVudeUX6Kg92bWQMSwD": "2026-12-22T19:45:27+00:00",
   "5s9vLYiH8DPuWnsFCy78mx": "2026-12-21T07:30:26+00:00",
   "5sBFQ6dTrFo1RKb6S4LjSd": "2026-12-24T16:00:30+00:00",
+  "5tH9PAPXuqvaYMBAGUxvsZ": "2026-12-29T23:30:46+00:00",
   "5tVB9rj8yCR7eQBejZM2XT": "2026-12-26T11:31:02+00:00",
   "5vDL6UwZqmULcvbZvVx13A": "2026-12-22T17:00:31+00:00",
   "5vMK9PyVHKVi9dCMAUZGUZ": "2026-12-26T18:30:58+00:00",
@@ -5029,7 +5030,6 @@
   "nALjNqmfe7n9pucELHTm3y": "2026-12-27T21:00:49+00:00",
   "nB6Qdhvst6C9kPP98694QH": "2026-12-25T22:30:31+00:00",
   "nC8EWPYn9b8cmDo1uTTDUm": "2026-12-19T06:15:22+00:00",
-  "nCAVyAnp2NQ1juuzQD4KLJ": "2026-12-16T20:30:35+00:00",
   "nCWbFbD4KxSHsRs3zKXFcf": "2026-12-23T22:30:36+00:00",
   "nCuMPSBgys6Udks5MSsgD6": "2026-12-28T21:30:40+00:00",
   "nDEeTFNk5e4TUF13jnq24X": "2026-12-23T22:30:36+00:00",
@@ -5453,7 +5453,6 @@
   "rk1KkiniU3j34hn9VF73XX": "2026-12-24T06:15:30+00:00",
   "rk4u38KveBQij3HQ6kNU2R": "2026-12-29T17:45:45+00:00",
   "rnT9gAv8iW5norzooPHScY": "2026-12-24T10:30:27+00:00",
-  "roDX74BPAhzRzzxLF9Sbvy": "2026-12-16T20:30:35+00:00",
   "rov8Wg12h57b6w7yLyYNan": "2026-12-21T17:30:28+00:00",
   "rqfYgsLC6eESixsWDFnKYY": "2026-12-28T20:00:54+00:00",
   "rsiUKaL9LimbzqPpS6y7Ez": "2026-12-24T08:00:44+00:00",
@@ -5927,6 +5926,7 @@
   "wwFueFPvCFQgp9bZ9eSobg": "2026-12-19T11:45:21+00:00",
   "wxtottnDwC7bJnbydsEgDW": "2026-12-18T19:00:33+00:00",
   "wzTH6QtYG22wsoHP3nqXka": "2026-12-24T07:30:33+00:00",
+  "x1K4EN5XioNuN2wQXX3FM2": "2026-12-29T23:30:46+00:00",
   "x21LsyPYQUxbt8q9tCL9eK": "2026-12-28T07:00:48+00:00",
   "x2EvzGpW57ykXsQGoLK3gf": "2026-12-20T14:54:21+00:00",
   "x2vjJWAoMS5qjJtkoiuhBM": "2026-12-22T17:00:31+00:00",
