@@ -26351,6 +26351,35 @@
    "sqft": null,
    "unit": "12"
   },
+  "601 van ness|?2bd": {
+   "address": "601 van ness",
+   "beds": 2,
+   "first_seen": "2026-12-29",
+   "hood": "nob hill",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:aagkLPWUR5LLCfgdSswMu9": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     5200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-new-remodeled-story-condo/aagkLPWUR5LLCfgdSswMu9"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "605 jones|?bd": {
    "address": "605 jones",
    "beds": null,
@@ -29924,7 +29953,8 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-29"
+    "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-29",
+    "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29935,7 +29965,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/6HDvX5Hp68YR1mRaXcfEMZ"
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/6HDvX5Hp68YR1mRaXcfEMZ",
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/jB36bttSr5JC3gQDavBcjT"
    ],
    "sources": [
     "craigslist"
@@ -31182,6 +31213,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "845 california|?1bd": {
+   "address": "845 california",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "nob hill",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     3940
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
