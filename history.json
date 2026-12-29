@@ -4632,6 +4632,35 @@
    "sqft": null,
    "unit": "a"
   },
+  "1340 lombard|203": {
+   "address": "1340 lombard",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "russian hill",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-203": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     6195
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/1340-lombard-203"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": 835,
+   "unit": "203"
+  },
   "1340 lombard|304": {
    "address": "1340 lombard",
    "beds": 1,

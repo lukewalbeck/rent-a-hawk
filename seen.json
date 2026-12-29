@@ -2260,6 +2260,7 @@
    "<010101a2bdd96c5a-9108ad94-2b8f-4251-b57b-803f23578b27-000000@us-west-2.amazonses.com>": "2026-12-28T18:15:55+00:00",
    "<010101a2beec53c9-bf9dc6d9-a1e8-4a80-beba-d88262f852d9-000000@us-west-2.amazonses.com>": "2026-12-28T23:15:54+00:00",
    "<010101a2beecf88d-7ff55abc-fb1b-4f67-83ef-8374fae1eecb-000000@us-west-2.amazonses.com>": "2026-12-28T23:15:58+00:00",
+   "<010101a2bf5b0fe2-33465cc4-ea40-421d-b75d-c4c53a5cc189-000000@us-west-2.amazonses.com>": "2026-12-29T01:15:48+00:00",
    "<02.72.42317.615FCFA6@i-0c709fa6cdf8a66a7.mta2vrest.sd.prd.sparkpost>": "2026-11-18T00:45:26+00:00",
    "<02.FF.56759.8C27AFA6@i-090c3f37dff81b696.mta2vrest.sd.prd.sparkpost>": "2026-11-16T03:16:12+00:00",
    "<06.2F.17606.85CB9FA6@i-0d75052724a39f4db.mta2vrest.sd.prd.sparkpost>": "2026-11-15T14:15:22+00:00",
@@ -2574,6 +2575,7 @@
    "https://www.rentsfnow.com/apartments/rental/1240-hayes-10": "4795",
    "https://www.rentsfnow.com/apartments/rental/1311-48th-avenue-2": "4495",
    "https://www.rentsfnow.com/apartments/rental/1320-lombard-404": "6095",
+   "https://www.rentsfnow.com/apartments/rental/1340-lombard-203": "6195",
    "https://www.rentsfnow.com/apartments/rental/1340-lombard-304": "4995",
    "https://www.rentsfnow.com/apartments/rental/1340-lombard-606": "6595",
    "https://www.rentsfnow.com/apartments/rental/1360-lombard-203": "5895",
@@ -2739,6 +2741,10 @@
     [
      4995,
      498
+    ],
+    [
+     6195,
+     835
     ]
    ],
    "1369 hyde": [
@@ -2832,6 +2838,11 @@
     "1320 lombard",
     6095,
     891
+   ],
+   "https://www.rentsfnow.com/apartments/rental/1340-lombard-203": [
+    "1340 lombard",
+    6195,
+    835
    ],
    "https://www.rentsfnow.com/apartments/rental/1340-lombard-304": [
     "1340 lombard",
@@ -3131,6 +3142,7 @@
   "3FmUbbLKsrkGnSAEsQe6vp": "2026-12-21T18:15:31+00:00",
   "3GdHaF9nzSXnGTjg8wimYN": "2026-12-28T22:45:54+00:00",
   "3GsKMWCrus1hehvX2FXZ4f": "2026-12-24T04:30:28+00:00",
+  "3HRvrA8A3JqVDSUXEHMwo6": "2026-12-29T01:15:37+00:00",
   "3HnuaVqYy8VVUW9eosXEJH": "2026-12-17T14:00:23+00:00",
   "3JY4YyAnBrLuDAHttQC7kA": "2026-12-18T16:00:30+00:00",
   "3KK1RVS4kDFmMsJEeZrtCo": "2026-12-24T12:15:26+00:00",
@@ -3428,7 +3440,6 @@
   "6T4kqPpWNeWxqf4wtkAJ3M": "2026-12-26T04:30:42+00:00",
   "6TaiVWnAhVCaWxBw5dLXWU": "2026-12-26T17:00:46+00:00",
   "6Tya65vBNkD8bfQT8LoCbQ": "2026-12-24T14:45:21+00:00",
-  "6UYVcqMTNqM1Xcva5aG9t1": "2026-12-15T21:15:30+00:00",
   "6WVjfgPLZLf7HV5y4V74ta": "2026-12-24T19:30:38+00:00",
   "6XPkfufaYiJxxA6hoe6wzM": "2026-12-19T09:00:31+00:00",
   "6YbSP4hkzjz2mHkPScpEN6": "2026-12-19T17:00:25+00:00",
@@ -3554,7 +3565,6 @@
   "7nGX6Xnr9udahBFzYwGpHT": "2026-12-22T10:00:29+00:00",
   "7nu8ygVHiSQhQtay4Mjho6": "2026-12-15T21:30:32+00:00",
   "7oGPGyhfgXvCRdhCPiVtZw": "2026-12-26T04:30:42+00:00",
-  "7ohYjUwR6DVTprvQaFL7i6": "2026-12-15T21:15:30+00:00",
   "7ong6cPj6cK26uxfbgDEvD": "2026-12-19T11:15:34+00:00",
   "7ppWbeiQx8UgEGo3r2X53d": "2026-12-24T11:45:29+00:00",
   "7r8FeqGSJKtFfnoRmTFHdP": "2026-12-28T15:01:01+00:00",
@@ -4269,6 +4279,7 @@
   "fAqySZr9RhDJqxnrnBsoqV": "2026-12-21T20:15:26+00:00",
   "fBZHSN2crLG4YC6tjnn4vK": "2026-12-28T13:15:40+00:00",
   "fBaBbBZjPkMFqGA2Wd4Syv": "2026-12-21T21:30:37+00:00",
+  "fCFHwQH4m3ihM5x47Z93QT": "2026-12-29T01:15:37+00:00",
   "fChbLMgk9jjwQivwGcK8zt": "2026-12-29T00:30:46+00:00",
   "fDfMwiWvo7uuVRZNALUL8G": "2026-12-28T09:45:35+00:00",
   "fE3BorXioL3FUQNzS6Rzkd": "2026-12-18T21:30:30+00:00",
@@ -5513,7 +5524,6 @@
   "tSfJCb7puS3GBmNtPMzcUh": "2026-12-20T14:37:42+00:00",
   "tT1zxWqYZWs3b7tQNG9Zok": "2026-12-27T22:30:44+00:00",
   "tTDgu2EsB2UNCov5qQzFCD": "2026-12-19T11:00:28+00:00",
-  "tTHGzrLPjkZp97RZK8riak": "2026-12-15T21:30:32+00:00",
   "tTJsQfQoZoeaPtw3fZNpXs": "2026-12-17T01:30:34+00:00",
   "tTXdBChrLvdcnJocqgEDH8": "2026-12-17T20:00:28+00:00",
   "tTdYy43STabUaYdK5uVqEM": "2026-12-16T08:15:23+00:00",
@@ -5649,6 +5659,7 @@
   "uuQgiQjf61WNRNUocV7FHJ": "2026-12-20T00:45:24+00:00",
   "uwhwXL3jJiJzAapRuQCh1c": "2026-12-16T07:15:18+00:00",
   "uwzovSHFs7WfrBeaZq7Vnz": "2026-12-22T17:30:26+00:00",
+  "uyZTtAd9qyY4DFSdoqgLYM": "2026-12-29T01:15:37+00:00",
   "v1miqKVgVuJe4h3upRLWP1": "2026-12-16T17:30:22+00:00",
   "v1xbi33JhWW5bj5zgXARoJ": "2026-12-18T18:00:33+00:00",
   "v2NXhPZ4bC7sTeeDNq33YF": "2026-12-22T18:30:26+00:00",
