@@ -2320,14 +2320,15 @@
    "address": "1148 mason",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": "san francisco",
-   "last_seen": "2026-12-28",
+   "hood": "nob hill",
+   "last_seen": "2026-12-29",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
     "craigslist:14CPkt5bWKeFxjrTAPEmNx": "2026-12-28",
-    "craigslist:2oUQyrZhMuHVdzQ8p94iTj": "2026-12-28"
+    "craigslist:2oUQyrZhMuHVdzQ8p94iTj": "2026-12-28",
+    "craigslist:vL34RKrUmemezRbfWtmGBc": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
@@ -2338,13 +2339,18 @@
     [
      "2026-12-28",
      5500
+    ],
+    [
+     "2026-12-29",
+     3295
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/14CPkt5bWKeFxjrTAPEmNx",
     "https://www.craigslist.org/view/d/san-francisco-cozy-bedroom-layout/2oUQyrZhMuHVdzQ8p94iTj",
-    "https://www.redfin.com/CA/San-Francisco/1148-Mason-St-94108/home/207488745?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0ODEzNzJfMTcmbGlscl9zY29yZT0wLjYxNTAwMDAwOTUzNjc0MzImbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NDg4NzQ1JnJlbnRhbF9pZD03YzZhNWE0NC0wMGYwLTQ4NjEtYjlkZS0yNzc0ZGI4ZDdlZTAmej0w"
+    "https://www.redfin.com/CA/San-Francisco/1148-Mason-St-94108/home/207488745?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0ODEzNzJfMTcmbGlscl9zY29yZT0wLjYxNTAwMDAwOTUzNjc0MzImbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NDg4NzQ1JnJlbnRhbF9pZD03YzZhNWE0NC0wMGYwLTQ4NjEtYjlkZS0yNzc0ZGI4ZDdlZTAmej0w",
+    "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
    ],
    "sources": [
     "craigslist",
