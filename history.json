@@ -28127,6 +28127,35 @@
    "sqft": null,
    "unit": ""
   },
+  "690 long bridge|?1bd": {
+   "address": "690 long bridge",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:2JKYHs92v1wAum2wqsM9je": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1630
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-polished-1br-urban/2JKYHs92v1wAum2wqsM9je"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "690 market|2103": {
    "address": "690 market",
    "beds": null,
@@ -32349,7 +32378,8 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:8CP76gAVsB157wKfRxNKgL": "2026-12-29"
+    "craigslist:8CP76gAVsB157wKfRxNKgL": "2026-12-29",
+    "craigslist:cdT2nmPqoc2XuiXasqA5MU": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
@@ -32360,7 +32390,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-vivienda-en-san-francisco/8CP76gAVsB157wKfRxNKgL"
+    "https://www.craigslist.org/view/d/san-francisco-vivienda-en-san-francisco/8CP76gAVsB157wKfRxNKgL",
+    "https://www.craigslist.org/view/d/san-francisco-vivienda-en-san-francisco/cdT2nmPqoc2XuiXasqA5MU"
    ],
    "sources": [
     "craigslist"
