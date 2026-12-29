@@ -2068,6 +2068,35 @@
    "sqft": null,
    "unit": ""
   },
+  "112 columbus|?1bd": {
+   "address": "112 columbus",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "san francisco",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:bTypbXXRJDHBBK3js2je6T": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     710
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-apartment/bTypbXXRJDHBBK3js2je6T"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "112 columbus|?2bd": {
    "address": "112 columbus",
    "beds": 2,
@@ -7931,7 +7960,8 @@
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-29",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-29",
-    "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28"
+    "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28",
+    "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-29"
    },
    "removed_dates": [],
    "rent_history": [
@@ -7970,14 +8000,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j"
    ],
    "sources": [
     "craigslist"
@@ -21779,6 +21809,35 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/pacific-grove-furnished-spanish-style/udoeuiXneKF5o1h9ErJj5F"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "3845 madeira|?1bd": {
+   "address": "3845 madeira",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "craigslist:m8znU7NyqvDeGSD51oMH4x": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     1600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/livermore-private-furnished-bed-bath/m8znU7NyqvDeGSD51oMH4x"
    ],
    "sources": [
     "craigslist"
