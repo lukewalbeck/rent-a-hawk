@@ -2645,6 +2645,7 @@
    "https://www.rentsfnow.com/apartments/rental/464-linden": "3995",
    "https://www.rentsfnow.com/apartments/rental/52-56-varennes-52": "5750",
    "https://www.rentsfnow.com/apartments/rental/5431-california-4": "3695",
+   "https://www.rentsfnow.com/apartments/rental/5431-california-5": "4495",
    "https://www.rentsfnow.com/apartments/rental/55-genoa-2b": "4495",
    "https://www.rentsfnow.com/apartments/rental/5519-mission-207": "2945",
    "https://www.rentsfnow.com/apartments/rental/561-41st-avenue-2": "4495",
@@ -2686,6 +2687,7 @@
    "https://www.rentsfnow.com/apartments/rental/735-ofarrell-43": "2895",
    "https://www.rentsfnow.com/apartments/rental/735-taylor-103": "2895",
    "https://www.rentsfnow.com/apartments/rental/735-taylor-105": "2495",
+   "https://www.rentsfnow.com/apartments/rental/735-taylor-106": "2495",
    "https://www.rentsfnow.com/apartments/rental/735-taylor-208": "2395",
    "https://www.rentsfnow.com/apartments/rental/735-taylor-3": "2595",
    "https://www.rentsfnow.com/apartments/rental/735-taylor-301": "2495",
@@ -2739,12 +2741,12 @@
    ],
    "1340 lombard": [
     [
-     4995,
-     498
-    ],
-    [
      6195,
      835
+    ],
+    [
+     4995,
+     498
     ]
    ],
    "1369 hyde": [
@@ -2803,6 +2805,12 @@
     [
      5750,
      850
+    ]
+   ],
+   "5431 california": [
+    [
+     4495,
+     666
     ]
    ],
    "755 bush": [
@@ -2904,6 +2912,11 @@
     5750,
     850
    ],
+   "https://www.rentsfnow.com/apartments/rental/5431-california-5": [
+    "5431 california",
+    4495,
+    666
+   ],
    "https://www.rentsfnow.com/apartments/rental/755-bush-305": [
     "755 bush",
     4095,
@@ -2961,6 +2974,7 @@
   "1SFQWfcUhJqdrFCTwpvgGu": "2026-12-16T07:00:33+00:00",
   "1SxmjktVLSavJ8WtTkg2S8": "2026-12-20T17:30:27+00:00",
   "1TCyDRdvhbi2vxyH9GLqjQ": "2026-12-26T13:30:42+00:00",
+  "1TEnd4TT63zcsTEXJMY3ik": "2026-12-29T01:30:43+00:00",
   "1TdwqZQme3xzm7p7vt2P8T": "2026-12-20T01:30:39+00:00",
   "1UDpRbXF6zuAjivdW3zbXY": "2026-12-28T19:00:47+00:00",
   "1W4iWdexH86Xb7pF4mBgR5": "2026-12-28T01:45:39+00:00",
@@ -3160,7 +3174,6 @@
   "3RBnnkPN6XaHyNGk84E8fb": "2026-12-17T10:45:18+00:00",
   "3RG5Tx5WvMa3i8sE9M2wD6": "2026-12-22T21:30:28+00:00",
   "3RJyyQyea45cQmWcu8MjgL": "2026-12-23T23:30:38+00:00",
-  "3RvQ2bChLahV4akeHRauPV": "2026-12-15T21:30:32+00:00",
   "3TRUxr3eKmCppuEBZoDrLZ": "2026-12-20T22:30:45+00:00",
   "3VKwe3P4pe5ZLkumKmCxoz": "2026-12-19T05:15:20+00:00",
   "3VkbxDycpEDNvgRVFyVbzK": "2026-12-24T08:00:42+00:00",
@@ -3425,7 +3438,6 @@
   "6LDRozC7V4E7qWojwQgKXk": "2026-12-26T18:00:41+00:00",
   "6MTEkLh4VRJ6SwueMZeSDW": "2026-12-24T11:15:30+00:00",
   "6Mjm7LDxpxy5LmmD5JVTeU": "2026-12-17T07:00:28+00:00",
-  "6NLuxN6Qaf2ddzAmAJpX2p": "2026-12-15T21:30:32+00:00",
   "6NSpiTciSC5Hwc5ShR5hzj": "2026-12-26T03:00:54+00:00",
   "6NhEe6QRaRRSPwb59vyuqQ": "2026-12-15T22:45:19+00:00",
   "6NrGboDF5BDM3oqZiGi5TJ": "2026-12-28T21:30:40+00:00",
@@ -3563,7 +3575,6 @@
   "7kK3Q3Uz7zQBT3zZt9Kb1k": "2026-12-20T20:30:25+00:00",
   "7ktuSdZjXjykJfdUmJLvuv": "2026-12-24T10:15:29+00:00",
   "7nGX6Xnr9udahBFzYwGpHT": "2026-12-22T10:00:29+00:00",
-  "7nu8ygVHiSQhQtay4Mjho6": "2026-12-15T21:30:32+00:00",
   "7oGPGyhfgXvCRdhCPiVtZw": "2026-12-26T04:30:42+00:00",
   "7ong6cPj6cK26uxfbgDEvD": "2026-12-19T11:15:34+00:00",
   "7ppWbeiQx8UgEGo3r2X53d": "2026-12-24T11:45:29+00:00",
@@ -3820,6 +3831,7 @@
   "ahjymxj4nzQjTiK4HfEamx": "2026-12-24T05:30:27+00:00",
   "aiQCC6uVJnYnTZxJWFGEcJ": "2026-12-19T17:30:24+00:00",
   "aisxBWz1WbBridQqQ1bjPK": "2026-12-19T07:45:23+00:00",
+  "ajqECfpFsxjioKvTRhaJkr": "2026-12-29T01:30:40+00:00",
   "akNGJYCRGxQtNrKY9s5A2T": "2026-12-19T01:45:19+00:00",
   "anQdJd4kXSbcjTyC4TjUv9": "2026-12-22T01:30:25+00:00",
   "anmNuQDnrgmh924Xpp3QrH": "2026-12-17T18:00:33+00:00",
@@ -3859,6 +3871,7 @@
   "bAHpDZ9ncc8sLqJTsa5HCm": "2026-12-22T19:00:31+00:00",
   "bAMJ3423wwhPcC9CRLZEK3": "2026-12-28T05:01:05+00:00",
   "bAXYQSQnh3rWNc4dM1fR1J": "2026-12-23T18:00:35+00:00",
+  "bAriBuASifdN67mKM2NQio": "2026-12-29T01:30:40+00:00",
   "bAxD1vtK2RUajQePGP4q1Y": "2026-12-19T13:00:28+00:00",
   "bBNHDrECotQ1j9zYwEiEpR": "2026-12-26T10:30:40+00:00",
   "bBo2C6ANR2Qz2EUozsHZ3o": "2026-12-20T04:30:24+00:00",
@@ -4169,7 +4182,6 @@
   "e8QR3uLFqj2P4MbSvAvner": "2026-12-18T04:30:21+00:00",
   "e8imCvyZLhXoY7JZHEkdvN": "2026-12-18T23:45:20+00:00",
   "e97zsDgZ2vyfYS8vutH8CL": "2026-12-28T05:30:39+00:00",
-  "e9VecYNXa69LDNiyZ3T9z7": "2026-12-15T21:30:32+00:00",
   "eBCdAhphhuJGQLPGhdmPNJ": "2026-12-24T14:30:32+00:00",
   "eBnruRd2kXzZQYfL9ioLme": "2026-12-20T20:00:27+00:00",
   "eBs6jUrJinHGFi3k9LVm4k": "2026-12-19T21:30:32+00:00",
@@ -4283,6 +4295,7 @@
   "fChbLMgk9jjwQivwGcK8zt": "2026-12-29T00:30:46+00:00",
   "fDfMwiWvo7uuVRZNALUL8G": "2026-12-28T09:45:35+00:00",
   "fE3BorXioL3FUQNzS6Rzkd": "2026-12-18T21:30:30+00:00",
+  "fE4QeeAAQ7UUpoLrphjG8D": "2026-12-29T01:30:40+00:00",
   "fF87AqjUZNpmLT4feuoo8s": "2026-12-23T22:00:29+00:00",
   "fFWjaPy77NC25YxeKwT9YA": "2026-12-25T01:30:44+00:00",
   "fGie8zWEppkeeCJdufoZCe": "2026-12-23T12:30:27+00:00",
@@ -4483,7 +4496,6 @@
   "hQ126zHqxDLTniyUhnnB3c": "2026-12-16T00:00:26+00:00",
   "hQ8wwtbBhmkxC511NKU5Zi": "2026-12-24T15:30:28+00:00",
   "hR3m4aY3ZwL8R1sisX9vLe": "2026-12-25T23:00:30+00:00",
-  "hRxQ8EEbsJqymHm3n2f57Q": "2026-12-15T21:30:32+00:00",
   "hTh1iDEcCo7SWNS75jAjxB": "2026-12-16T03:30:32+00:00",
   "hUAfAd1bcV2LU4JxDgxNCE": "2026-12-17T22:30:29+00:00",
   "hUtN3MgDpqA4s1uzvaL4dR": "2026-12-23T09:30:32+00:00",
@@ -4660,7 +4672,6 @@
   "jDR5PjMv1AjYbsqCuu1fM3": "2026-12-22T22:00:29+00:00",
   "jDpUxjCz5BXj9njais4jNU": "2026-12-24T12:15:26+00:00",
   "jE6skQMqwA8ZoxFKpfmwhN": "2026-12-23T04:00:45+00:00",
-  "jFH5dMpwAYfUZt4efniqPi": "2026-12-15T21:30:32+00:00",
   "jH829wMSF6Y95ibD7QW3h9": "2026-12-27T13:15:35+00:00",
   "jHJtmhiWsovb4UdDTNB7V8": "2026-12-19T20:00:29+00:00",
   "jHZ4iox5gHmyMpyhQBh68J": "2026-12-25T16:15:24+00:00",
@@ -4800,6 +4811,7 @@
   "kb6VbNHy1YMaSUgQYJNLWf": "2026-12-19T08:45:24+00:00",
   "kcJ2ethoX48JUGMg6E8hR5": "2026-12-26T12:00:46+00:00",
   "kd9r2X2Gb1eKhj8xgm5TWD": "2026-12-24T05:15:23+00:00",
+  "kdy2CUS4rwGFDfW693aa2o": "2026-12-29T01:30:40+00:00",
   "kfEpsqmAocEpfB152nZbPf": "2026-12-24T09:00:35+00:00",
   "kgwV1QwXJtCq1mtPwznLis": "2026-12-22T12:00:28+00:00",
   "khKpXRZy6asY18QL3iSvfi": "2026-12-19T08:45:37+00:00",
@@ -5109,6 +5121,7 @@
   "oriEVce47kDX8Lo8FcCWjt": "2026-12-19T21:30:30+00:00",
   "orvYUzNJBvHwmdWdmzDhzT": "2026-12-28T15:45:51+00:00",
   "oshSkTHVVU1udYg83pwKxx": "2026-12-21T20:00:51+00:00",
+  "ot8c2NjN2TuLN2tRrZUmMZ": "2026-12-29T01:30:40+00:00",
   "otQ9tf8bbhb62jfiYNzDsC": "2026-12-20T12:45:23+00:00",
   "ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27T09:00:57+00:00",
   "ovKSwWeVxgCTfm2X4gvSyu": "2026-12-17T01:45:19+00:00",
@@ -5237,7 +5250,6 @@
   "qDj2JzLfW53hQXRF8mRAjY": "2026-12-19T13:00:28+00:00",
   "qECJdijq6UfFzxNAgoZpqw": "2026-12-21T18:45:21+00:00",
   "qEVTx9yXXg3oVj52DQSC5X": "2026-12-23T22:30:36+00:00",
-  "qFtvjEJpgozw5j14brmwcV": "2026-12-15T21:30:32+00:00",
   "qGGEDhmTd8yj6bVzuhqHjP": "2026-12-22T20:00:31+00:00",
   "qGiJyhtVfUoTEoPivo2dz5": "2026-12-28T13:00:46+00:00",
   "qH1KKNdXYwGE6RyZnq4vER": "2026-12-27T18:45:39+00:00",
@@ -5305,6 +5317,7 @@
   "r6Kqxvn2HjqrnHZFj1Joj6": "2026-12-26T03:15:41+00:00",
   "r6zR64ZdYcPHB2vuoetcKB": "2026-12-20T00:15:21+00:00",
   "r7bhb87shxdQbC4K8LXTPG": "2026-12-19T16:30:23+00:00",
+  "r7hN1PBig3cSRehea3x491": "2026-12-29T01:30:40+00:00",
   "r87gdGCqnCbxahRZRyLf7T": "2026-12-18T21:00:52+00:00",
   "r8iCPwgCvoERiiGF446moB": "2026-12-24T07:30:42+00:00",
   "r9PfMBRkZ4EeYRayt4DdDy": "2026-12-22T07:00:28+00:00",

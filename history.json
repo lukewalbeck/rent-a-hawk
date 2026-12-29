@@ -4525,6 +4525,7 @@
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
+    "craigslist:r7hN1PBig3cSRehea3x491": "2026-12-29",
     "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-29"
    },
    "removed_dates": [],
@@ -4552,6 +4553,14 @@
     [
      "2026-12-28",
      5602
+    ],
+    [
+     "2026-12-29",
+     5027
+    ],
+    [
+     "2026-12-29",
+     5602
     ]
    ],
    "rented_or_removed_date": null,
@@ -4560,12 +4569,13 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 773,
+   "sqft": 762,
    "unit": ""
   },
   "1333 gough|?bd": {
@@ -7817,6 +7827,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:1TEnd4TT63zcsTEXJMY3ik": "2026-12-29",
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-28",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-29",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-29",
@@ -7864,14 +7875,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-golden-gate/3M9K7Hmg7tXVnFtefYFcdC",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/6wgxSzMCPqAbxcHJ29dVfS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/nwjEWgceY1oirX9vpTXR1P",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik"
    ],
    "sources": [
     "craigslist"
@@ -24508,6 +24519,35 @@
    "sqft": null,
    "unit": "4"
   },
+  "5431 california|5": {
+   "address": "5431 california",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": "inner richmond",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/5431-california-5": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/5431-california-5"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": 666,
+   "unit": "5"
+  },
   "545 hyde|555": {
    "address": "545 hyde",
    "beds": null,
@@ -28277,6 +28317,35 @@
    ],
    "sqft": null,
    "unit": "105"
+  },
+  "735 taylor|106": {
+   "address": "735 taylor",
+   "beds": 0,
+   "first_seen": "2026-12-29",
+   "hood": "lower nob hill",
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-106": "2026-12-29"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/735-taylor-106"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "106"
   },
   "735 taylor|208": {
    "address": "735 taylor",
