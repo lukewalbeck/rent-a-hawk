@@ -375,6 +375,7 @@
     "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-29",
     "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-29",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-29",
+    "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-29",
     "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-29",
     "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-29"
    },
@@ -391,7 +392,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/vmHCW6TNg7TTLCHnDgwQci",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/5iLnXNunRobLBhDBBg2qro",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/2dAvkSGm5MaTCUwwu8AxnU",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/dZxPehs84cyD8gz4bR6zZh"
    ],
    "sources": [
     "craigslist"
@@ -4325,6 +4327,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2026-12-29",
     "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-29",
     "craigslist:i7iwxB3cL8shir87ZfFxJk": "2026-12-29"
    },
@@ -4333,6 +4336,10 @@
     [
      "2026-12-28",
      6095
+    ],
+    [
+     "2026-12-29",
+     4895
     ],
     [
      "2026-12-29",
@@ -4346,7 +4353,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf",
-    "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk"
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk",
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-russian-hill/7RU8T7UBWjS49Eq8ytdZ8U"
    ],
    "sources": [
     "craigslist"
@@ -16683,6 +16691,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:4vtQrHNWqZCRBorEneFmXR": "2026-12-29",
     "craigslist:dxchinpwMfdXjZ64qKkiHU": "2026-12-29"
    },
    "removed_dates": [],
@@ -16694,7 +16703,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/dxchinpwMfdXjZ64qKkiHU"
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/dxchinpwMfdXjZ64qKkiHU",
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/4vtQrHNWqZCRBorEneFmXR"
    ],
    "sources": [
     "craigslist"
