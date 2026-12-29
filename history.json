@@ -3229,6 +3229,33 @@
    "sqft": null,
    "unit": "b"
   },
+  "1221 harrison|?1bd": {
+   "address": "1221 harrison",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1221-Harrison-St-94103/unit-1/home/1038430?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1162,
+   "unit": ""
+  },
   "1221 jones|08g": {
    "address": "1221 jones",
    "approx_dates": [
@@ -3563,6 +3590,33 @@
    "sqft": 675,
    "unit": ""
   },
+  "1238 vallejo|?1bd": {
+   "address": "1238 vallejo",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     5400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1238-Vallejo-St-94109/apartment/541940?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjYwMjUwMDAyMTQ1NzY3MjEmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTUmcHJvcGVydHlfaWQ9NTQxOTQwJnJlbnRhbF9pZD1hOGMyMTJlZi03NjMyLTQ3NDYtOTM5Yi04ZjAwZjZjMGM0MzYmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 950,
+   "unit": ""
+  },
   "124 mason|?bd": {
    "address": "124 mason",
    "beds": null,
@@ -3656,6 +3710,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1250 jones|?1bd": {
+   "address": "1250 jones",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1250-Jones-St-94109/unit-503/home/1995211?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjYwMzUwMDAwODU4MzA2ODgmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTImcHJvcGVydHlfaWQ9MTk5NTIxMSZyZW50YWxfaWQ9NzA0NGQ2ODctOTQ0My00MzJkLWIyYTMtZTYwZTE2ZGFkNjdlJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1250,
    "unit": ""
   },
   "1255 page|1": {
@@ -4411,6 +4492,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "133 palm|?1bd": {
+   "address": "133 palm",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4050
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/133-Palm-Ave-94118/unit-1/home/21965914?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjYwMDAwMDAyMzg0MTg1NzkmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTgmcHJvcGVydHlfaWQ9MjE5NjU5MTQmcmVudGFsX2lkPWJhMWJjMmVhLWNmNGYtNDNmNC1hOWE5LTkzMDA2MWIxMDQ2MSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 860,
    "unit": ""
   },
   "1330 union|3": {
@@ -8449,6 +8557,33 @@
    "sqft": null,
    "unit": ""
   },
+  "16 balboa|?3bd": {
+   "address": "16 balboa",
+   "beds": 3,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     7800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/16-Balboa-St-94118/apartment/1118778?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjU4MjQ5OTk4MDkyNjUxMzcmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEzJnByb3BlcnR5X2lkPTExMTg3NzgmcmVudGFsX2lkPWY2YjQ1YzE1LWMzZmEtNDE1Zi05ZDE3LTdlNzlmZTM4MmUyZSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1500,
+   "unit": ""
+  },
   "16 buckelew|?bd": {
    "address": "16 buckelew",
    "beds": null,
@@ -8768,6 +8903,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1635 10th ave|?1bd": {
+   "address": "1635 10th ave",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1635-10th-Ave-94122/unit-5/apartment/1724894?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 632,
    "unit": ""
   },
   "1637 sacramento|?bd": {
@@ -13982,6 +14144,33 @@
    "sqft": null,
    "unit": "5"
   },
+  "2185 bush|?1bd": {
+   "address": "2185 bush",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2185-Bush-St-94115/unit-214/home/1288156?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjU4NDk5OTk3ODU0MjMyNzkmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEyJnByb3BlcnR5X2lkPTEyODgxNTYmcmVudGFsX2lkPTNjOGFiMWI2LWZmODAtNGVkMi1iM2FiLThkODk0NmRkOTE3MiZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 773,
+   "unit": ""
+  },
   "220 kingston|222": {
    "address": "220 kingston",
    "beds": null,
@@ -14748,6 +14937,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "2250 24th st|?1bd": {
+   "address": "2250 24th st",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     3000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2250-24th-St-94107/unit-330/home/735748?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 626,
    "unit": ""
   },
   "2272 union|?bd": {
@@ -16450,6 +16666,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "255 14th ave|?4bd": {
+   "address": "255 14th ave",
+   "beds": 4,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     6500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/255-14th-Ave-94118/apartment/1948724?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjYxMDAwMDAxNDMwNTExNDcmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEmcHJvcGVydHlfaWQ9MTk0ODcyNCZyZW50YWxfaWQ9OGQ3ODA5ZGEtODhkMy00ZjUyLWI2ODMtMjYwODU5NGNhZjMyJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1400,
    "unit": ""
   },
   "2562 post|201": {
@@ -20372,6 +20615,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "3330 broderick|?1bd": {
+   "address": "3330 broderick",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     4675
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/3330-Broderick-St-94123/unit-1/home/207505027?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjU5NTAwMDAyODYxMDIyOTUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTExJnByb3BlcnR5X2lkPTIwNzUwNTAyNyZyZW50YWxfaWQ9ZDRmOTY5NjEtNDQ4Mi00MTQ0LWExYzQtZGZmYjBkZTZmOGE2Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 750,
    "unit": ""
   },
   "3360 cesar chavez|?bd": {
@@ -24781,6 +25051,33 @@
     "craigslist"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "5320 diamond heights|?1bd": {
+   "address": "5320 diamond heights",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     3400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/5320-Diamond-Heights-Blvd-94131/unit-105K/home/1151385?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 682,
    "unit": ""
   },
   "535 leavenworth|?bd": {
@@ -29933,6 +30230,33 @@
    "sqft": null,
    "unit": ""
   },
+  "779 la playa|?1bd": {
+   "address": "779 la playa",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     3000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/779-La-Playa-St-94121/unit-2/home/1237613?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1ODU4MjZfMTcmbGlscl9zY29yZT0wLjYyMDAwMDAwNDc2ODM3MTYmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MTIzNzYxMyZyZW50YWxfaWQ9MmY0ZTZiYjEtNTNmMy00YTNlLWE3OTYtZjZiOWQ0M2I1NjNiJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 667,
+   "unit": ""
+  },
   "78 buchanan|?bd": {
    "address": "78 buchanan",
    "beds": null,
@@ -30983,6 +31307,33 @@
    "sqft": null,
    "unit": "216"
   },
+  "8200 oceanview|?1bd": {
+   "address": "8200 oceanview",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     2200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/8200-Oceanview-Ter-94132/unit-412/home/1673671?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 513,
+   "unit": ""
+  },
   "8200 oceanview|?bd": {
    "address": "8200 oceanview",
    "beds": null,
@@ -31702,6 +32053,33 @@
     "craigslist"
    ],
    "sqft": 553,
+   "unit": ""
+  },
+  "85 duboce|?1bd": {
+   "address": "85 duboce",
+   "beds": 1,
+   "first_seen": "2026-12-29",
+   "hood": null,
+   "last_seen": "2026-12-29",
+   "listed_dates": [
+    "2026-12-29"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-29",
+     3400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/85-Duboce-Ave-94103/unit-101/home/1043621?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 667,
    "unit": ""
   },
   "85 montcalm|?bd": {
