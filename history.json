@@ -3105,12 +3105,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:aYz18BhF54nuJ3BxSaPMsN": "2026-12-28"
+    "craigslist:aYz18BhF54nuJ3BxSaPMsN": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -23183,12 +23183,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:jMLTd31iz2thhDGzzJryLg": "2026-12-28"
+    "craigslist:jMLTd31iz2thhDGzzJryLg": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -25809,12 +25809,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:t34EfkGj4nfCKDPtcT9hRa": "2026-12-28"
+    "craigslist:t34EfkGj4nfCKDPtcT9hRa": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -26615,6 +26615,33 @@
    ],
    "sqft": null,
    "unit": "207"
+  },
+  "555 4th st|?1bd": {
+   "address": "555 4th st",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     4100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/555-4th-St-94107/home/146949684?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYzMjU5M18xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 600,
+   "unit": ""
   },
   "555 bartlett|310": {
    "address": "555 bartlett",
