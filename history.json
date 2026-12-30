@@ -22317,6 +22317,35 @@
    "sqft": null,
    "unit": ""
   },
+  "38 ford|?1bd": {
+   "address": "38 ford",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:jf1vM1qen3249kHtaKWsvg": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1520
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-1bd-1ba-single/jf1vM1qen3249kHtaKWsvg"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "38 meadow|5": {
    "address": "38 meadow",
    "beds": null,
@@ -29408,6 +29437,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "709 lakeview|?2bd": {
+   "address": "709 lakeview",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/709-Lakeview-Ave-94112/unit-Upstair/home/207506725?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxNDU5NV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1038,
    "unit": ""
   },
   "719 s eliseo|?bd": {
