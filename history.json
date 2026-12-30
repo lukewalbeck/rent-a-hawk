@@ -833,6 +833,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1025 post|33": {
+   "address": "1025 post",
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": "downtown",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1025-post-33": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2195
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.rentsfnow.com/apartments/rental/1025-post-33"
+   ],
+   "sources": [
+    "rentsfnow"
+   ],
+   "sqft": null,
+   "unit": "33"
+  },
   "1025 sutter downtown|?bd": {
    "address": "1025 sutter downtown",
    "beds": null,
