@@ -2466,6 +2466,35 @@
    "sqft": 1000,
    "unit": "901"
   },
+  "1155 jones|?1bd": {
+   "address": "1155 jones",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "nob hill",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:jXt9RxNAKfeFdWoijVaT1J": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 500,
+   "unit": ""
+  },
   "1155 leavenworth|?bd": {
    "address": "1155 leavenworth",
    "beds": null,
@@ -21762,6 +21791,35 @@
    ],
    "sqft": 1089,
    "unit": ""
+  },
+  "3655 fillmore|11": {
+   "address": "3655 fillmore",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:kvGvDJgcCJjVkWzY2avciQ": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     5795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-top-floor-marina/kvGvDJgcCJjVkWzY2avciQ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "11"
   },
   "3659 20th st|3677a": {
    "address": "3659 20th st",
