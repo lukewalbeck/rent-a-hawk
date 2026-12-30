@@ -596,6 +596,33 @@
    "sqft": 814,
    "unit": "2104"
   },
+  "101 lombard|?1bd": {
+   "address": "101 lombard",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2300
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/101-Lombard-St-94111/home/179451882?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NTQxOTVfMTcmbGlscl9zY29yZT0wLjU4NDk5OTk3ODU0MjMyNzkmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTImcHJvcGVydHlfaWQ9MTc5NDUxODgyJnJlbnRhbF9pZD0zYTEyZDU1My0yMzJlLTQ0ZjAtODZlMi03OTQ2MDllZDIwMTkmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 779,
+   "unit": ""
+  },
   "101 polk|?bd": {
    "address": "101 polk",
    "beds": null,
@@ -3760,6 +3787,33 @@
     "email"
    ],
    "sqft": 950,
+   "unit": ""
+  },
+  "1239 taylor|?4bd": {
+   "address": "1239 taylor",
+   "beds": 4,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     15000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1239-Taylor-St-94108/home/207426810?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NTQxOTVfMTcmbGlscl9zY29yZT0wLjU2NzQ5OTk5NTIzMTYyODQmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTYmcHJvcGVydHlfaWQ9MjA3NDI2ODEwJnJlbnRhbF9pZD04MjBmMDk0OS05NDk5LTQ5NDAtYjYzZi04MjMwNWY1MTI0MmYmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 2000,
    "unit": ""
   },
   "124 mason|?bd": {
@@ -13404,6 +13458,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "2020 ellis|?1bd": {
+   "address": "2020 ellis",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2600
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2020-Ellis-St-94115/home/196692026?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NTQxOTVfMTcmbGlscl9zY29yZT0wLjYyMjUwMDAwMjM4NDE4NTgmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MTk2NjkyMDI2JnJlbnRhbF9pZD00NTllNDA1MC1lMGJkLTQzOWUtOThjMi0yY2EyNTY1Y2EwMmUmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 638,
    "unit": ""
   },
   "2020 green|10": {
