@@ -5260,6 +5260,28 @@
    "sqft": null,
    "unit": ""
   },
+  "1353 bush|?0bd": {
+   "address": "1353 bush",
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1353-Bush-St-94109/unit-115/apartment/188665470?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2NzBfMTcmbGlscl9zY29yZT0wLjU3NDk5OTk4ODA3OTA3MSZsb2dpbl9pZD0xMTIzNDUyNTMmcG9zaXRpb249OCZwcm9wZXJ0eV9pZD0xODg2NjU0NzAmcmVudGFsX2lkPWZjMzI5ZTAzLThkOTUtNGJmMy1hOTM0LWE5N2JkYjM1NTg3MCZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "136 mission|?bd": {
    "address": "136 mission",
    "beds": null,
@@ -16290,6 +16312,33 @@
    "sqft": null,
    "unit": ""
   },
+  "2485 chestnut|?0bd": {
+   "address": "2485 chestnut",
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3695
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2485-Chestnut-St-94123/apartment/583604?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2NzBfMTcmbGlscl9zY29yZT0wLjYwMjUwMDAyMTQ1NzY3MjEmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTMmcHJvcGVydHlfaWQ9NTgzNjA0JnJlbnRhbF9pZD02MWQzNGZkYy03ODZkLTQ3ZDQtYjM5ZC03YjBhZGNjMGE5NWMmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 511,
+   "unit": ""
+  },
   "24874 joyce|?1bd": {
    "address": "24874 joyce",
    "beds": 1,
@@ -22248,6 +22297,33 @@
    "sqft": null,
    "unit": ""
   },
+  "381 turk|?0bd": {
+   "address": "381 turk",
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/381-Turk-St-94102/apartment/1594283?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2MDFfMTUmcHJvcGVydHlfaWQ9NzJmMzhmZWQtOGIwZi00ZTFlLThhMTUtMjVjZThhMzk3YzAyJnJlbnRhbF9pZD0xNTk0MjgzJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 296,
+   "unit": ""
+  },
   "3845 madeira|?1bd": {
    "address": "3845 madeira",
    "beds": 1,
@@ -22370,6 +22446,33 @@
     "craigslist"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "39 cook|?4bd": {
+   "address": "39 cook",
+   "beds": 4,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     7900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/39-Cook-St-94118/unit-1/home/207505099?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2NzBfMTcmbGlscl9zY29yZT0wLjU4NzQ5OTk3NjE1ODE0MjEmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTQmcHJvcGVydHlfaWQ9MjA3NTA1MDk5JnJlbnRhbF9pZD1jNmI2NGUyNi1hNTdlLTQwZTktOWQ5Yy0wNGFiMWI3NWFiNzkmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1600,
    "unit": ""
   },
   "39 tehama|?bd": {
@@ -27039,12 +27142,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-new-remodeled-story-condo/aagkLPWUR5LLCfgdSswMu9"
+    "https://www.craigslist.org/view/d/san-francisco-new-remodeled-story-condo/aagkLPWUR5LLCfgdSswMu9",
+    "https://www.redfin.com/CA/San-Francisco/601-Van-Ness-Ave-94102/unit-36/home/1984164?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2NzBfMTcmbGlscl9zY29yZT0wLjYwNzUwMDAxNjY4OTMwMDUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTImcHJvcGVydHlfaWQ9MTk4NDE2NCZyZW50YWxfaWQ9MTJhYTljZjItOTUwZS00N2YwLWIwM2QtYzc4NGY2MzVkOGIzJno9MA%3D%3D"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
-   "sqft": null,
+   "sqft": 1004,
    "unit": ""
   },
   "605 jones|?bd": {
@@ -27413,6 +27518,33 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://redfin.com/CA/San-Francisco/626-Powell-St-94108/apartment/553510"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "629 arguello|?1bd": {
+   "address": "629 arguello",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3795
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/629-Arguello-Blvd-94118/apartment/616200?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg1OTY2NzBfMTcmbGlscl9zY29yZT0wLjU3OTk5OTk4MzMxMDY5OTUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTYmcHJvcGVydHlfaWQ9NjE2MjAwJnJlbnRhbF9pZD0wNjA2NWIxYi03YjBiLTRmZDYtYjVhMS1kMjI2MzE0MDhkNjQmej0w"
    ],
    "sources": [
     "email"
