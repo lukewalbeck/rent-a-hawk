@@ -4005,6 +4005,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1270 7th ave|?2bd": {
+   "address": "1270 7th ave",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:r2TFfgwefWzQTv8A6N4H1w": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2165
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bd-ba-close-to-everything/r2TFfgwefWzQTv8A6N4H1w"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1271 9th ave|?2bd": {
    "address": "1271 9th ave",
    "beds": 2,
