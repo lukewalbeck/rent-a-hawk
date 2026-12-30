@@ -3772,6 +3772,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1245 jones|?2bd": {
+   "address": "1245 jones",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     7500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1245-Jones-St-94109/unit-1249A/home/207507831?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODIxMV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1250 jones|?1bd": {
    "address": "1250 jones",
    "beds": 1,
@@ -5337,6 +5364,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1360 hyde|?1bd": {
+   "address": "1360 hyde",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1360-Hyde-St-94109/apartment/110053475?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODIxMV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 600,
    "unit": ""
   },
   "1360 lombard|203": {
@@ -11369,6 +11423,28 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1817 california|2b": {
+   "address": "1817 california",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1817-California-St-94109/unit-2B/home/1999204?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODE5OV82JmxpbHJfc2NvcmU9MC4wNzI4OTI1NzY0NTYwNjk5NSZsaXN0aW5nX2lkPTIyMzkxNTk1MiZwb3NpdGlvbj00JnByb3BlcnR5X2lkPTE5OTkyMDQmdXBkYXRlX3R5cGU9OSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 814,
+   "unit": "2b"
   },
   "1817 jackson|?bd": {
    "address": "1817 jackson",
@@ -18350,6 +18426,33 @@
    "sqft": null,
    "unit": ""
   },
+  "2949 jackson|?3bd": {
+   "address": "2949 jackson",
+   "beds": 3,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3275
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2949-Jackson-St-94115/home/588316?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODE5OV82JmxpbHJfc2NvcmU9MC4xMDA3MDc1NjgyMjgyNDQ3OCZsaXN0aW5nX2lkPTIyODk0MzM3OCZwb3NpdGlvbj0yJnByb3BlcnR5X2lkPTU4ODMxNiZ1cGRhdGVfdHlwZT05Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 2100,
+   "unit": ""
+  },
   "2950 fulton|07": {
    "address": "2950 fulton",
    "beds": null,
@@ -22056,6 +22159,33 @@
    "sqft": null,
    "unit": "11"
   },
+  "3655 fillmore|?1bd": {
+   "address": "3655 fillmore",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/3655-Fillmore-St-94123/unit-11/home/207507750?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODIxMV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1043,
+   "unit": ""
+  },
   "3659 20th st|3677a": {
    "address": "3659 20th st",
    "beds": 1,
@@ -24466,6 +24596,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "48 6th st|?bd": {
+   "address": "48 6th st",
+   "beds": null,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     6950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/48-62-6th-St-94103/home/207506521?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODYxODE5OV82JmxpbHJfc2NvcmU9MC4xMDg5OTIwODQ4NjA4MDE3Jmxpc3RpbmdfaWQ9MjI5MjIzMjAxJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NTA2NTIxJnVwZGF0ZV90eXBlPTEmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 21780,
    "unit": ""
   },
   "480 potrero|?bd": {
