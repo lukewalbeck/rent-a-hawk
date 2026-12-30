@@ -8131,6 +8131,10 @@
     [
      "2026-12-30",
      4699
+    ],
+    [
+     "2026-12-30",
+     4999
     ]
    ],
    "rented_or_removed_date": null,
@@ -9636,6 +9640,10 @@
     [
      "2026-12-30",
      5738
+    ],
+    [
+     "2026-12-30",
+     6038
     ]
    ],
    "rented_or_removed_date": null,
@@ -26218,14 +26226,23 @@
   },
   "57 taylor|132": {
    "address": "57 taylor",
-   "beds": null,
-   "first_seen": null,
-   "hood": null,
-   "last_seen": null,
-   "listed_dates": [],
-   "live_on": {},
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": "tenderloin",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/57-taylor-132": "2026-12-30"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1845
+    ]
+   ],
    "rented_or_removed_date": null,
    "seed_price": 1845,
    "source_urls": [
