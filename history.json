@@ -19397,6 +19397,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3065 clay|?1bd": {
+   "address": "3065 clay",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:3wsRgXWdfcNwfs9UTPQae9": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bright-spacious/3wsRgXWdfcNwfs9UTPQae9"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "307 castro|1": {
    "address": "307 castro",
    "beds": null,
@@ -19666,6 +19695,35 @@
    "sqft": null,
    "unit": ""
   },
+  "310 carolina|?1bd": {
+   "address": "310 carolina",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:pGddkoM926G4dvnbV6cuHw": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-truly-exceptional-and/pGddkoM926G4dvnbV6cuHw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "310 crescent|?1bd": {
    "address": "310 crescent",
    "beds": 1,
@@ -19713,6 +19771,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "310 stanyan|?1bd": {
+   "address": "310 stanyan",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:wdNDpP1vnXnbSiUWZboz19": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-in-quintessential-sf/wdNDpP1vnXnbSiUWZboz19"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
