@@ -9411,6 +9411,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1677 bush|?1bd": {
+   "address": "1677 bush",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:3V9gLs2gmG2bKNvmY4FpWL": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2395
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom-bathroom/3V9gLs2gmG2bKNvmY4FpWL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1679 and|1699": {
    "address": "1679 and",
    "beds": null,
