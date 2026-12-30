@@ -9199,6 +9199,33 @@
    "sqft": 654,
    "unit": "2"
   },
+  "1626 chestnut|?0bd": {
+   "address": "1626 chestnut",
+   "beds": 0,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3450
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1626-Chestnut-St-94123/unit-1/home/207507626?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NDM1NzhfMTcmbGlscl9zY29yZT0wLjU3NTk5OTk3NTIwNDQ2NzgmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTI0JnByb3BlcnR5X2lkPTIwNzUwNzYyNiZyZW50YWxfaWQ9Mzg4ODBlMjItY2I0MS00N2Y0LTljMDItYzQyNWNkYmI4NmNmJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1630 california|?bd": {
    "address": "1630 california",
    "beds": null,
@@ -12883,6 +12910,33 @@
     "craigslist"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1973 oak|?3bd": {
+   "address": "1973 oak",
+   "beds": 3,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     6500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1973-Oak-St-94117/home/12277092?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NDM1NzhfMTcmbGlscl9zY29yZT0wLjU2NzQ5OTk5NTIzMTYyODQmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTI3JnByb3BlcnR5X2lkPTEyMjc3MDkyJnJlbnRhbF9pZD05YTQ4MDFjNy04NGYwLTQwN2ItYjg3MC1kMGNiMGRiODMxYTgmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1773,
    "unit": ""
   },
   "1985 fulton|?bd": {
@@ -26109,6 +26163,28 @@
    "sqft": null,
    "unit": ""
   },
+  "530 stockton|?3bd": {
+   "address": "530 stockton",
+   "beds": 3,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/530-Stockton-St-94108/apartment/1251266?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NDM1NzhfMTcmbGlscl9zY29yZT0wLjU2OTk5OTk5Mjg0NzQ0MjYmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTI2JnByb3BlcnR5X2lkPTEyNTEyNjYmcmVudGFsX2lkPWU5NDE1MGQ2LTYxYzgtNDlkNy1iZDNlLTY4MzYwY2E3MGJjOCZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 929,
+   "unit": ""
+  },
   "5311 ridgeview cir|?1bd": {
    "address": "5311 ridgeview cir",
    "beds": 1,
@@ -33540,6 +33616,33 @@
    ],
    "sqft": null,
    "unit": "719"
+  },
+  "858 capp|?2bd": {
+   "address": "858 capp",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     10250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/858-Capp-St-94110/home/200047686?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NDM1NzhfMTcmbGlscl9zY29yZT0wLjU3OTk5OTk4MzMxMDY5OTUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTE5JnByb3BlcnR5X2lkPTIwMDA0NzY4NiZyZW50YWxfaWQ9NzNmNDI3ZTAtOTM1Zi00OTUxLTlmMWQtNGVhMzc1MGYzMmIzJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1818,
+   "unit": ""
   },
   "860 fell|?bd": {
    "address": "860 fell",
