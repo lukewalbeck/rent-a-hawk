@@ -2313,6 +2313,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1121 bush|?1bd": {
+   "address": "1121 bush",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:mP4RHY46EcNJVJ3TST7jK2": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1380
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-bedroom-apartment/mP4RHY46EcNJVJ3TST7jK2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1125 filbert|?bd": {
    "address": "1125 filbert",
    "beds": null,
@@ -8519,6 +8548,7 @@
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-29",
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-30",
     "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-30",
+    "craigslist:es2XhjfiArXAWcYXf1kgwe": "2026-12-30",
     "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-30",
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-30",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
@@ -8572,14 +8602,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe"
    ],
    "sources": [
     "craigslist"
@@ -11559,6 +11589,35 @@
    "sqft": 800,
    "unit": ""
   },
+  "1801 gough|?2bd": {
+   "address": "1801 gough",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:5KM4zQzMhdviXruw5j2EYj": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2390
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-updated-2br-2ba-city/5KM4zQzMhdviXruw5j2EYj"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1801 gough|?bd": {
    "address": "1801 gough",
    "beds": null,
@@ -14038,6 +14097,35 @@
    "sqft": 1070,
    "unit": "114"
   },
+  "2068 mcallister|?2bd": {
+   "address": "2068 mcallister",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:hhmMuJ8Zs2N3iRsVoJCHqx": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1850
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-bedroom/hhmMuJ8Zs2N3iRsVoJCHqx"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "207 gough|53": {
    "address": "207 gough",
    "beds": 0,
@@ -16061,6 +16149,35 @@
    ],
    "sqft": null,
    "unit": "7"
+  },
+  "2326 taylor|?1bd": {
+   "address": "2326 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:pe4uc95FzVcht77UtTcGKc": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-before-you-sign/pe4uc95FzVcht77UtTcGKc"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "2335 balboa|?bd": {
    "address": "2335 balboa",
@@ -22614,6 +22731,35 @@
    "sqft": null,
    "unit": "07"
   },
+  "3538 18th st|?1bd": {
+   "address": "3538 18th st",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:bopRd3gxjEagmDYZyQecfM": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1640
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-attention-apartment/bopRd3gxjEagmDYZyQecfM"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3538 18th st|?bd": {
    "address": "3538 18th st",
    "beds": null,
@@ -23330,6 +23476,35 @@
    "sqft": 296,
    "unit": ""
   },
+  "3835 scott|?1bd": {
+   "address": "3835 scott",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:9SgUbopyWe3XzGvStjZU21": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom/9SgUbopyWe3XzGvStjZU21"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3845 madeira|?1bd": {
    "address": "3845 madeira",
    "beds": 1,
@@ -23922,6 +24097,33 @@
    "sqft": 170,
    "unit": ""
   },
+  "405 hoffman|?3bd": {
+   "address": "405 hoffman",
+   "beds": 3,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/405-Hoffman-94114/home/178931055?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODY3MTI2OF82JmxpbHJfc2NvcmU9MC4wNTY3NTc4NDEyNTkyNDExMDQmbGlzdGluZ19pZD0yMjc1NTcyMjQmcG9zaXRpb249MSZwcm9wZXJ0eV9pZD0xNzg5MzEwNTUmdXBkYXRlX3R5cGU9OSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1952,
+   "unit": ""
+  },
   "409 laguna hayes valley|?bd": {
    "address": "409 laguna hayes valley",
    "beds": null,
@@ -24120,6 +24322,28 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "413 tehama|?4bd": {
+   "address": "413 tehama",
+   "beds": 4,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/413-Tehama-St-94103/home/721473?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODY3MTI2OF82JmxpbHJfc2NvcmU9MC4wNDIwMDk2NTE2NjA5MTkxOSZsaXN0aW5nX2lkPTIyNDkxMTYyOSZwb3NpdGlvbj00JnByb3BlcnR5X2lkPTcyMTQ3MyZ1cGRhdGVfdHlwZT05Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1556,
    "unit": ""
   },
   "415 arkansas|?2bd": {
@@ -25677,6 +25901,28 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "50 cypress|?2bd": {
+   "address": "50 cypress",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/Sausalito/50-Cypress-Pl-94965/home/1052998?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODY3MTI2OF82JmxpbHJfc2NvcmU9MC4wOTk0NjY1Mzk5MTkzNzYzNyZsaXN0aW5nX2lkPTIyODQzNzkyMSZwb3NpdGlvbj0wJnByb3BlcnR5X2lkPTEwNTI5OTgmdXBkYXRlX3R5cGU9OSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1196,
    "unit": ""
   },
   "50 joice|?bd": {
@@ -29405,6 +29651,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "65 san pablo|?3bd": {
+   "address": "65 san pablo",
+   "beds": 3,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3990
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/65-San-Pablo-Ave-94127/home/1734112?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODY3MTI2OF82JmxpbHJfc2NvcmU9MC4wNTAwMDQ5MDY5NTIzODExMzQmbGlzdGluZ19pZD0yMjYwNzk3OTMmcG9zaXRpb249MyZwcm9wZXJ0eV9pZD0xNzM0MTEyJnVwZGF0ZV90eXBlPTkmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 2837,
    "unit": ""
   },
   "650 ellis apartments tenderloin|?bd": {
@@ -33960,6 +34233,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "870 grove|?1bd": {
+   "address": "870 grove",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:j5qeDDruG3qvyYZQfbLKKv": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1080
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-bedroom/j5qeDDruG3qvyYZQfbLKKv"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 430,
    "unit": ""
   },
   "875 california|606": {
