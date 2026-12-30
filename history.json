@@ -33422,12 +33422,13 @@
    "address": "845 california",
    "beds": 1,
    "first_seen": "2026-12-29",
-   "hood": "san francisco, ca",
+   "hood": "nob hill",
    "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
+    "craigslist:p59wKykBDJLbXBnMQQvo6Q": "2026-12-30",
     "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-30",
     "craigslist:x8JSjFjajnXkSFUDNTg2bs": "2026-12-29"
    },
@@ -33445,7 +33446,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
-    "https://www.craigslist.org/view/d/san-francisco-luminous-bed-suite-with/x8JSjFjajnXkSFUDNTg2bs"
+    "https://www.craigslist.org/view/d/san-francisco-luminous-bed-suite-with/x8JSjFjajnXkSFUDNTg2bs",
+    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/p59wKykBDJLbXBnMQQvo6Q"
    ],
    "sources": [
     "craigslist"
