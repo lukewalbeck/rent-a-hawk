@@ -2579,6 +2579,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1150 sacramento|?2bd": {
+   "address": "1150 sacramento",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": null,
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     11995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1150-Sacramento-St-94108/unit-302/home/1459202?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg2NjEyODFfMTcmbGlscl9zY29yZT0wLjYwMjUwMDAyMTQ1NzY3MjEmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MTQ1OTIwMiZyZW50YWxfaWQ9OTYxMTNmZjctNjRhYy00MTcyLTkxODctZTUxYzI5ZWE3ODI4Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1851,
+   "unit": ""
+  },
   "1150 union|901": {
    "address": "1150 union",
    "approx_dates": [
