@@ -9827,6 +9827,35 @@
    "sqft": null,
    "unit": ""
   },
+  "172 locksley|?1bd": {
+   "address": "172 locksley",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:r76WLPxCtJphqhRFR2KcV2": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1670
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-three-good-reasons-to/r76WLPxCtJphqhRFR2KcV2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "172 locksley|?2bd": {
    "address": "172 locksley",
    "beds": 2,
@@ -15560,6 +15589,35 @@
    ],
    "sqft": null,
    "unit": "606"
+  },
+  "2355 leavenworth|?2bd": {
+   "address": "2355 leavenworth",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:miSmauPWuFikkS99M5ZkfU": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     3400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-wanted-good-tenant-for/miSmauPWuFikkS99M5ZkfU"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "2355 leavenworth|?bd": {
    "address": "2355 leavenworth",
