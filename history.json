@@ -5011,12 +5011,13 @@
    "address": "1340 lombard",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "russian hill / polk gulch",
-   "last_seen": "2026-12-29",
+   "hood": "russian hill",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:25ohH32rreZm9qY1yfm8Z8": "2026-12-30",
     "craigslist:xzeqsNqskan3ELvPuDdqoW": "2026-12-29"
    },
    "removed_dates": [],
@@ -5024,11 +5025,16 @@
     [
      "2026-12-26",
      4895
+    ],
+    [
+     "2026-12-30",
+     6195
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/xzeqsNqskan3ELvPuDdqoW"
+    "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/xzeqsNqskan3ELvPuDdqoW",
+    "https://www.craigslist.org/view/d/san-francisco-gg-bridge-views-from/25ohH32rreZm9qY1yfm8Z8"
    ],
    "sources": [
     "craigslist"
