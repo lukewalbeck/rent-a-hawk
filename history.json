@@ -4963,6 +4963,7 @@
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
     "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-30",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
+    "craigslist:bCJdDnmLLpDNVLqzqiJwkd": "2026-12-30",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
     "craigslist:qpWkzRc47rTBYJsHWtvVy8": "2026-12-30",
@@ -5014,14 +5015,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/bCJdDnmLLpDNVLqzqiJwkd"
    ],
    "sources": [
     "craigslist"
@@ -12392,7 +12393,8 @@
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-30"
+    "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-30",
+    "craigslist:kWDR27BWniFzRAg9tP52RX": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -12403,7 +12405,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/dmW8hEkdHSRSGaDxHe8uwE"
+    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/dmW8hEkdHSRSGaDxHe8uwE",
+    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/kWDR27BWniFzRAg9tP52RX"
    ],
    "sources": [
     "craigslist"
