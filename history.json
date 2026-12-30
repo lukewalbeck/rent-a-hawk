@@ -27199,6 +27199,35 @@
    "sqft": null,
    "unit": "422"
   },
+  "57 taylor|?1bd": {
+   "address": "57 taylor",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "6th",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:tH6aqiTAb8DBt7zJWdYSM2": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1495
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-very-nice-bedroom-co-op/tH6aqiTAb8DBt7zJWdYSM2"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 682,
+   "unit": ""
+  },
   "57 taylor|?bd": {
    "address": "57 taylor",
    "beds": null,
