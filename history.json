@@ -5103,6 +5103,7 @@
    ],
    "live_on": {
     "craigslist:1uqGsTHkuvVUPfnjTVzroS": "2026-12-30",
+    "craigslist:2ZjGpjxqZuR2FU6qey9X61": "2026-12-30",
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
     "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-30",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
@@ -5158,19 +5159,19 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/bCJdDnmLLpDNVLqzqiJwkd"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/bCJdDnmLLpDNVLqzqiJwkd",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/2ZjGpjxqZuR2FU6qey9X61"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 762,
+   "sqft": 773,
    "unit": ""
   },
   "1333 gough|?bd": {
@@ -8513,6 +8514,7 @@
    "live_on": {
     "craigslist:1TEnd4TT63zcsTEXJMY3ik": "2026-12-30",
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-28",
+    "craigslist:44PrFnYS36vqCdihM3WbTU": "2026-12-30",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-29",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-29",
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-30",
@@ -8570,14 +8572,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU"
    ],
    "sources": [
     "craigslist"
@@ -10138,6 +10140,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:2bDBnWkXusUY9oovtX6mUx": "2026-12-30",
     "craigslist:2iH4WNYieLSmGSqf2uQAbG": "2026-12-30",
     "craigslist:34FPQWZQQTQjvbkWMdw58B": "2026-12-30",
     "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-30"
@@ -10169,7 +10172,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-private/iw5NYL6Wqi3Q2wmcQR9JcJ",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/2iH4WNYieLSmGSqf2uQAbG",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-dog-run-in/34FPQWZQQTQjvbkWMdw58B"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-dog-run-in/34FPQWZQQTQjvbkWMdw58B",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-dog-run/2bDBnWkXusUY9oovtX6mUx"
    ],
    "sources": [
     "craigslist"
