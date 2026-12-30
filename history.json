@@ -4766,6 +4766,7 @@
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
+    "craigslist:qpWkzRc47rTBYJsHWtvVy8": "2026-12-30",
     "craigslist:r7hN1PBig3cSRehea3x491": "2026-12-30",
     "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-30"
    },
@@ -4814,14 +4815,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/5gMrzzxJiz8o1bYFa1XMVr",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-package/btRB6r1sh2UDiVn7YdFtzA",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-floor/aziCnMyDu1u5Yp6XSrx4HG",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/hh5XeiHRZqZRfuVfqYYY9K",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8"
    ],
    "sources": [
     "craigslist"
@@ -8120,6 +8121,7 @@
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-30",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-30",
+    "craigslist:pnRgDiDxeh28NhbYGAjNRx": "2026-12-30",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28",
     "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-30"
    },
@@ -8168,14 +8170,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/9e7yqrtKSS6hfXeuV3Ku35",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-patio/oXAJAEEqwHXw5U79bwztg9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/9s3ksNFSda3rKxsRwj4Ven",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-discover/auGH4MC81uUAHajwRiwpFK",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx"
    ],
    "sources": [
     "craigslist"
@@ -9650,6 +9652,7 @@
    ],
    "live_on": {
     "craigslist:2iH4WNYieLSmGSqf2uQAbG": "2026-12-30",
+    "craigslist:34FPQWZQQTQjvbkWMdw58B": "2026-12-30",
     "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-30"
    },
    "removed_dates": [],
@@ -9678,7 +9681,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-private/iw5NYL6Wqi3Q2wmcQR9JcJ",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/2iH4WNYieLSmGSqf2uQAbG"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/2iH4WNYieLSmGSqf2uQAbG",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-dog-run-in/34FPQWZQQTQjvbkWMdw58B"
    ],
    "sources": [
     "craigslist"
@@ -13965,6 +13969,7 @@
     "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-30",
     "craigslist:dLYGjA1ibprATacYZ5rDuc": "2026-12-30",
     "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-29",
+    "craigslist:jcACriLQdLT2nzr1NKz8JK": "2026-12-30",
     "craigslist:jkoUge2S4pxocP1svDFZvL": "2026-12-29",
     "craigslist:tFpJwrbHvrsPEvZKLYuKwA": "2026-12-30"
    },
@@ -14005,7 +14010,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/jkoUge2S4pxocP1svDFZvL",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-high-rise/8ZZziC16LpELqN7wPGbLRv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-youll-fall-in/tFpJwrbHvrsPEvZKLYuKwA",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/dLYGjA1ibprATacYZ5rDuc"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/dLYGjA1ibprATacYZ5rDuc",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-steps-from/jcACriLQdLT2nzr1NKz8JK"
    ],
    "sources": [
     "craigslist"
@@ -19806,6 +19812,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3149 california|?2bd": {
+   "address": "3149 california",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "pacific heights",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:sRTppLCpgmaLrSeFvjjrgr": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     5000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-large-remodeled-top-floor/sRTppLCpgmaLrSeFvjjrgr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "3158 24th st|1": {
    "address": "3158 24th st",
    "beds": null,
@@ -22955,24 +22990,32 @@
    "address": "415 arkansas",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": null,
-   "last_seen": "2026-12-28",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:hQQqaQ4ManyC4LXMgZkDvh": "2026-12-30"
+   },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
      5950
+    ],
+    [
+     "2026-12-30",
+     1750
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.redfin.com/CA/San-Francisco/415-Arkansas-St-94107/home/965678?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ4MTM5OF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+    "https://www.redfin.com/CA/San-Francisco/415-Arkansas-St-94107/home/965678?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ4MTM5OF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D",
+    "https://www.craigslist.org/view/d/san-francisco-bright-bedroom-bathroom/hQQqaQ4ManyC4LXMgZkDvh"
    ],
    "sources": [
+    "craigslist",
     "email"
    ],
    "sqft": 1159,
