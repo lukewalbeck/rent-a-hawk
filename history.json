@@ -17846,6 +17846,7 @@
    ],
    "live_on": {
     "craigslist:4vtQrHNWqZCRBorEneFmXR": "2026-12-30",
+    "craigslist:car72HJRyChdBBr682sKQ7": "2026-12-30",
     "craigslist:dxchinpwMfdXjZ64qKkiHU": "2026-12-29"
    },
    "removed_dates": [],
@@ -17858,7 +17859,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/dxchinpwMfdXjZ64qKkiHU",
-    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/4vtQrHNWqZCRBorEneFmXR"
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/4vtQrHNWqZCRBorEneFmXR",
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/car72HJRyChdBBr682sKQ7"
    ],
    "sources": [
     "craigslist"
