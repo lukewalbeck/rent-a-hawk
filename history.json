@@ -3938,6 +3938,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1247 jones|?1bd": {
+   "address": "1247 jones",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "nob hill",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:7Df12d1DRR4pdrm8fmrmWe": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     5000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-open-wed-430pm-500pm-3rd/7Df12d1DRR4pdrm8fmrmWe"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1250 jones|?1bd": {
    "address": "1250 jones",
    "beds": 1,
@@ -32070,6 +32099,7 @@
    ],
    "live_on": {
     "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-29",
+    "craigslist:9urZ3ZAi6nNYSkXg1bqv12": "2026-12-30",
     "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-30"
    },
    "removed_dates": [],
@@ -32082,7 +32112,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/6HDvX5Hp68YR1mRaXcfEMZ",
-    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/jB36bttSr5JC3gQDavBcjT"
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/jB36bttSr5JC3gQDavBcjT",
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/9urZ3ZAi6nNYSkXg1bqv12"
    ],
    "sources": [
     "craigslist"
