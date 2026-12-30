@@ -6335,6 +6335,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1401 jones|?1bd": {
+   "address": "1401 jones",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:gpmT8HRvEWnXjgizP8txAs": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1580
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-gleaming-single-bedroom/gpmT8HRvEWnXjgizP8txAs"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1401 jones|?bd": {
    "address": "1401 jones",
    "beds": null,
@@ -17404,6 +17433,35 @@
    "sqft": null,
    "unit": ""
   },
+  "250 irving|?1bd": {
+   "address": "250 irving",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:cXDaGWD3euDHXWV5RfVe2y": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1380
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom/cXDaGWD3euDHXWV5RfVe2y"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 676,
+   "unit": ""
+  },
   "250 king|646": {
    "address": "250 king",
    "beds": null,
@@ -17929,6 +17987,35 @@
    ],
    "sqft": null,
    "unit": "2594"
+  },
+  "2594 lombard|?2bd": {
+   "address": "2594 lombard",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:2Dc62daTLYZpFT7FGtSmTx": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1550
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-bedroom/2Dc62daTLYZpFT7FGtSmTx"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "2594 lombard|?bd": {
    "address": "2594 lombard",
@@ -26602,6 +26689,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "530 bartlett|?1bd": {
+   "address": "530 bartlett",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:v6PJhVmQtTK58Fz4WP9niF": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1275
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom/v6PJhVmQtTK58Fz4WP9niF"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
