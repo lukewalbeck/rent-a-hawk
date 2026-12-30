@@ -16848,6 +16848,35 @@
    "sqft": null,
    "unit": "259"
   },
+  "257 peralta|?1bd": {
+   "address": "257 peralta",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:npzMjf4PfBBLWYvyNKwy5F": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1630
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-polished-single-bedroom/npzMjf4PfBBLWYvyNKwy5F"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "257 peralta|?bd": {
    "address": "257 peralta",
    "beds": null,
