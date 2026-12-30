@@ -26382,6 +26382,35 @@
    "sqft": null,
    "unit": ""
   },
+  "530 stockton|?2bd": {
+   "address": "530 stockton",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "san francisco, ca",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:cBUXdtvL8BADW9Dde9xasr": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     2450
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-turnkey-bed-bath/cBUXdtvL8BADW9Dde9xasr"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "530 stockton|?3bd": {
    "address": "530 stockton",
    "beds": 3,
