@@ -18157,6 +18157,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2609 judah|1": {
+   "address": "2609 judah",
+   "beds": 1,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:iUwLzh3de9gzttn5i112qP": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     910
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-cute-bed-bath-unit/iUwLzh3de9gzttn5i112qP"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "1"
+  },
   "2619 mission|23": {
    "address": "2619 mission",
    "beds": null,
@@ -27961,6 +27990,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "569 minna|?2bd": {
+   "address": "569 minna",
+   "beds": 2,
+   "first_seen": "2026-12-30",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-30",
+   "listed_dates": [
+    "2026-12-30"
+   ],
+   "live_on": {
+    "craigslist:facysYyu7meGxYqr47wL24": "2026-12-30"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-30",
+     1000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-569b-minna-st-bedroom-san/facysYyu7meGxYqr47wL24"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
