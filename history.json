@@ -4438,7 +4438,8 @@
    ],
    "live_on": {
     "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-30",
-    "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-30"
+    "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-30",
+    "craigslist:twQmm5NqDgMnq4ocDv7qJA": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4450,7 +4451,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/mRuD7gwXYzjk7KBmh1wdRr",
-    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/oFV2bXkAWEnH1BSURAjKP7"
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/oFV2bXkAWEnH1BSURAjKP7",
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/twQmm5NqDgMnq4ocDv7qJA"
    ],
    "sources": [
     "craigslist"
@@ -9385,6 +9387,7 @@
    ],
    "live_on": {
     "craigslist:4G8CWGsiZNK3ReDhZ7PgGk": "2026-12-30",
+    "craigslist:bVd16c5FGubscS9vuWFRT1": "2026-12-30",
     "craigslist:sL9ddHBJpbVt3dVVct5iFU": "2026-12-29"
    },
    "removed_dates": [],
@@ -9397,7 +9400,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
-    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/bVd16c5FGubscS9vuWFRT1"
    ],
    "sources": [
     "craigslist"
@@ -15629,7 +15633,7 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": null,
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
@@ -15639,16 +15643,21 @@
     [
      "2026-12-29",
      3000
+    ],
+    [
+     "2026-12-30",
+     2400
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.redfin.com/CA/San-Francisco/2250-24th-St-94107/unit-330/home/735748?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+    "https://www.redfin.com/CA/San-Francisco/2250-24th-St-94107/unit-330/home/735748?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODU4NTgwOF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D",
+    "https://www.redfin.com/CA/San-Francisco/2250-24th-St-94107/home/185761143?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODY1NDIwN18xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
    ],
    "sources": [
     "email"
    ],
-   "sqft": 626,
+   "sqft": 602,
    "unit": ""
   },
   "2272 union|?bd": {
