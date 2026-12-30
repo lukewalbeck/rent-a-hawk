@@ -1039,7 +1039,8 @@
    ],
    "live_on": {
     "craigslist:3Ldpf92jT9spF77Mj6dhCS": "2026-12-30",
-    "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-30"
+    "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-30",
+    "craigslist:s5x6oDU4Yet9Rs7ZooT8PM": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -1051,7 +1052,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/ieDnZwaaiW9EeHEU1X6DPv",
-    "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3Ldpf92jT9spF77Mj6dhCS"
+    "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3Ldpf92jT9spF77Mj6dhCS",
+    "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/s5x6oDU4Yet9Rs7ZooT8PM"
    ],
    "sources": [
     "craigslist"
