@@ -9786,6 +9786,7 @@
    ],
    "live_on": {
     "craigslist:88Lx6xXcRdiLteiwBMpUxu": "2026-12-30",
+    "craigslist:esoy5pQHPjKSUQiLjcYc4C": "2026-12-30",
     "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-30"
    },
    "removed_dates": [],
@@ -9798,7 +9799,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/gFjjRF4bQLjKQmXZPuyJLc",
-    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/88Lx6xXcRdiLteiwBMpUxu"
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/88Lx6xXcRdiLteiwBMpUxu",
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/esoy5pQHPjKSUQiLjcYc4C"
    ],
    "sources": [
     "craigslist"
