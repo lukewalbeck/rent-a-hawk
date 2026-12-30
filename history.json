@@ -367,17 +367,17 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-29",
-    "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-29",
-    "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-29",
-    "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-29",
-    "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-29",
-    "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-29"
+    "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-30",
+    "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-30",
+    "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-30",
+    "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-30",
+    "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-30",
+    "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -950,13 +950,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:3Ldpf92jT9spF77Mj6dhCS": "2026-12-29",
-    "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-29"
+    "craigslist:3Ldpf92jT9spF77Mj6dhCS": "2026-12-30",
+    "craigslist:ieDnZwaaiW9EeHEU1X6DPv": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -1067,12 +1067,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1035-sutter-6": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1035-sutter-6": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -1123,12 +1123,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "downtown",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1030-polk-408a": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1030-polk-408a": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -1642,9 +1642,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:coBZ5tsNGfRWgR37uA5nR2": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -1817,12 +1815,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:aP8t5NKsRticaRiHuh6tfJ": "2026-12-29"
+    "craigslist:aP8t5NKsRticaRiHuh6tfJ": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -2077,12 +2075,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:bTypbXXRJDHBBK3js2je6T": "2026-12-29"
+    "craigslist:bTypbXXRJDHBBK3js2je6T": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -2329,12 +2327,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "zip 94107",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:ggproperties:27c6b367-6f5c-4d60-8f4d-dcca375c6597": "2026-12-29"
+    "appfolio:ggproperties:27c6b367-6f5c-4d60-8f4d-dcca375c6597": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -2358,14 +2356,14 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
     "craigslist:14CPkt5bWKeFxjrTAPEmNx": "2026-12-28",
     "craigslist:2oUQyrZhMuHVdzQ8p94iTj": "2026-12-28",
-    "craigslist:vL34RKrUmemezRbfWtmGBc": "2026-12-29"
+    "craigslist:vL34RKrUmemezRbfWtmGBc": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3121,12 +3119,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1201-pine-7": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1201-pine-7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3540,12 +3538,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1234-jones-1": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1234-jones-1": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3570,12 +3568,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:781ZpAFBP7g1uV69DuJ3Kn": "2026-12-29"
+    "craigslist:781ZpAFBP7g1uV69DuJ3Kn": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3670,12 +3668,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "alamo square",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1240-hayes-10": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1240-hayes-10": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -3790,12 +3788,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:b5m1eAshV9AYpqFiniprfs": "2026-12-29"
+    "craigslist:b5m1eAshV9AYpqFiniprfs": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4152,13 +4150,13 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-29",
-    "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-29"
+    "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-30",
+    "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4406,12 +4404,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1320-lombard-404": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1320-lombard-404": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4436,14 +4434,14 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2026-12-29",
-    "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-29",
-    "craigslist:i7iwxB3cL8shir87ZfFxJk": "2026-12-29"
+    "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2026-12-30",
+    "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-30",
+    "craigslist:i7iwxB3cL8shir87ZfFxJk": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4461,6 +4459,18 @@
     ],
     [
      "2026-12-29",
+     6095
+    ],
+    [
+     "2026-12-30",
+     4895
+    ],
+    [
+     "2026-12-30",
+     5595
+    ],
+    [
+     "2026-12-30",
      6095
     ]
    ],
@@ -4530,12 +4540,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:jAQ2Df3besYfk7mNU3bQ77": "2026-12-29"
+    "craigslist:jAQ2Df3besYfk7mNU3bQ77": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4716,19 +4726,19 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "lower pac hts",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:1uqGsTHkuvVUPfnjTVzroS": "2026-12-29",
+    "craigslist:1uqGsTHkuvVUPfnjTVzroS": "2026-12-30",
     "craigslist:5gMrzzxJiz8o1bYFa1XMVr": "2026-12-28",
-    "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-29",
+    "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-30",
     "craigslist:aziCnMyDu1u5Yp6XSrx4HG": "2026-12-28",
     "craigslist:btRB6r1sh2UDiVn7YdFtzA": "2026-12-28",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
-    "craigslist:r7hN1PBig3cSRehea3x491": "2026-12-29",
-    "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-29"
+    "craigslist:r7hN1PBig3cSRehea3x491": "2026-12-30",
+    "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4762,6 +4772,14 @@
     ],
     [
      "2026-12-29",
+     5602
+    ],
+    [
+     "2026-12-30",
+     5027
+    ],
+    [
+     "2026-12-30",
      5602
     ]
    ],
@@ -4851,12 +4869,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-203": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-203": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4880,18 +4898,22 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-304": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1340-lombard-304": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-26",
      4995
+    ],
+    [
+     "2026-12-30",
+     4895
     ]
    ],
    "rented_or_removed_date": null,
@@ -4964,10 +4986,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:dxAhpAAGmPMW48a6Qnu3dk": "2026-12-27",
-    "craigslist:iz27FdQmbwUCETEeskTuMi": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -5301,12 +5320,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-31": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-31": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5331,12 +5350,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-4": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-4": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5382,12 +5401,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:3GdHaF9nzSXnGTjg8wimYN": "2026-12-29"
+    "craigslist:3GdHaF9nzSXnGTjg8wimYN": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5434,12 +5453,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-b": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1369-hyde-b": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5536,12 +5555,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1395-union-8": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1395-union-8": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6043,12 +6062,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:vfRb7vG4tVDqSFy9VQcuaR": "2026-12-29"
+    "craigslist:vfRb7vG4tVDqSFy9VQcuaR": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6220,12 +6239,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "mission",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1424-valencia-7": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1424-valencia-7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6772,12 +6791,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-4": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-4": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6823,12 +6842,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-6": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1469-pine-6": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6923,13 +6942,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:7fYZ3pKsa2VhwsW8csAs4Z": "2026-12-29",
-    "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-29"
+    "craigslist:7fYZ3pKsa2VhwsW8csAs4Z": "2026-12-30",
+    "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -6976,12 +6995,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-107": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-107": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -7006,12 +7025,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-208": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-208": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -7036,12 +7055,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-403": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-403": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -7066,12 +7085,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-408": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1474-sacramento-408": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -8057,23 +8076,23 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:1TEnd4TT63zcsTEXJMY3ik": "2026-12-29",
+    "craigslist:1TEnd4TT63zcsTEXJMY3ik": "2026-12-30",
     "craigslist:3M9K7Hmg7tXVnFtefYFcdC": "2026-12-28",
     "craigslist:6wgxSzMCPqAbxcHJ29dVfS": "2026-12-29",
     "craigslist:9e7yqrtKSS6hfXeuV3Ku35": "2026-12-29",
-    "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-29",
-    "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-29",
-    "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-29",
-    "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-29",
+    "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-30",
+    "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-30",
+    "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-30",
+    "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-30",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
-    "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-29",
+    "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-30",
     "craigslist:sZsRuX9rRDeNBj26MkT27V": "2026-12-28",
-    "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-29"
+    "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -8108,6 +8127,10 @@
     [
      "2026-12-29",
      4999
+    ],
+    [
+     "2026-12-30",
+     4699
     ]
    ],
    "rented_or_removed_date": null,
@@ -8161,12 +8184,12 @@
    "beds": null,
    "first_seen": "2026-12-26",
    "hood": "zip 94124",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:b085657b-0fd9-4844-a585-0c5e9d64b834": "2026-12-29"
+    "appfolio:thehousingguild:b085657b-0fd9-4844-a585-0c5e9d64b834": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -8985,12 +9008,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:4G8CWGsiZNK3ReDhZ7PgGk": "2026-12-29",
+    "craigslist:4G8CWGsiZNK3ReDhZ7PgGk": "2026-12-30",
     "craigslist:sL9ddHBJpbVt3dVVct5iFU": "2026-12-29"
    },
    "removed_dates": [],
@@ -9186,12 +9209,12 @@
    "beds": 2,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:o9HBH663oeDF6EFZtbksg5": "2026-12-29"
+    "craigslist:o9HBH663oeDF6EFZtbksg5": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9411,13 +9434,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:88Lx6xXcRdiLteiwBMpUxu": "2026-12-29",
-    "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-29"
+    "craigslist:88Lx6xXcRdiLteiwBMpUxu": "2026-12-30",
+    "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9529,12 +9552,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "lower pacific heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1700-bush-12": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1700-bush-12": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9559,12 +9582,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "lower pac hts",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:9X9Gev56rZTd31oS6qhqW3": "2026-12-29"
+    "craigslist:9X9Gev56rZTd31oS6qhqW3": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9588,13 +9611,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "pacific heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:2iH4WNYieLSmGSqf2uQAbG": "2026-12-29",
-    "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-29"
+    "craigslist:2iH4WNYieLSmGSqf2uQAbG": "2026-12-30",
+    "craigslist:iw5NYL6Wqi3Q2wmcQR9JcJ": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9609,6 +9632,10 @@
     [
      "2026-12-29",
      6038
+    ],
+    [
+     "2026-12-30",
+     5738
     ]
    ],
    "rented_or_removed_date": null,
@@ -9828,12 +9855,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nopa",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1720-golden-gate-1": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1720-golden-gate-1": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -9946,12 +9973,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "pacific heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:rBULUGjZTbUPhBataiCpPS": "2026-12-29"
+    "craigslist:rBULUGjZTbUPhBataiCpPS": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -10151,9 +10178,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:sJfzcavWgzqppMSAuNpzoL": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -10263,18 +10288,22 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nopa",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1750-golden-gate-01": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/1750-golden-gate-01": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-26",
      4495
+    ],
+    [
+     "2026-12-30",
+     4295
     ]
    ],
    "rented_or_removed_date": null,
@@ -10688,12 +10717,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:1NTtgM1dppCu8dCA3GTFbX": "2026-12-29"
+    "craigslist:1NTtgM1dppCu8dCA3GTFbX": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -11233,12 +11262,12 @@
    "beds": null,
    "first_seen": "2026-12-26",
    "hood": "zip 94122",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:7277d648-f313-4875-85c1-4b7f747b186e": "2026-12-29"
+    "appfolio:thehousingguild:7277d648-f313-4875-85c1-4b7f747b186e": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -11266,9 +11295,7 @@
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {
-    "craigslist:eDwFkBx8EmdXQWnjCxcdvw": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -11412,9 +11439,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:2z7PEG1Ff1mszFuaRMBhUY": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -11502,12 +11527,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:kNFWNmxsHp58PMkXvJynVT": "2026-12-29"
+    "craigslist:kNFWNmxsHp58PMkXvJynVT": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -11686,12 +11711,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:5qVJ2Cngy66LFWcFQeZ8PZ": "2026-12-29"
+    "craigslist:5qVJ2Cngy66LFWcFQeZ8PZ": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -11852,12 +11877,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-29"
+    "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -12161,12 +12186,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "pacific heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:gSqQLCbFrMa5qYjqR1rCf7": "2026-12-29"
+    "craigslist:gSqQLCbFrMa5qYjqR1rCf7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -12353,12 +12378,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:jPj3KtsD2dcsh4yQTGekD6": "2026-12-29"
+    "craigslist:jPj3KtsD2dcsh4yQTGekD6": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -12996,9 +13021,7 @@
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {
-    "craigslist:tQXmAh137afPH7hL8FF9R5": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -13273,12 +13296,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "zip 94102",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6": "2026-12-29"
+    "appfolio:chandlerproperties:0cc239ad-4b08-4f5c-940c-3777b1222ec6": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13390,12 +13413,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:pGS1KLsmTyLEu68Y8tDh73": "2026-12-29"
+    "craigslist:pGS1KLsmTyLEu68Y8tDh73": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13419,12 +13442,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:vSy7iSWmxBXCX4F6icqDuS": "2026-12-29"
+    "craigslist:vSy7iSWmxBXCX4F6icqDuS": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13448,12 +13471,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:6bNVx71AQfnHqNNPEqfKFe": "2026-12-29"
+    "craigslist:6bNVx71AQfnHqNNPEqfKFe": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13477,12 +13500,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "zip 94107",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76": "2026-12-29"
+    "appfolio:chandlerproperties:6cf5af90-22c6-492b-b476-f97a35ae9a76": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13553,12 +13576,12 @@
    "beds": 3,
    "first_seen": "2026-12-26",
    "hood": "north beach",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2112-mason-2112": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2112-mason-2112": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13582,12 +13605,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "outer richmond",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-11": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-11": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13612,12 +13635,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "outer richmond",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-7": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2120-clement-7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13671,12 +13694,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "richmond / seacliff",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:dD3CMHdoixYpWouE9SEzNv": "2026-12-29",
+    "craigslist:dD3CMHdoixYpWouE9SEzNv": "2026-12-30",
     "craigslist:w7Xy65cAHjnXvkYgSCsN9k": "2026-12-29"
    },
    "removed_dates": [],
@@ -13775,12 +13798,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2128-van-ness-105": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2128-van-ness-105": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13897,16 +13920,16 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-29",
-    "craigslist:dLYGjA1ibprATacYZ5rDuc": "2026-12-29",
+    "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-30",
+    "craigslist:dLYGjA1ibprATacYZ5rDuc": "2026-12-30",
     "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-29",
     "craigslist:jkoUge2S4pxocP1svDFZvL": "2026-12-29",
-    "craigslist:tFpJwrbHvrsPEvZKLYuKwA": "2026-12-29"
+    "craigslist:tFpJwrbHvrsPEvZKLYuKwA": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13928,6 +13951,14 @@
     ],
     [
      "2026-12-29",
+     5771
+    ],
+    [
+     "2026-12-30",
+     4586
+    ],
+    [
+     "2026-12-30",
      5771
     ]
    ],
@@ -14610,9 +14641,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:dFXGWupSKMBY8taU7m5gj6": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -14763,12 +14792,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:sWZRLnQWn5gkAQZpYDvTt7": "2026-12-29"
+    "craigslist:sWZRLnQWn5gkAQZpYDvTt7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -14813,12 +14842,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:qnDVW1NAXTzMYxxG2spA5x": "2026-12-29"
+    "craigslist:qnDVW1NAXTzMYxxG2spA5x": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -15413,12 +15442,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2355-leavenworth-606": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2355-leavenworth-606": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -15513,9 +15542,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:j68qrNZrZcmBs1tS6qbuEF": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -15965,12 +15992,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "pacific heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:9uyk7irbp4XtbATtL4LTPg": "2026-12-29"
+    "craigslist:9uyk7irbp4XtbATtL4LTPg": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -16102,12 +16129,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2459-larkin-1": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2459-larkin-1": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -16276,12 +16303,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "marina",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/25-capra-201": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/25-capra-201": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -16306,12 +16333,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:1aoSvfxiqgqo1AcdYsQBiW": "2026-12-29",
+    "craigslist:1aoSvfxiqgqo1AcdYsQBiW": "2026-12-30",
     "craigslist:mZ5Hf5iRDvUiL7LyWTc7Zm": "2026-12-29"
    },
    "removed_dates": [],
@@ -16403,12 +16430,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "hayes valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/250-fell-24": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/250-fell-24": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -17007,12 +17034,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:4vtQrHNWqZCRBorEneFmXR": "2026-12-29",
+    "craigslist:4vtQrHNWqZCRBorEneFmXR": "2026-12-30",
     "craigslist:dxchinpwMfdXjZ64qKkiHU": "2026-12-29"
    },
    "removed_dates": [],
@@ -17080,12 +17107,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "mission",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2619-mission-29": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/2619-mission-29": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -17985,12 +18012,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:xjaXKjvVtq8ZsVzHvJ5m6y": "2026-12-29"
+    "craigslist:xjaXKjvVtq8ZsVzHvJ5m6y": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -18875,12 +18902,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "hayes valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/305-oak-5": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/305-oak-5": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -19577,12 +19604,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:6sfpF4PXNwbHgX9aAPHQjw": "2026-12-29",
+    "craigslist:6sfpF4PXNwbHgX9aAPHQjw": "2026-12-30",
     "craigslist:kx6Yqgy25mYsyddWnxn3sj": "2026-12-28"
    },
    "removed_dates": [],
@@ -19845,18 +19872,22 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "mission",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3201-23rd-street-302": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3201-23rd-street-302": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-26",
      4695
+    ],
+    [
+     "2026-12-30",
+     4295
     ]
    ],
    "rented_or_removed_date": null,
@@ -20007,12 +20038,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "tenderloin",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/324-larkin-43": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/324-larkin-43": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -20229,12 +20260,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "zip 94110",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b": "2026-12-29"
+    "appfolio:thehousingguild:79fcc1ef-3b5b-4f69-a3ba-77aec4fed68b": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -20430,15 +20461,15 @@
    "beds": 2,
    "first_seen": "2026-12-27",
    "hood": "bernal heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:4iBFEzaS77mGUdDR6n3HYs": "2026-12-29",
-    "craigslist:tT1zxWqYZWs3b7tQNG9Zok": "2026-12-29",
-    "craigslist:x5BPFSEeewGLvYXxFLhvPH": "2026-12-29",
-    "craigslist:xzGWijCRVAkjCfcWrn9vyT": "2026-12-29"
+    "craigslist:4iBFEzaS77mGUdDR6n3HYs": "2026-12-30",
+    "craigslist:tT1zxWqYZWs3b7tQNG9Zok": "2026-12-30",
+    "craigslist:x5BPFSEeewGLvYXxFLhvPH": "2026-12-30",
+    "craigslist:xzGWijCRVAkjCfcWrn9vyT": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -20768,12 +20799,12 @@
    "beds": 2,
    "first_seen": "2026-12-07",
    "hood": "zip 94117",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-07"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758": "2026-12-29"
+    "appfolio:chandlerproperties:ec14e649-439d-40e0-bb18-9f9306998758": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -20863,12 +20894,12 @@
    "beds": 1,
    "first_seen": "2026-12-08",
    "hood": "zip 94107",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-08"
    ],
    "live_on": {
-    "appfolio:thehousingguild:0246f589-b959-4a82-a21e-b7f3190ef70d": "2026-12-29"
+    "appfolio:thehousingguild:0246f589-b959-4a82-a21e-b7f3190ef70d": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -21416,10 +21447,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:1o4Hgo1MpzTqHmHWUkrtj8": "2026-12-27",
-    "craigslist:729moJ5HJKWsPNUiabK36f": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -21919,12 +21947,12 @@
    "beds": 9,
    "first_seen": "2026-12-26",
    "hood": "outer richmond",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3735-anza-7": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/3735-anza-7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -22095,12 +22123,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:m8znU7NyqvDeGSD51oMH4x": "2026-12-29"
+    "craigslist:m8znU7NyqvDeGSD51oMH4x": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -22241,12 +22269,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "mission dolores",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/390-liberty-1": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/390-liberty-1": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -22655,12 +22683,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "hayes valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/409-laguna-2b": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/409-laguna-2b": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -23238,12 +23266,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "zip 94103",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1": "2026-12-29"
+    "appfolio:chandlerproperties:e8b24d56-e21d-496c-80e0-4de922af6ae1": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -23447,12 +23475,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "richmond / seacliff",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:5RcfUPDSqjfmuVaJfKpy77": "2026-12-29"
+    "craigslist:5RcfUPDSqjfmuVaJfKpy77": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -23842,12 +23870,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "hayes valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/464-linden": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/464-linden": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -24167,9 +24195,7 @@
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:4RcdyAd9ofKXqwudAeNJy1": "2026-12-28",
-    "craigslist:ouD1NNHLdk7jzgS6GSgCF9": "2026-12-27",
-    "craigslist:xxVhEYbYD5sAy6AWgDfAXp": "2026-12-27"
+    "craigslist:4RcdyAd9ofKXqwudAeNJy1": "2026-12-28"
    },
    "removed_dates": [],
    "rent_history": [
@@ -24653,12 +24679,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "inner richmond / presidio hts",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:009cbcc3-01a5-4da0-9ce9-64debf659a0a": "2026-12-29"
+    "appfolio:thehousingguild:009cbcc3-01a5-4da0-9ce9-64debf659a0a": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -24866,12 +24892,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "north beach",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/52-56-varennes-52": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/52-56-varennes-52": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -25335,12 +25361,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "inner richmond",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/5431-california-5": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/5431-california-5": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -25364,13 +25390,13 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "richmond / seacliff",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:aPy4LQctoxQ8AS54gEjjJF": "2026-12-29",
-    "craigslist:wAcK8VhXfuY1j3Z5nZ6BHF": "2026-12-29"
+    "craigslist:aPy4LQctoxQ8AS54gEjjJF": "2026-12-30",
+    "craigslist:wAcK8VhXfuY1j3Z5nZ6BHF": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -25380,6 +25406,14 @@
     ],
     [
      "2026-12-29",
+     4495
+    ],
+    [
+     "2026-12-30",
+     4295
+    ],
+    [
+     "2026-12-30",
      4495
     ]
    ],
@@ -26000,12 +26034,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "outer richmond",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/561-41st-avenue-2": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/561-41st-avenue-2": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -26842,12 +26876,12 @@
    "beds": 2,
    "first_seen": "2026-12-29",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:aagkLPWUR5LLCfgdSswMu9": "2026-12-29"
+    "craigslist:aagkLPWUR5LLCfgdSswMu9": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27051,12 +27085,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "zip 94080",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:ae02e239-8236-495c-a63a-7d16096b25d9": "2026-12-29"
+    "appfolio:thehousingguild:ae02e239-8236-495c-a63a-7d16096b25d9": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27193,12 +27227,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "zip 94117",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c": "2026-12-29"
+    "appfolio:chandlerproperties:2790ba00-91fb-422d-87d6-10b0742c528c": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27403,12 +27437,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:p9c4XgijLoK1pM6uUFwiqK": "2026-12-29"
+    "craigslist:p9c4XgijLoK1pM6uUFwiqK": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27495,12 +27529,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-01": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-01": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27545,12 +27579,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-2": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-2": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27575,12 +27609,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-3": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-3": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27605,12 +27639,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-4": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-4": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27635,12 +27669,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-5": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-5": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27686,12 +27720,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-07": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-07": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27715,12 +27749,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-08": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-08": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27744,12 +27778,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "noe valley",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-9": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/642-alvarado-9": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -27913,12 +27947,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "tenderloin",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/650-ellis-29": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/650-ellis-29": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -28937,9 +28971,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:nsvRTJpFCKj27WQN1St9m7": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -28966,9 +28998,7 @@
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {
-    "craigslist:k9UVGwqT23s9tXggCv9Uqn": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -29253,12 +29283,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-105": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-105": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29283,12 +29313,12 @@
    "beds": 0,
    "first_seen": "2026-12-29",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-106": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-106": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29333,12 +29363,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-3": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-3": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29363,12 +29393,12 @@
    "beds": 0,
    "first_seen": "2026-12-28",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-301": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-301": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29434,12 +29464,12 @@
    "beds": 0,
    "first_seen": "2026-12-28",
    "hood": "lower nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-7": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/735-taylor-7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29485,12 +29515,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "zip 94117",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:1894be15-4c8c-40d0-99fe-1a1044b6ae9c": "2026-12-29"
+    "appfolio:thehousingguild:1894be15-4c8c-40d0-99fe-1a1044b6ae9c": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29713,12 +29743,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:qSYBbVcrXgvqYDbUQK5WY3": "2026-12-29"
+    "craigslist:qSYBbVcrXgvqYDbUQK5WY3": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -29984,12 +30014,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/755-bush-305": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/755-bush-305": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -30058,12 +30088,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:6hdUEtbsatGim5m4cTts8v": "2026-12-29"
+    "craigslist:6hdUEtbsatGim5m4cTts8v": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -30445,12 +30475,12 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/795-pine-34": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/795-pine-34": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -30475,12 +30505,12 @@
    "beds": 2,
    "first_seen": "2026-12-29",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-29"
+    "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -30548,13 +30578,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
     "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-29",
-    "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-29"
+    "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -30810,12 +30840,12 @@
    "beds": 3,
    "first_seen": "2026-12-26",
    "hood": "nopa",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/806-lyon": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/806-lyon": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -31148,12 +31178,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "downtown",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "rentsfnow:https://www.rentsfnow.com/apartments/rental/816-geary-33": "2026-12-29"
+    "rentsfnow:https://www.rentsfnow.com/apartments/rental/816-geary-33": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -31682,12 +31712,12 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:1t3NUSuco4SkQHconQs9YA": "2026-12-29",
+    "craigslist:1t3NUSuco4SkQHconQs9YA": "2026-12-30",
     "craigslist:5vMK9PyVHKVi9dCMAUZGUZ": "2026-12-29"
    },
    "removed_dates": [],
@@ -31907,12 +31937,12 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-29",
+    "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-30",
     "craigslist:x8JSjFjajnXkSFUDNTg2bs": "2026-12-29"
    },
    "removed_dates": [],
@@ -31985,12 +32015,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:chandlerproperties:e77bd778-0533-4339-abe5-4154e95e5a97": "2026-12-29"
+    "appfolio:chandlerproperties:e77bd778-0533-4339-abe5-4154e95e5a97": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -32271,9 +32301,7 @@
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {
-    "craigslist:mBjYp5J6yQcFzPz8LvCTZd": "2026-12-27"
-   },
+   "live_on": {},
    "removed_dates": [],
    "rent_history": [
     [
@@ -32497,12 +32525,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:gexrJETZFcUEVKqaAaYUGT": "2026-12-29"
+    "craigslist:gexrJETZFcUEVKqaAaYUGT": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -32526,12 +32554,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "marina / cow hollow",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:pdGqPUhUzRhtohDakgUHxr": "2026-12-29"
+    "craigslist:pdGqPUhUzRhtohDakgUHxr": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -32890,13 +32918,13 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "north beach / telegraph hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:8CP76gAVsB157wKfRxNKgL": "2026-12-29",
-    "craigslist:cdT2nmPqoc2XuiXasqA5MU": "2026-12-29"
+    "craigslist:8CP76gAVsB157wKfRxNKgL": "2026-12-30",
+    "craigslist:cdT2nmPqoc2XuiXasqA5MU": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -33247,12 +33275,12 @@
    "beds": 0,
    "first_seen": "2026-12-26",
    "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
-    "appfolio:thehousingguild:e7394726-f74d-46b6-a4e0-464cdf22ecc2": "2026-12-29"
+    "appfolio:thehousingguild:e7394726-f74d-46b6-a4e0-464cdf22ecc2": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -33407,12 +33435,12 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-27"
    ],
    "live_on": {
-    "craigslist:6vA9jcqVnNXxoKpdJEP3P7": "2026-12-29"
+    "craigslist:6vA9jcqVnNXxoKpdJEP3P7": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
@@ -33565,12 +33593,12 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:kV7aiQ4gnZzZxTfjyG3Gx2": "2026-12-29"
+    "craigslist:kV7aiQ4gnZzZxTfjyG3Gx2": "2026-12-30"
    },
    "removed_dates": [],
    "rent_history": [
