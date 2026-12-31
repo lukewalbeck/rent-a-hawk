@@ -3815,12 +3815,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "nob hill",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:781ZpAFBP7g1uV69DuJ3Kn": "2026-12-30"
+    "craigslist:781ZpAFBP7g1uV69DuJ3Kn": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -10158,12 +10158,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "lower pac hts",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:9X9Gev56rZTd31oS6qhqW3": "2026-12-30"
+    "craigslist:9X9Gev56rZTd31oS6qhqW3": "2026-12-30",
+    "craigslist:mpPKuPc7FH6fPa8iuG3NgT": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -10174,7 +10175,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-lower-pac-heights-1700/9X9Gev56rZTd31oS6qhqW3"
+    "https://www.craigslist.org/view/d/san-francisco-lower-pac-heights-1700/9X9Gev56rZTd31oS6qhqW3",
+    "https://www.craigslist.org/view/d/san-francisco-lower-pac-heights-1700/mpPKuPc7FH6fPa8iuG3NgT"
    ],
    "sources": [
     "craigslist"
@@ -25026,12 +25028,12 @@
    "beds": 2,
    "first_seen": "2026-12-28",
    "hood": "richmond / seacliff",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:5RcfUPDSqjfmuVaJfKpy77": "2026-12-30"
+    "craigslist:5RcfUPDSqjfmuVaJfKpy77": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
