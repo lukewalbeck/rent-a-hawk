@@ -15,14 +15,16 @@ scheduled checks and Muse's twice-daily checks.
 - 1–2 bd, ≤ $5,800 ($5,500 target), 700+ sq ft (1BRs must be *over* 700). No size listed passes,
   flagged "size unstated".
 - In-unit washer/dryer.
-- Rent-controlled: the listing says so, or it's a multi-unit building from before June 1979
-  that isn't a condo or single-family home.
 - Real parking (not street-only; a fee is OK). Unfurnished, no corporate or short-term lets.
 - **Sausalito / Marin City:** 2 bd minimum, same price cap, laundry and parking; rent control not needed.
 - **Clay Park Tower (1890 Clay):** 2 bd only.
 
+**Preferred, not required** (since Dec 30, 2026): rent-controlled — the listing says so, or
+it's a multi-unit building from before June 1979 that isn't a condo or single-family home.
+Condos / non-rent-controlled places can match; every push labels rent-control status.
+
 **Near-misses** are pushed at lower priority, titled "Near-miss: …" with the reason first:
-- rent control unconfirmed, or in-unit laundry not stated
+- in-unit laundry not stated
 - shared laundry, if nothing else fails
 - Nob Hill when the side of California St is unclear
 - Cow Hollow places failing exactly one criterion (including price, up to $6,200)
@@ -43,11 +45,11 @@ The first run records alerts already in your inbox without pushing them.
 
 Checks Craigslist every 15 minutes, opens every **new** post, and
 pushes matches and near-misses to your phone. Free: GitHub Actions + ntfy. It runs two
-searches: San Francisco, and Sausalito / Marin City. Laundry, parking and rent control are
-read from each post's text, not Craigslist's checkboxes.
+searches: San Francisco, and Sausalito / Marin City. Laundry, parking and rent-control
+status are read from each post's text, not Craigslist's checkboxes.
 
 **Flags in the notification:** over $5,500 target · parking may cost extra · no dishwasher
-mentioned · rent-controlled ✅ · size unstated · parking unclear · ⚠️ possible scam
+mentioned · rent-controlled ✅ / not rent-controlled / rent control unconfirmed · size unstated · parking unclear · ⚠️ possible scam
 (short description, no address, very low price, "wire money / out of town" language).
 
 ## Upcoming listings (predict.py)
