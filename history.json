@@ -1151,7 +1151,8 @@
     "2026-12-31"
    ],
    "live_on": {
-    "craigslist:dmNVhKeuYYZYCZZi8po4jU": "2026-12-31"
+    "craigslist:dmNVhKeuYYZYCZZi8po4jU": "2026-12-31",
+    "craigslist:wdwsNoT1RQkpyWZkU5BPbW": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -1162,7 +1163,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-open-sun-245pm/dmNVhKeuYYZYCZZi8po4jU"
+    "https://www.craigslist.org/view/d/san-francisco-open-sun-245pm/dmNVhKeuYYZYCZZi8po4jU",
+    "https://www.craigslist.org/view/d/san-francisco-open-sun-245pm-315pm-roof/wdwsNoT1RQkpyWZkU5BPbW"
    ],
    "sources": [
     "craigslist"
@@ -4083,7 +4085,8 @@
     "2026-12-30"
    ],
    "live_on": {
-    "craigslist:7Df12d1DRR4pdrm8fmrmWe": "2026-12-31"
+    "craigslist:7Df12d1DRR4pdrm8fmrmWe": "2026-12-31",
+    "craigslist:u5p9fmveEw5oyH95MJptRC": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4094,7 +4097,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-open-wed-430pm-500pm-3rd/7Df12d1DRR4pdrm8fmrmWe"
+    "https://www.craigslist.org/view/d/san-francisco-open-wed-430pm-500pm-3rd/7Df12d1DRR4pdrm8fmrmWe",
+    "https://www.craigslist.org/view/d/san-francisco-open-3rd-floor-1br-1ba/u5p9fmveEw5oyH95MJptRC"
    ],
    "sources": [
     "craigslist"
@@ -4600,7 +4604,8 @@
    "live_on": {
     "craigslist:mRuD7gwXYzjk7KBmh1wdRr": "2026-12-30",
     "craigslist:oFV2bXkAWEnH1BSURAjKP7": "2026-12-31",
-    "craigslist:twQmm5NqDgMnq4ocDv7qJA": "2026-12-31"
+    "craigslist:twQmm5NqDgMnq4ocDv7qJA": "2026-12-31",
+    "craigslist:wM8CeBSiCLCs7WBWhNWxGS": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -4613,7 +4618,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/mRuD7gwXYzjk7KBmh1wdRr",
     "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/oFV2bXkAWEnH1BSURAjKP7",
-    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/twQmm5NqDgMnq4ocDv7qJA"
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/twQmm5NqDgMnq4ocDv7qJA",
+    "https://www.craigslist.org/view/d/san-francisco-1301-leavenworth-st-14/wM8CeBSiCLCs7WBWhNWxGS"
    ],
    "sources": [
     "craigslist"
@@ -9618,6 +9624,7 @@
    ],
    "live_on": {
     "craigslist:4G8CWGsiZNK3ReDhZ7PgGk": "2026-12-30",
+    "craigslist:8PTNmZqQQhGJDPK3zqzkea": "2026-12-31",
     "craigslist:bVd16c5FGubscS9vuWFRT1": "2026-12-31",
     "craigslist:sL9ddHBJpbVt3dVVct5iFU": "2026-12-29"
    },
@@ -9632,7 +9639,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
-    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/bVd16c5FGubscS9vuWFRT1"
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/bVd16c5FGubscS9vuWFRT1",
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/8PTNmZqQQhGJDPK3zqzkea"
    ],
    "sources": [
     "craigslist"
@@ -11751,6 +11759,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "1801 wedemeyer|?1bd": {
+   "address": "1801 wedemeyer",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": "laurel hts / presidio",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "craigslist:tsva6R4KkLHY5AF9pWEWsw": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     3975
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-available-now-one-bedroom/tsva6R4KkLHY5AF9pWEWsw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 400,
    "unit": ""
   },
   "1805 10th ave|1805": {
