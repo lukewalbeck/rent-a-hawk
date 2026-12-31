@@ -10076,7 +10076,8 @@
    "live_on": {
     "craigslist:88Lx6xXcRdiLteiwBMpUxu": "2026-12-31",
     "craigslist:esoy5pQHPjKSUQiLjcYc4C": "2026-12-31",
-    "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-30"
+    "craigslist:gFjjRF4bQLjKQmXZPuyJLc": "2026-12-30",
+    "craigslist:nrgeDVQHezmNUbFzPB7zic": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -10089,7 +10090,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/gFjjRF4bQLjKQmXZPuyJLc",
     "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/88Lx6xXcRdiLteiwBMpUxu",
-    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/esoy5pQHPjKSUQiLjcYc4C"
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/esoy5pQHPjKSUQiLjcYc4C",
+    "https://www.craigslist.org/view/d/san-francisco-1690-north-point-306/nrgeDVQHezmNUbFzPB7zic"
    ],
    "sources": [
     "craigslist"
@@ -12713,7 +12715,8 @@
    ],
    "live_on": {
     "craigslist:dmW8hEkdHSRSGaDxHe8uwE": "2026-12-31",
-    "craigslist:kWDR27BWniFzRAg9tP52RX": "2026-12-31"
+    "craigslist:kWDR27BWniFzRAg9tP52RX": "2026-12-31",
+    "craigslist:uHkdEQEm3KfBqAxzcZKTXP": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -12725,7 +12728,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/dmW8hEkdHSRSGaDxHe8uwE",
-    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/kWDR27BWniFzRAg9tP52RX"
+    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/kWDR27BWniFzRAg9tP52RX",
+    "https://www.craigslist.org/view/d/san-francisco-light-filled-one-bedroom/uHkdEQEm3KfBqAxzcZKTXP"
    ],
    "sources": [
     "craigslist"
