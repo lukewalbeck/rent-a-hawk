@@ -9031,6 +9031,33 @@
    "sqft": null,
    "unit": "6"
   },
+  "159 bernal heights|?2bd": {
+   "address": "159 bernal heights",
+   "beds": 2,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     4750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zumper.com/apartment-buildings/p1725367/pm0543-3280-159-bernal-heights-san-francisco-ca?C=alert6zn_MAP%2C%2C%2C&origin=MAP%2C%2C%2C&template=2026Q3-no-call&utm_campaign=alert6zn&T=email&utm_source=email&utm_medium=email&utm_content=similar_image&gallery"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "159 bernal heights|?bd": {
    "address": "159 bernal heights",
    "beds": null,
@@ -25066,6 +25093,33 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "440 hyde|7058r": {
+   "address": "440 hyde",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.zumper.com/apartment-buildings/p828686/440-hyde-street-359r-tenderloin-san-francisco-ca?C=alert6zn_MAP%2C%2C%2C&origin=MAP%2C%2C%2C&template=2026Q3-no-call&utm_campaign=alert6zn&T=email&utm_source=email&utm_medium=email&utm_content=similar_image&gallery"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": "7058r"
   },
   "4424 fulton|8": {
    "address": "4424 fulton",
