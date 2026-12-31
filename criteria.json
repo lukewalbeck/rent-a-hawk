@@ -1,6 +1,6 @@
 {
-  "_about": "Single source of truth for what counts as a match, shared by the watcher scripts (cl_watch, email_watch, rsfn_watch, appfolio_watch), Claude's hourly check and 3x-daily report, and Muse's twice-daily checks. Edit here, not in the scripts or prompts. Last synced Dec 25, 2026.",
-  "_tiers": "MATCH = meets every must-have. NEAR-MISS = pushed with a label saying why. Anything else is rejected. Near-misses: (a) rent control unconfirmed; (b) in-unit laundry not stated either way; (c) shared laundry when nothing else fails; (d) Nob Hill where the side of California St is unclear; (e) the Cow Hollow exception below.",
+  "_about": "Single source of truth for what counts as a match, shared by the watcher scripts (cl_watch, email_watch, rsfn_watch, appfolio_watch), Claude's hourly check and 3x-daily report, and Muse's twice-daily checks. Edit here, not in the scripts or prompts. Last synced Dec 30, 2026 (rent control dropped as a requirement).",
+  "_tiers": "MATCH = meets every must-have. NEAR-MISS = pushed with a label saying why. Anything else is rejected. Near-misses: (a) in-unit laundry not stated either way; (b) shared laundry when nothing else fails; (c) Nob Hill where the side of California St is unclear; (d) the Cow Hollow exception below. Rent control is preferred and labelled, not required (since Dec 30, 2026); condos / non-rent-controlled places can match.",
   "beds": [
     1,
     2
@@ -135,7 +135,7 @@
       -122.4245
     ]
   },
-  "_cow_hollow": "Exception: a Cow Hollow place failing exactly ONE criterion (price up to $6,200, size, laundry, parking or rent control) is a near-miss labelled with that criterion.",
+  "_cow_hollow": "Exception: a Cow Hollow place failing exactly ONE criterion (price up to $6,200, size, laundry or parking) is a near-miss labelled with that criterion.",
   "sausalito": {
     "names": [
       "sausalito",
@@ -159,11 +159,11 @@
   "_building_rules": "Clay Park Tower: 2BR units only.",
   "must_have": [
     "in-unit washer/dryer",
-    "rent control in SF: the listing says so, or it's a multi-unit building built before June 1979 and not a condo or single-family home",
     "real parking (garage, off-street, assigned; extra fee OK)",
     "unfurnished, normal long-term lease (no furnished, corporate or short-term)"
   ],
   "nice_to_have": [
+    "rent-controlled (preferred, labelled; not required since Dec 30, 2026 — condos/non-rent-controlled OK: listing says so, or multi-unit pre-June 1979 not condo/SFH)",
     "dishwasher"
   ],
   "scam_price_floor": {

@@ -6,7 +6,7 @@ Every run:
   1. Loads your filtered Craigslist search (newest first).
   2. Skips posts it has already seen (seen.json).
   3. Opens each NEW post and checks it against criteria.json (neighborhood,
-     sq ft, in-unit laundry, rent control, real parking, unfurnished).
+     sq ft, in-unit laundry, real parking, unfurnished; rent control preferred/labelled).
   4. Pushes matches to your phone, with flags for things to ask about, and
      near-misses labelled with what's missing.
 
@@ -510,16 +510,15 @@ def evaluate(item, d):
     else:
         open_.append("in-unit laundry not stated")
 
-    # ---- Rent control: required in SF
+    # ---- Rent control: preferred/labelled, not required (since Dec 30, 2026)
     # Post text only: Craigslist's page chrome says "apartment" on every listing.
     rc = rent_control(f"{title} {body_low}", attrs)
     if rc == "yes":
         flags.append("rent-controlled ✅")
-    elif not sausalito:
-        if rc == "no":
-            fails.append("not rent-controlled")
-        else:
-            open_.append("rent control unconfirmed")
+    elif rc == "no":
+        flags.append("not rent-controlled")
+    else:
+        flags.append("rent control unconfirmed")
 
     # ---- Parking (real parking is a must-have)
     ptext, ruled_out = NO_PARKING_RE.subn(" ", text)
@@ -815,7 +814,7 @@ def main():
             state["seen"][listing_key(it["url"])] = now_iso()
         send(args, topic, "Craigslist watcher is live",
              f"Tracking {len(items)} current posts. You'll get a push when a new one matches "
-             f"(1–2 bd, ≤${TARGET_PRICE:,} target, {MIN_SQFT}+ sq ft, in-unit W/D, rent control, parking).",
+             f"(1–2 bd, ≤${TARGET_PRICE:,} target, {MIN_SQFT}+ sq ft, in-unit W/D, parking; rent control preferred).",
              tags=["house"], priority=3)
         if not args.dry_run:
             save_state(state)
