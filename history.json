@@ -2698,6 +2698,7 @@
     "2026-12-30"
    ],
    "live_on": {
+    "craigslist:jVVEnEnMfnSoGJBNW63VkB": "2026-12-31",
     "craigslist:jXt9RxNAKfeFdWoijVaT1J": "2026-12-31"
    },
    "removed_dates": [],
@@ -2709,12 +2710,13 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
+    "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
+    "https://www.craigslist.org/view/d/san-francisco-jr-1bd-1ba-452-sqft-nob/jVVEnEnMfnSoGJBNW63VkB"
    ],
    "sources": [
     "craigslist"
    ],
-   "sqft": 500,
+   "sqft": 452,
    "unit": ""
   },
   "1155 leavenworth|?bd": {
