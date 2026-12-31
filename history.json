@@ -15264,6 +15264,33 @@
    "sqft": null,
    "unit": ""
   },
+  "220 rose|?0bd": {
+   "address": "220 rose",
+   "beds": 0,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     2995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/220-Rose-St-94102/unit-245A/home/207524701?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3NDc2OTVfMTcmbGlscl9zY29yZT0wLjU5NzUwMDAyNjIyNjA0MzcmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NTI0NzAxJnJlbnRhbF9pZD00NWZkMDNmMC1hODZmLTQ3ZmUtODk4NC1kNmZjNzFlMzNkOTYmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 400,
+   "unit": ""
+  },
   "2200 leavenworth|505": {
    "address": "2200 leavenworth",
    "beds": null,
@@ -33161,7 +33188,8 @@
    "live_on": {
     "craigslist:6HDvX5Hp68YR1mRaXcfEMZ": "2026-12-29",
     "craigslist:9urZ3ZAi6nNYSkXg1bqv12": "2026-12-31",
-    "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-30"
+    "craigslist:jB36bttSr5JC3gQDavBcjT": "2026-12-30",
+    "craigslist:x731kUmzUprphRERPsZE4q": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -33174,7 +33202,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/6HDvX5Hp68YR1mRaXcfEMZ",
     "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/jB36bttSr5JC3gQDavBcjT",
-    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/9urZ3ZAi6nNYSkXg1bqv12"
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/9urZ3ZAi6nNYSkXg1bqv12",
+    "https://www.craigslist.org/view/d/san-francisco-1br-shared-laundry-797/x731kUmzUprphRERPsZE4q"
    ],
    "sources": [
     "craigslist"
@@ -34521,6 +34550,7 @@
     "2026-12-29"
    ],
    "live_on": {
+    "craigslist:hQxf8cBkpFsv8KjpsJrdKX": "2026-12-31",
     "craigslist:p59wKykBDJLbXBnMQQvo6Q": "2026-12-31",
     "craigslist:rVMzEodemNkftNz6Fi4Unf": "2026-12-30",
     "craigslist:x8JSjFjajnXkSFUDNTg2bs": "2026-12-29"
@@ -34540,7 +34570,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
     "https://www.craigslist.org/view/d/san-francisco-luminous-bed-suite-with/x8JSjFjajnXkSFUDNTg2bs",
-    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/p59wKykBDJLbXBnMQQvo6Q"
+    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/p59wKykBDJLbXBnMQQvo6Q",
+    "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/hQxf8cBkpFsv8KjpsJrdKX"
    ],
    "sources": [
     "craigslist"
