@@ -1139,6 +1139,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1034 jackson|?1bd": {
+   "address": "1034 jackson",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": "nob hill",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "craigslist:dmNVhKeuYYZYCZZi8po4jU": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-open-sun-245pm/dmNVhKeuYYZYCZZi8po4jU"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1035 sutter downtown|?bd": {
    "address": "1035 sutter downtown",
    "beds": null,
