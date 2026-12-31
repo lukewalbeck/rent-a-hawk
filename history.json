@@ -31961,6 +31961,33 @@
    "sqft": null,
    "unit": ""
   },
+  "737 condominium rentals|737": {
+   "address": "737 condominium rentals",
+   "beds": 2,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     2836
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/737-Post-St-94109/home/920956?utm_source=Iterable&utm_medium=email&utm_campaign=21363561"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 710,
+   "unit": "737"
+  },
   "737 condominium rentals|?bd": {
    "address": "737 condominium rentals",
    "beds": null,
