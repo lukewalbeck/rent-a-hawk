@@ -33674,21 +33674,28 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "listed_dates": [
     "2026-12-28"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:j9w6KE75sGR8mhkmuJx95y": "2026-12-31"
+   },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
      1435
+    ],
+    [
+     "2026-12-31",
+     3850
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-renovated-compact-bedroom/ksJtNinAmxDwPHEBLvDv8b"
+    "https://www.craigslist.org/view/d/san-francisco-renovated-compact-bedroom/ksJtNinAmxDwPHEBLvDv8b",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-bedroom-near/j9w6KE75sGR8mhkmuJx95y"
    ],
    "sources": [
     "craigslist"
