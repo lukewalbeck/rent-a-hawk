@@ -32524,6 +32524,35 @@
    "sqft": null,
    "unit": "1362-4"
   },
+  "781 broadway|?1bd": {
+   "address": "781 broadway",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "craigslist:b86DZWVJJ3cHfBc3LATo9j": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautiful-1br-apartment/b86DZWVJJ3cHfBc3LATo9j"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "781 broadway|?2bd": {
    "address": "781 broadway",
    "beds": 2,
