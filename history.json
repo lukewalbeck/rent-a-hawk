@@ -428,6 +428,7 @@
     "2026-12-28"
    ],
    "live_on": {
+    "craigslist:24MpRumVbNo1JwWB5q37Fz": "2026-12-31",
     "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-31",
     "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-31",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-31",
@@ -449,7 +450,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/5iLnXNunRobLBhDBBg2qro",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/2dAvkSGm5MaTCUwwu8AxnU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/dZxPehs84cyD8gz4bR6zZh"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/dZxPehs84cyD8gz4bR6zZh",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/24MpRumVbNo1JwWB5q37Fz"
    ],
    "sources": [
     "craigslist"
