@@ -14432,6 +14432,33 @@
    "sqft": null,
    "unit": "506"
   },
+  "2110 sutter|?3bd": {
+   "address": "2110 sutter",
+   "beds": 3,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     10995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2110-Sutter-St-94115/home/207521344?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3Mjk5NDlfMTcmbGlscl9zY29yZT0wLjU3NzQ5OTk4NTY5NDg4NTMmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTcmcHJvcGVydHlfaWQ9MjA3NTIxMzQ0JnJlbnRhbF9pZD1iNTBhYTMyNC0yOTE3LTQ4ZWItOTI0NC1lN2YwMmE1NTM0ZWEmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1804,
+   "unit": ""
+  },
   "2111 26th st|101": {
    "address": "2111 26th st",
    "beds": 2,
@@ -27007,6 +27034,33 @@
    "sqft": null,
    "unit": ""
   },
+  "529 4th ave|?3bd": {
+   "address": "529 4th ave",
+   "beds": 3,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     5650
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/529-533-4th-Ave-94118/home/194790145?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3Mjk5NDlfMTcmbGlscl9zY29yZT0wLjU2OTk5OTk5Mjg0NzQ0MjYmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTExJnByb3BlcnR5X2lkPTE5NDc5MDE0NSZyZW50YWxfaWQ9OTQ2YmU0MzQtMTIyMC00OTZhLTkxMmItODMxZTdlYjAxNWQ2Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 971,
+   "unit": ""
+  },
   "529 stevenson|?bd": {
    "address": "529 stevenson",
    "beds": null,
@@ -28319,16 +28373,22 @@
     [
      "2026-12-30",
      1000
+    ],
+    [
+     "2026-12-31",
+     4495
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-569b-minna-st-bedroom-san/facysYyu7meGxYqr47wL24"
+    "https://www.craigslist.org/view/d/san-francisco-569b-minna-st-bedroom-san/facysYyu7meGxYqr47wL24",
+    "https://www.redfin.com/CA/San-Francisco/569-Minna-St-94103/apartment/1255247?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3Mjk5NDlfMTcmbGlscl9zY29yZT0wLjU3NDk5OTk4ODA3OTA3MSZsb2dpbl9pZD0xMTIzNDUyNTMmcG9zaXRpb249OSZwcm9wZXJ0eV9pZD0xMjU1MjQ3JnJlbnRhbF9pZD02OTA1YjBiNS1jNzNlLTQyY2QtYTRhYi0xN2I2ZjgzOTY1M2Imej0w"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
-   "sqft": null,
+   "sqft": 811,
    "unit": ""
   },
   "57 6th ave|?1bd": {
@@ -34575,6 +34635,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "851 o'farrell|?0bd": {
+   "address": "851 o'farrell",
+   "beds": 0,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1845
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/851-Ofarrell-St-94109/apartment/575884?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3Mjk5NDlfMTcmbGlscl9zY29yZT0wLjU2NzQ5OTk5NTIzMTYyODQmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEzJnByb3BlcnR5X2lkPTU3NTg4NCZyZW50YWxfaWQ9NDBhMzc1ZTYtNTZkZC00Y2JmLTllYTItNDg5YWIwYzliODIxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 247,
    "unit": ""
   },
   "855 brannan soma|?bd": {
