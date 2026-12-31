@@ -5187,6 +5187,7 @@
     "craigslist:2ZjGpjxqZuR2FU6qey9X61": "2026-12-31",
     "craigslist:66z6wKu9QhjZgNKwotACA5": "2026-12-31",
     "craigslist:bCJdDnmLLpDNVLqzqiJwkd": "2026-12-31",
+    "craigslist:dwLPoV3afjhcu8YAdMuyS1": "2026-12-31",
     "craigslist:e1FE2ccHkRdmUcxNmHoZyJ": "2026-12-31",
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
     "craigslist:qpWkzRc47rTBYJsHWtvVy8": "2026-12-31",
@@ -5246,14 +5247,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-generous/uu9oZbSUGhN1jUjrBQdvxv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/bCJdDnmLLpDNVLqzqiJwkd",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/2ZjGpjxqZuR2FU6qey9X61",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-hardwood/e1FE2ccHkRdmUcxNmHoZyJ"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-hardwood/e1FE2ccHkRdmUcxNmHoZyJ",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-balconies/dwLPoV3afjhcu8YAdMuyS1"
    ],
    "sources": [
     "craigslist"
