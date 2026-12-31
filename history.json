@@ -21988,6 +21988,33 @@
    "sqft": 713,
    "unit": ""
   },
+  "333 bush|?2bd": {
+   "address": "333 bush",
+   "beds": 2,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     9000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/333-Bush-St-94104/unit-4003/home/1936262?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODcyNjIwMl8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1668,
+   "unit": ""
+  },
   "333 fremont south beach|?bd": {
    "address": "333 fremont south beach",
    "beds": null,
@@ -25165,6 +25192,33 @@
    "sqft": null,
    "unit": ""
   },
+  "435 tehama|?8bd": {
+   "address": "435 tehama",
+   "beds": 8,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/435-Tehama-St-94103/home/1454925?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODcyNjEzNF82JmxpbHJfc2NvcmU9MC4wNTkxMDExNDk0Mzk4MTE3MSZsaXN0aW5nX2lkPTIyNDA4MjUyNiZwb3NpdGlvbj0xJnByb3BlcnR5X2lkPTE0NTQ5MjUmdXBkYXRlX3R5cGU9OSZ6PTA%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 2454,
+   "unit": ""
+  },
   "4350 kirkham|?bd": {
    "address": "4350 kirkham",
    "beds": null,
@@ -25213,6 +25267,33 @@
    ],
    "sqft": null,
    "unit": "7058r"
+  },
+  "440 hyde|?1bd": {
+   "address": "440 hyde",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/440-Hyde-St-94109/unit-16/apartment/196565982?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODcyNjIwMl8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 370,
+   "unit": ""
   },
   "4424 fulton|8": {
    "address": "4424 fulton",
