@@ -29421,6 +29421,35 @@
    "sqft": null,
    "unit": "2"
   },
+  "622 shrader|?1bd": {
+   "address": "622 shrader",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": "city of san francisco",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "craigslist:s1Ubr2UGmQMRBqFyfMiTQ6": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     3500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-junior-bedroom/s1Ubr2UGmQMRBqFyfMiTQ6"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "622 shrader|?bd": {
    "address": "622 shrader",
    "beds": null,
