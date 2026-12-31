@@ -19026,6 +19026,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2830 laguna|?2bd": {
+   "address": "2830 laguna",
+   "beds": 2,
+   "first_seen": "2026-12-31",
+   "hood": "marina / cow hollow",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "craigslist:bttS8VkenvuXHwiKqcuLv9": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     3595
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-quiet-bed-apartment-stern/bttS8VkenvuXHwiKqcuLv9"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 1100,
+   "unit": ""
+  },
   "2839 pierce|1": {
    "address": "2839 pierce",
    "beds": null,
