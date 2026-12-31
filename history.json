@@ -893,6 +893,28 @@
    "sqft": null,
    "unit": "33"
   },
+  "1025 post|?1bd": {
+   "address": "1025 post",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1025-Post-St-94109/apartment/114080941?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3NTg2MTNfMTcmbGlscl9zY29yZT0wLjU2NzQ5OTk5NTIzMTYyODQmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTUmcHJvcGVydHlfaWQ9MTE0MDgwOTQxJnJlbnRhbF9pZD1jODY1Mjc0NC0xN2UzLTRlYzUtOTViNS1mNzFhNDhmNDI0OTQmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1025 sutter downtown|?bd": {
    "address": "1025 sutter downtown",
    "beds": null,
@@ -27731,6 +27753,33 @@
    "sqft": null,
    "unit": "555"
   },
+  "545 hyde|?1bd": {
+   "address": "545 hyde",
+   "beds": 1,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     2870
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/555-Hyde-St-94109/unit-2/home/207531385?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3NTg2MTNfMTcmbGlscl9zY29yZT0wLjYwNzUwMDAxNjY4OTMwMDUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NTMxMzg1JnJlbnRhbF9pZD0wMjA4MzIzNC01NWU1LTQ5YzQtYWRmNS0wZDJhMTE5OWY5Mjgmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 300,
+   "unit": ""
+  },
   "545 leavenworth|?1bd": {
    "address": "545 leavenworth",
    "beds": 1,
@@ -31470,6 +31519,33 @@
    "sqft": null,
    "unit": ""
   },
+  "706 kearny|?0bd": {
+   "address": "706 kearny",
+   "beds": 0,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     1100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/706-Kearny-St-94108/unit-139/home/207531106?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3NTg2MTNfMTcmbGlscl9zY29yZT0wLjU5NTAwMDAyODYxMDIyOTUmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTImcHJvcGVydHlfaWQ9MjA3NTMxMTA2JnJlbnRhbF9pZD03NzJhY2YwZi1lZDMxLTQ4Y2MtYTZkMy00NWE0MTUzZTdhZTcmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 100,
+   "unit": ""
+  },
   "706 presidio|308": {
    "address": "706 presidio",
    "beds": 1,
@@ -33716,6 +33792,33 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://redfin.com/CA/San-Francisco/801-811-Bush-Street/apartment/202198813"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "811 valencia|?0bd": {
+   "address": "811 valencia",
+   "beds": 0,
+   "first_seen": "2026-12-31",
+   "hood": null,
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     2950
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/811-Valencia-St-94110/unit-403/home/207531724?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg3NTg2MTNfMTcmbGlscl9zY29yZT0wLjU5NzUwMDAyNjIyNjA0MzcmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTEmcHJvcGVydHlfaWQ9MjA3NTMxNzI0JnJlbnRhbF9pZD1mYmY4ZjNmMS0xN2E3LTRmZmEtODE4OC1hMzViZWMwOGRiZDQmej0w"
    ],
    "sources": [
     "email"
