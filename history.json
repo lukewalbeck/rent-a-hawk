@@ -7557,6 +7557,7 @@
    "live_on": {
     "craigslist:7fYZ3pKsa2VhwsW8csAs4Z": "2026-12-31",
     "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-31",
+    "craigslist:fJxmvbjfXhNZynh2ibNUb6": "2026-12-31",
     "craigslist:hSz5ZZFTMksRuiC9MKANxS": "2026-12-31"
    },
    "removed_dates": [],
@@ -7570,7 +7571,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/cNhLvTycNfEXFc67RstqVP",
     "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/7fYZ3pKsa2VhwsW8csAs4Z",
-    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/hSz5ZZFTMksRuiC9MKANxS"
+    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/hSz5ZZFTMksRuiC9MKANxS",
+    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/fJxmvbjfXhNZynh2ibNUb6"
    ],
    "sources": [
     "craigslist"
