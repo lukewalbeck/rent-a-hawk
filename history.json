@@ -4825,6 +4825,7 @@
    ],
    "live_on": {
     "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2026-12-31",
+    "craigslist:7eCK4fjJ2oAXGYMhy2zKn2": "2026-12-31",
     "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-30",
     "craigslist:i7iwxB3cL8shir87ZfFxJk": "2026-12-31"
    },
@@ -4865,13 +4866,18 @@
     [
      "2026-12-31",
      5595
+    ],
+    [
+     "2026-12-31",
+     6095
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf",
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk",
-    "https://www.craigslist.org/view/d/san-francisco-bedroom-russian-hill/7RU8T7UBWjS49Eq8ytdZ8U"
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-russian-hill/7RU8T7UBWjS49Eq8ytdZ8U",
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/7eCK4fjJ2oAXGYMhy2zKn2"
    ],
    "sources": [
     "craigslist"
@@ -7422,7 +7428,7 @@
    ],
    "live_on": {
     "craigslist:7fYZ3pKsa2VhwsW8csAs4Z": "2026-12-31",
-    "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-30",
+    "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-31",
     "craigslist:hSz5ZZFTMksRuiC9MKANxS": "2026-12-31"
    },
    "removed_dates": [],
@@ -13112,12 +13118,13 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "russian hill",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:jPj3KtsD2dcsh4yQTGekD6": "2026-12-30"
+    "craigslist:jPj3KtsD2dcsh4yQTGekD6": "2026-12-30",
+    "craigslist:vd8w5o8N9cp6DUeFKwaBtC": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13128,7 +13135,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-coming-soon-2459/jPj3KtsD2dcsh4yQTGekD6"
+    "https://www.craigslist.org/view/d/san-francisco-coming-soon-2459/jPj3KtsD2dcsh4yQTGekD6",
+    "https://www.craigslist.org/view/d/san-francisco-coming-soon-2459/vd8w5o8N9cp6DUeFKwaBtC"
    ],
    "sources": [
     "craigslist"
@@ -14763,7 +14771,7 @@
     "2026-12-26"
    ],
    "live_on": {
-    "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-30",
+    "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-31",
     "craigslist:dLYGjA1ibprATacYZ5rDuc": "2026-12-31",
     "craigslist:fz1wwthox2ehhUX7obbBJp": "2026-12-29",
     "craigslist:jcACriLQdLT2nzr1NKz8JK": "2026-12-31",
