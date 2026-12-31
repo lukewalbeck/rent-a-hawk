@@ -1591,6 +1591,35 @@
     }
    ]
   },
+  "106 gates|?4bd": {
+   "address": "106 gates",
+   "beds": 4,
+   "first_seen": "2026-12-31",
+   "hood": "zip 94110",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:3ffc5205-be59-40dd-8e08-4dd49d070d64": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     9900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/3ffc5205-be59-40dd-8e08-4dd49d070d64"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "106 sanchez|?bd": {
    "address": "106 sanchez",
    "beds": null,
@@ -5572,6 +5601,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "1345 taylor|9": {
+   "address": "1345 taylor",
+   "beds": 0,
+   "first_seen": "2026-12-31",
+   "hood": "zip 94108",
+   "last_seen": "2026-12-31",
+   "listed_dates": [
+    "2026-12-31"
+   ],
+   "live_on": {
+    "appfolio:thehousingguild:ae1ee2ca-396b-4105-88b2-42f5b3ee7dc5": "2026-12-31"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2026-12-31",
+     2200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://thehousingguild.appfolio.com/listings/detail/ae1ee2ca-396b-4105-88b2-42f5b3ee7dc5"
+   ],
+   "sources": [
+    "appfolio:thehousingguild"
+   ],
+   "sqft": null,
+   "unit": "9"
   },
   "135 capp|1": {
    "address": "135 capp",
