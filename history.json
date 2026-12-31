@@ -429,6 +429,7 @@
    ],
    "live_on": {
     "craigslist:24MpRumVbNo1JwWB5q37Fz": "2026-12-31",
+    "craigslist:2X1Yq2HC7VdrUqH9uQek81": "2026-12-31",
     "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-31",
     "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-31",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-31",
@@ -446,14 +447,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/982dDwLEw2BzrQSMiRbDAt",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/vmHCW6TNg7TTLCHnDgwQci",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/5iLnXNunRobLBhDBBg2qro",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/2dAvkSGm5MaTCUwwu8AxnU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/dZxPehs84cyD8gz4bR6zZh",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/24MpRumVbNo1JwWB5q37Fz",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/jbFTY1jvdxu7bH3bWBJr54"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/jbFTY1jvdxu7bH3bWBJr54",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/2X1Yq2HC7VdrUqH9uQek81"
    ],
    "sources": [
     "craigslist"
@@ -5231,6 +5232,7 @@
     "craigslist:hh5XeiHRZqZRfuVfqYYY9K": "2026-12-29",
     "craigslist:qpWkzRc47rTBYJsHWtvVy8": "2026-12-31",
     "craigslist:r7hN1PBig3cSRehea3x491": "2026-12-31",
+    "craigslist:rX4ZY483gnJ4tSbexKUSsc": "2026-12-31",
     "craigslist:uu9oZbSUGhN1jUjrBQdvxv": "2026-12-31"
    },
    "removed_dates": [],
@@ -5286,14 +5288,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/r7hN1PBig3cSRehea3x491",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-upgraded/66z6wKu9QhjZgNKwotACA5",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/1uqGsTHkuvVUPfnjTVzroS",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-refrigerator/qpWkzRc47rTBYJsHWtvVy8",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite/bCJdDnmLLpDNVLqzqiJwkd",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-walkers/2ZjGpjxqZuR2FU6qey9X61",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-hardwood/e1FE2ccHkRdmUcxNmHoZyJ",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-balconies/dwLPoV3afjhcu8YAdMuyS1"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-balconies/dwLPoV3afjhcu8YAdMuyS1",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-onsite-laundry/rX4ZY483gnJ4tSbexKUSsc"
    ],
    "sources": [
     "craigslist"
@@ -8697,6 +8699,7 @@
     "craigslist:9s3ksNFSda3rKxsRwj4Ven": "2026-12-30",
     "craigslist:auGH4MC81uUAHajwRiwpFK": "2026-12-30",
     "craigslist:es2XhjfiArXAWcYXf1kgwe": "2026-12-31",
+    "craigslist:eu3eJ5CGXXbiJK1AWnZ3eJ": "2026-12-31",
     "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-31",
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-31",
     "craigslist:nwjEWgceY1oirX9vpTXR1P": "2026-12-29",
@@ -8757,14 +8760,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/hZqM9XbN5kZJW33WY1qC1d",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/1TEnd4TT63zcsTEXJMY3ik",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/eu3eJ5CGXXbiJK1AWnZ3eJ"
    ],
    "sources": [
     "craigslist"
@@ -17524,6 +17527,7 @@
    ],
    "live_on": {
     "craigslist:1aoSvfxiqgqo1AcdYsQBiW": "2026-12-31",
+    "craigslist:fphPgiT7w4UwsvgDgNYHyT": "2026-12-31",
     "craigslist:mZ5Hf5iRDvUiL7LyWTc7Zm": "2026-12-29"
    },
    "removed_dates": [],
@@ -17536,7 +17540,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/mZ5Hf5iRDvUiL7LyWTc7Zm",
-    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/1aoSvfxiqgqo1AcdYsQBiW"
+    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/1aoSvfxiqgqo1AcdYsQBiW",
+    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/fphPgiT7w4UwsvgDgNYHyT"
    ],
    "sources": [
     "craigslist"
@@ -18339,6 +18344,7 @@
    ],
    "live_on": {
     "craigslist:4vtQrHNWqZCRBorEneFmXR": "2026-12-31",
+    "craigslist:7uUXVEAm8s36R4XqZeWsDv": "2026-12-31",
     "craigslist:car72HJRyChdBBr682sKQ7": "2026-12-31",
     "craigslist:dxchinpwMfdXjZ64qKkiHU": "2026-12-29"
    },
@@ -18353,7 +18359,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/dxchinpwMfdXjZ64qKkiHU",
     "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/4vtQrHNWqZCRBorEneFmXR",
-    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/car72HJRyChdBBr682sKQ7"
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/car72HJRyChdBBr682sKQ7",
+    "https://www.craigslist.org/view/d/san-francisco-2600-van-ness-ave-306/7uUXVEAm8s36R4XqZeWsDv"
    ],
    "sources": [
     "craigslist"
@@ -33173,7 +33180,8 @@
     "2026-12-29"
    ],
    "live_on": {
-    "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-31"
+    "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-31",
+    "craigslist:u8kkUks6Kvi4wJj6tWbmAN": "2026-12-31"
    },
    "removed_dates": [],
    "rent_history": [
@@ -33184,7 +33192,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/gqyE7HknqzQHGGZARqgzL4"
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/gqyE7HknqzQHGGZARqgzL4",
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/u8kkUks6Kvi4wJj6tWbmAN"
    ],
    "sources": [
     "craigslist"
