@@ -5174,7 +5174,7 @@
    "address": "1320 lombard",
    "beds": 1,
    "first_seen": "2026-12-28",
-   "hood": "russian hill",
+   "hood": "russian hill / polk gulch",
    "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-28"
@@ -5182,6 +5182,7 @@
    "live_on": {
     "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2027-01-01",
     "craigslist:7eCK4fjJ2oAXGYMhy2zKn2": "2027-01-01",
+    "craigslist:8XpZvwUBH6DLQgNbwkKtGA": "2027-01-01",
     "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-30",
     "craigslist:i7iwxB3cL8shir87ZfFxJk": "2027-01-01",
     "craigslist:vkBEjox8fTtNe4C5Jm5eja": "2027-01-01"
@@ -5247,7 +5248,8 @@
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk",
     "https://www.craigslist.org/view/d/san-francisco-bedroom-russian-hill/7RU8T7UBWjS49Eq8ytdZ8U",
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/7eCK4fjJ2oAXGYMhy2zKn2",
-    "https://www.craigslist.org/view/d/san-francisco-russian-hill/vkBEjox8fTtNe4C5Jm5eja"
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/vkBEjox8fTtNe4C5Jm5eja",
+    "https://www.craigslist.org/view/d/san-francisco-sweeping-city-views-from/8XpZvwUBH6DLQgNbwkKtGA"
    ],
    "sources": [
     "craigslist"
@@ -8054,6 +8056,47 @@
    "sqft": 574,
    "unit": "408"
   },
+  "1474 sacramento|?1bd": {
+   "address": "1474 sacramento",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "nob hill",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:3HDA3LuHvCc7mZMS1m1TmP": "2027-01-01",
+    "craigslist:9i6mW5BSuegPYBioHwTcJL": "2027-01-01",
+    "craigslist:9mwgbkuhTiC7M34rxapqSa": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4445
+    ],
+    [
+     "2027-01-01",
+     4795
+    ],
+    [
+     "2027-01-01",
+     4845
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/3HDA3LuHvCc7mZMS1m1TmP",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-and-muni/9mwgbkuhTiC7M34rxapqSa",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/9i6mW5BSuegPYBioHwTcJL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1474 sacramento|?bd": {
    "address": "1474 sacramento",
    "beds": null,
@@ -10099,6 +10142,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "166 nueva|a": {
+   "address": "166 nueva",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:7qWRsx6rAgFJNWNdzSVExZ": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1785
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-beautful-renoveted-cute/7qWRsx6rAgFJNWNdzSVExZ"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "a"
   },
   "1660 bay|?bd": {
    "address": "1660 bay",
@@ -16269,6 +16341,35 @@
    "sqft": null,
    "unit": ""
   },
+  "2235 3rd st|?1bd": {
+   "address": "2235 3rd st",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:1CHTbWmF8VqFCq9286WHaV": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     2250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-ember-glow-1bd-1ba-with/1CHTbWmF8VqFCq9286WHaV"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2238 hyde|?3bd": {
    "address": "2238 hyde",
    "beds": 3,
@@ -18132,14 +18233,15 @@
    "address": "25 capra",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "marina / cow hollow",
+   "hood": "marina",
    "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
     "craigslist:1aoSvfxiqgqo1AcdYsQBiW": "2026-12-31",
-    "craigslist:fphPgiT7w4UwsvgDgNYHyT": "2027-01-01"
+    "craigslist:fphPgiT7w4UwsvgDgNYHyT": "2027-01-01",
+    "craigslist:x6eoDP43TZeSKPecLQUu1U": "2027-01-01"
    },
    "removed_dates": [],
    "rent_history": [
@@ -18152,7 +18254,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/mZ5Hf5iRDvUiL7LyWTc7Zm",
     "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/1aoSvfxiqgqo1AcdYsQBiW",
-    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/fphPgiT7w4UwsvgDgNYHyT"
+    "https://www.craigslist.org/view/d/san-francisco-marina-25-capramallorca/fphPgiT7w4UwsvgDgNYHyT",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-crissy-field/x6eoDP43TZeSKPecLQUu1U"
    ],
    "sources": [
     "craigslist"
@@ -34242,6 +34345,7 @@
     "2026-12-29"
    ],
    "live_on": {
+    "craigslist:81KHdeEMEMcdVnDchEgWEP": "2027-01-01",
     "craigslist:gqyE7HknqzQHGGZARqgzL4": "2026-12-31",
     "craigslist:u8kkUks6Kvi4wJj6tWbmAN": "2027-01-01"
    },
@@ -34255,7 +34359,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/gqyE7HknqzQHGGZARqgzL4",
-    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/u8kkUks6Kvi4wJj6tWbmAN"
+    "https://www.craigslist.org/view/d/san-francisco-nob-hill-795-pinepowell/u8kkUks6Kvi4wJj6tWbmAN",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-huntington/81KHdeEMEMcdVnDchEgWEP"
    ],
    "sources": [
     "craigslist"
