@@ -432,6 +432,7 @@
     "craigslist:2X1Yq2HC7VdrUqH9uQek81": "2027-01-01",
     "craigslist:2dAvkSGm5MaTCUwwu8AxnU": "2026-12-31",
     "craigslist:5iLnXNunRobLBhDBBg2qro": "2026-12-31",
+    "craigslist:614vifxhdmq88Dy8MprSUp": "2027-01-01",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-31",
     "craigslist:9kocxti5jLWLzbpVNnm5ke": "2027-01-01",
     "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-31",
@@ -450,14 +451,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/rk4u38KveBQij3HQ6kNU2R",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/dZxPehs84cyD8gz4bR6zZh",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/24MpRumVbNo1JwWB5q37Fz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/jbFTY1jvdxu7bH3bWBJr54",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/2X1Yq2HC7VdrUqH9uQek81",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/9kocxti5jLWLzbpVNnm5ke",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-lets-get-you/fPtBM3fbw7zM2Xs3t2eHq7",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/614vifxhdmq88Dy8MprSUp"
    ],
    "sources": [
     "craigslist"
