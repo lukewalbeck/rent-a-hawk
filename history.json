@@ -14888,6 +14888,33 @@
    "sqft": null,
    "unit": "53"
   },
+  "2072 mission|?1bd": {
+   "address": "2072 mission",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2072-Mission-St-94110/unit-17/home/207464315?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg4NDQ5MzRfMTcmbGlscl9zY29yZT0wLjYwMDAwMDAyMzg0MTg1NzkmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MjA3NDY0MzE1JnJlbnRhbF9pZD1hYmFkNjFjMC1jODUzLTQ0YWYtOGVlZS1mMzJiYmMxMTcwOGMmej0w"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 100,
+   "unit": ""
+  },
   "2079 market|?bd": {
    "address": "2079 market",
    "beds": null,
