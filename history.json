@@ -4947,7 +4947,8 @@
     "craigslist:7RU8T7UBWjS49Eq8ytdZ8U": "2027-01-01",
     "craigslist:7eCK4fjJ2oAXGYMhy2zKn2": "2027-01-01",
     "craigslist:9VpPkKNzXdcp1NwvPCXJJf": "2026-12-30",
-    "craigslist:i7iwxB3cL8shir87ZfFxJk": "2027-01-01"
+    "craigslist:i7iwxB3cL8shir87ZfFxJk": "2027-01-01",
+    "craigslist:vkBEjox8fTtNe4C5Jm5eja": "2027-01-01"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5009,7 +5010,8 @@
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/9VpPkKNzXdcp1NwvPCXJJf",
     "https://www.craigslist.org/view/d/san-francisco-russian-hill/i7iwxB3cL8shir87ZfFxJk",
     "https://www.craigslist.org/view/d/san-francisco-bedroom-russian-hill/7RU8T7UBWjS49Eq8ytdZ8U",
-    "https://www.craigslist.org/view/d/san-francisco-russian-hill/7eCK4fjJ2oAXGYMhy2zKn2"
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/7eCK4fjJ2oAXGYMhy2zKn2",
+    "https://www.craigslist.org/view/d/san-francisco-russian-hill/vkBEjox8fTtNe4C5Jm5eja"
    ],
    "sources": [
     "craigslist"
@@ -14800,6 +14802,7 @@
     "2026-12-26"
    ],
    "live_on": {
+    "craigslist:c1VxbcSKEQBP5XNqBJH4TC": "2027-01-01",
     "craigslist:dD3CMHdoixYpWouE9SEzNv": "2027-01-01"
    },
    "removed_dates": [],
@@ -14812,7 +14815,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-walk-to-shops-restaurants/w7Xy65cAHjnXvkYgSCsN9k",
-    "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/dD3CMHdoixYpWouE9SEzNv"
+    "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/dD3CMHdoixYpWouE9SEzNv",
+    "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/c1VxbcSKEQBP5XNqBJH4TC"
    ],
    "sources": [
     "craigslist"
