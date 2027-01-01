@@ -7482,6 +7482,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1463 hyde|?1bd": {
+   "address": "1463 hyde",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     3575
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1463-Hyde-St-94109/home/189622443?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwNTQwMV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 525,
+   "unit": ""
+  },
   "1463 lombard|?bd": {
    "address": "1463 lombard",
    "beds": null,
