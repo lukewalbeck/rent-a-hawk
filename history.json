@@ -147,6 +147,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1 daniel burnham|307": {
+   "address": "1 daniel burnham",
+   "beds": 0,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1058
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1-Daniel-Burnham-Ct-94109/unit-307/home/1963697?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgzNjc2OV82JmxpbHJfc2NvcmU9MC4yODM2ODE5ODg3MTYxMjU1Jmxpc3RpbmdfaWQ9MjI5MjYwMjkxJnBvc2l0aW9uPTAmcHJvcGVydHlfaWQ9MTk2MzY5NyZ1cGRhdGVfdHlwZT0xJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 562,
+   "unit": "307"
+  },
   "1 daniel burnham|?1bd": {
    "address": "1 daniel burnham",
    "beds": 1,
@@ -7408,6 +7435,33 @@
    "sqft": null,
    "unit": ""
   },
+  "145 broderick|204": {
+   "address": "145 broderick",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/145-Broderick-St-94117/unit-204/home/1060616?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgzNjc2OV82JmxpbHJfc2NvcmU9MC4yNDU2ODA1NDA4MDAwOTQ2Jmxpc3RpbmdfaWQ9MjI5MTkwNDEwJnBvc2l0aW9uPTEmcHJvcGVydHlfaWQ9MTA2MDYxNiZ1cGRhdGVfdHlwZT0xJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 982,
+   "unit": "204"
+  },
   "145 fell|?bd": {
    "address": "145 fell",
    "beds": null,
@@ -14225,6 +14279,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "2015 revere|?2bd": {
+   "address": "2015 revere",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1198
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/2015-Revere-Ave-94124/home/750919?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgzNjc2OV82JmxpbHJfc2NvcmU9MC4wNTYzMjkxNzIxMDQ1OTcwOSZsaXN0aW5nX2lkPTIyNDUzNzgyNiZwb3NpdGlvbj01JnByb3BlcnR5X2lkPTc1MDkxOSZ1cGRhdGVfdHlwZT0xJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 910,
    "unit": ""
   },
   "2020 ellis|?1bd": {
