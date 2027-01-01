@@ -19347,6 +19347,33 @@
    "sqft": null,
    "unit": "311"
   },
+  "275 turk|?0bd": {
+   "address": "275 turk",
+   "beds": 0,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1395
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/275-Turk-St-94102/apartment/1322531?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_recommendation&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19yZWNvbW1lbmRhdGlvbnNfaW5zdGFudCZhPWNsaWNrJnM9cmVjb21tZW5kYXRpb25zJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg4MTY0MDVfMTcmbGlscl9zY29yZT0wLjU5NzUwMDAyNjIyNjA0MzcmbG9naW5faWQ9MTEyMzQ1MjUzJnBvc2l0aW9uPTYmcHJvcGVydHlfaWQ9MTMyMjUzMSZyZW50YWxfaWQ9MzQwNzAyYzItZmU2NC00NWM5LWIwNGQtNDY4YWU5NDIxZWVkJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 395,
+   "unit": ""
+  },
   "275 turk|?1bd": {
    "address": "275 turk",
    "beds": 1,
