@@ -8735,6 +8735,7 @@
     "craigslist:eu3eJ5CGXXbiJK1AWnZ3eJ": "2027-01-01",
     "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-31",
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-31",
+    "craigslist:isUQsLyTr9cB6zshinQvwP": "2027-01-01",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-30",
     "craigslist:pnRgDiDxeh28NhbYGAjNRx": "2027-01-01",
     "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-31"
@@ -8800,14 +8801,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-professional/hFVvUxe2No8u3DVAsAG41v",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/eu3eJ5CGXXbiJK1AWnZ3eJ",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/7EkBEbUV6zvQTJYoHYBz6x"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/7EkBEbUV6zvQTJYoHYBz6x",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/isUQsLyTr9cB6zshinQvwP"
    ],
    "sources": [
     "craigslist"
@@ -35322,6 +35323,35 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "899 pine|?1bd": {
+   "address": "899 pine",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "nob hill",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:gCFcSmG13hkkzis6unVRfw": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4578
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-1bd-1ba-675-sqft-rooftop/gCFcSmG13hkkzis6unVRfw"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 675,
    "unit": ""
   },
   "899 pine|?bd": {
