@@ -13601,6 +13601,33 @@
    "sqft": null,
    "unit": ""
   },
+  "199 new montgomery|?1bd": {
+   "address": "199 new montgomery",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     3849
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/199-New-Montgomery-St-94105/apartment/183061349?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 787,
+   "unit": ""
+  },
   "199 tamal vista|?bd": {
    "address": "199 tamal vista",
    "beds": null,
@@ -13975,6 +14002,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "201 harrison|?1bd": {
+   "address": "201 harrison",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     2999
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/201-Harrison-St-94105/apartment/12433232?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 572,
    "unit": ""
   },
   "201 sansome|?bd": {
@@ -18180,6 +18234,33 @@
     "email"
    ],
    "sqft": 1400,
+   "unit": ""
+  },
+  "255 ramsell|?2bd": {
+   "address": "255 ramsell",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     3000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/255-Ramsell-St-94132/home/827842?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 650,
    "unit": ""
   },
   "2562 post|201": {
@@ -27381,6 +27462,33 @@
    "sqft": null,
    "unit": ""
   },
+  "52 kirkwood|?2bd": {
+   "address": "52 kirkwood",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/52-Kirkwood-Ave-94124/home/195435020?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1109,
+   "unit": ""
+  },
   "52 varennes|52": {
    "address": "52 varennes",
    "beds": 2,
@@ -28444,6 +28552,33 @@
    "sqft": null,
    "unit": ""
   },
+  "550 s van ness|?1bd": {
+   "address": "550 s van ness",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     3100
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/550-S-Van-Ness-Ave-94110/home/187349632?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 727,
+   "unit": ""
+  },
   "550 sargent|?bd": {
    "address": "550 sargent",
    "beds": null,
@@ -29193,6 +29328,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "570 innes|?2bd": {
+   "address": "570 innes",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/570-Innes-Ave-94124/home/204720034?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 970,
    "unit": ""
   },
   "570 jessie|?bd": {
@@ -35599,6 +35761,33 @@
     "email"
    ],
    "sqft": null,
+   "unit": ""
+  },
+  "88 guy|?2bd": {
+   "address": "88 guy",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     6350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/88-Guy-Pl-94105/home/12526911?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODgwOTAwNV8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1369,
    "unit": ""
   },
   "880 25th ave|?bd": {
