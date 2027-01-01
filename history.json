@@ -498,7 +498,8 @@
     "craigslist:jbFTY1jvdxu7bH3bWBJr54": "2027-01-01",
     "craigslist:md7h47ssR8Y9cgCgBjCpbz": "2027-01-01",
     "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-31",
-    "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-31"
+    "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-31",
+    "craigslist:vtKY2rcHYPqZ5vQDGWyorV": "2027-01-01"
    },
    "removed_dates": [],
    "rent_history": [
@@ -509,14 +510,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/jbFTY1jvdxu7bH3bWBJr54",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/2X1Yq2HC7VdrUqH9uQek81",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/9kocxti5jLWLzbpVNnm5ke",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-lets-get-you/fPtBM3fbw7zM2Xs3t2eHq7",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/614vifxhdmq88Dy8MprSUp",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-fully-equipped/fH2jVtvLUumjCGgqLcucSF",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/hmjpEDGQcwjvDafXTh5FgE"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/hmjpEDGQcwjvDafXTh5FgE",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/vtKY2rcHYPqZ5vQDGWyorV"
    ],
    "sources": [
     "craigslist"
@@ -9048,6 +9049,7 @@
    ],
    "live_on": {
     "craigslist:1TEnd4TT63zcsTEXJMY3ik": "2026-12-31",
+    "craigslist:3xV71PG61s3X8QvTxBePiA": "2027-01-01",
     "craigslist:44PrFnYS36vqCdihM3WbTU": "2027-01-01",
     "craigslist:4hr4VZDgrDsumtraKUwdU9": "2027-01-01",
     "craigslist:7EkBEbUV6zvQTJYoHYBz6x": "2027-01-01",
@@ -9124,14 +9126,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/eu3eJ5CGXXbiJK1AWnZ3eJ",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/7EkBEbUV6zvQTJYoHYBz6x",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/isUQsLyTr9cB6zshinQvwP",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-city-bay-views/vA8D5DtV6bYjQzPYcpirRu"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-city-bay-views/vA8D5DtV6bYjQzPYcpirRu",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/3xV71PG61s3X8QvTxBePiA"
    ],
    "sources": [
     "craigslist"
