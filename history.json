@@ -1069,6 +1069,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1030 jackson|?1bd": {
+   "address": "1030 jackson",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p1426494/apartments-at-1030-jackson-st-san-francisco-ca-94133?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=1d9bd952-2580-4350-9a56-7e8c70bb83fb&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=78278c3e-d2cf-42f8-be90-b7bf8c07e123&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=10&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1030 jackson|?bd": {
    "address": "1030 jackson",
    "beds": null,
@@ -2382,7 +2409,7 @@
    "beds": 1,
    "first_seen": "2026-12-30",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-30"
    ],
@@ -2394,14 +2421,20 @@
     [
      "2026-12-30",
      1760
+    ],
+    [
+     "2027-01-01",
+     4695
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-no-fancy-words-just-solid/vckMPiZDPVkTQKuQJxYKfA"
+    "https://www.craigslist.org/view/d/san-francisco-no-fancy-words-just-solid/vckMPiZDPVkTQKuQJxYKfA",
+    "https://www.padmapper.com/buildings/p579404/apartments-at-1120-jackson-st-san-francisco-ca-94133?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=2f01d8a1-bb48-416a-9dea-29b16e0ac5d7&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=8ae6918c-be89-4780-bb1f-853ebdafbebd&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=8&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
    "sqft": null,
    "unit": ""
@@ -3555,6 +3588,33 @@
    ],
    "sources": [
     "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1215 laguna|?1bd": {
+   "address": "1215 laguna",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4240
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p209859/apartments-at-1215-laguna-st-san-francisco-ca-94115?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=c99b5391-ddef-4642-b3b8-bb6c37455e98&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=41aba680-00fa-4091-b005-5c823e886008&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=1&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
    ],
    "sqft": null,
    "unit": ""
@@ -6533,7 +6593,7 @@
    "beds": 1,
    "first_seen": "2026-12-30",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-30"
    ],
@@ -6545,14 +6605,20 @@
     [
      "2026-12-30",
      1580
+    ],
+    [
+     "2027-01-01",
+     4400
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-gleaming-single-bedroom/gpmT8HRvEWnXjgizP8txAs"
+    "https://www.craigslist.org/view/d/san-francisco-gleaming-single-bedroom/gpmT8HRvEWnXjgizP8txAs",
+    "https://www.padmapper.com/buildings/p64182/apartments-at-1401-jones-st-san-francisco-ca-94109?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=00fb605f-3a58-4c34-85cf-3c84d6e654ca&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=73a6f617-bc4c-48d3-a38f-60609d10ba94&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=12&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
    "sqft": null,
    "unit": ""
@@ -11257,6 +11323,33 @@
    ],
    "sqft": null,
    "unit": "8"
+  },
+  "1750 golden gate|?1bd": {
+   "address": "1750 golden gate",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p312667/apartments-at-1750-golden-gate-ave-san-francisco-ca-94115?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=cf3d5660-9954-4737-ae93-3033d606cb53&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=d73d4466-184d-4ef1-b643-66b2006c94b7&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=5&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1750 grant|?bd": {
    "address": "1750 grant",
@@ -21202,6 +21295,33 @@
    "sqft": null,
    "unit": ""
   },
+  "3137 broderick apartments at|3133": {
+   "address": "3137 broderick apartments at",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4750
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p499028/3133-3137-broderick-apartments-at-3133-broderick-st-san-francisco-ca-94123?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=eb5587d7-067c-407e-a8f0-f355f833a860&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=11b006e9-8e64-42a3-b5d5-bc1aa9626bae&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=6&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": "3133"
+  },
   "3137 broderick|?1bd": {
    "address": "3137 broderick",
    "beds": 1,
@@ -23369,6 +23489,33 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "3600 fillmore apartments at|3600": {
+   "address": "3600 fillmore apartments at",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p601868/3600-fillmore-apartments-at-3600-fillmore-street-san-francisco-ca-94123?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=2251528d-ac94-4483-b02f-6cb58472960b&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=69141326-6e1b-4ba6-82a6-2631a765b4a3&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=7&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=48&bsft_tv=72&bsft_bk=block1&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": "3600"
   },
   "3600 fillmore apartments marina|?bd": {
    "address": "3600 fillmore apartments marina",
@@ -27639,7 +27786,7 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": null,
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-28"
    ],
@@ -27653,7 +27800,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.redfin.com/CA/San-Francisco/540-Leavenworth-St-94109/apartment/1450835?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MjM3OTNfMTUmcHJvcGVydHlfaWQ9MmQyMDlhMDQtOTAzOC00N2ZmLThiZDktMjFmYThlMzU0ZTk4JnJlbnRhbF9pZD0xNDUwODM1Jno9MA%3D%3D"
+    "https://www.redfin.com/CA/San-Francisco/540-Leavenworth-St-94109/apartment/1450835?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1yZWxhdGVkX2hvbWVzJnQ9aW1hZ2UmZW1haWxfaWQ9MTEyMzQ1MjUzXzE3OTg0MjM3OTNfMTUmcHJvcGVydHlfaWQ9MmQyMDlhMDQtOTAzOC00N2ZmLThiZDktMjFmYThlMzU0ZTk4JnJlbnRhbF9pZD0xNDUwODM1Jno9MA%3D%3D",
+    "https://www.padmapper.com/buildings/p115282/apartments-at-540-leavenworth-st-san-francisco-ca-94109?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=eb545608-9f40-445c-b359-e85d972d5947&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=16a1e2ae-57ed-4f05-8c34-965b66ff48c3&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=3&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
     "email"
@@ -34471,6 +34619,33 @@
    "sqft": null,
    "unit": "1"
   },
+  "830 eddy|?1bd": {
+   "address": "830 eddy",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4295
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/2195062/apartments-at-830-eddy-st-san-francisco-ca-94109?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=c80af7d1-0016-4eb4-9024-120d9f84a992&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=c7bd41c8-7a6e-4c6a-8424-fc91d6945ec7&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=2&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "830 eddy|?bd": {
    "address": "830 eddy",
    "beds": null,
@@ -35426,14 +35601,20 @@
     [
      "2027-01-01",
      4578
+    ],
+    [
+     "2027-01-01",
+     4648
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-1bd-1ba-675-sqft-rooftop/gCFcSmG13hkkzis6unVRfw"
+    "https://www.craigslist.org/view/d/san-francisco-1bd-1ba-675-sqft-rooftop/gCFcSmG13hkkzis6unVRfw",
+    "https://www.padmapper.com/buildings/p15693/the-pinnacle-at-nob-hill-apartments-at-899-pine-st-san-francisco-ca-94108?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=d74f549f-d9a9-4b18-8184-55fa9e31c212&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=a470afba-1eca-4ab1-8004-2d57bcef2e04&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=13&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
    "sqft": 675,
    "unit": ""
@@ -36064,7 +36245,7 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "city of san francisco",
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-26"
    ],
@@ -36074,14 +36255,20 @@
     [
      "2026-12-26",
      950
+    ],
+    [
+     "2027-01-01",
+     4300
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-pet-friendly-apartments/dSAj1WgNcDQ2idopv23ReY"
+    "https://www.craigslist.org/view/d/san-francisco-pet-friendly-apartments/dSAj1WgNcDQ2idopv23ReY",
+    "https://www.padmapper.com/buildings/p93492/apartments-at-950-franklin-st-san-francisco-ca-94109?bsft_eid=5df8eb9b-0ce2-b395-7ab5-32574006586c&bsft_pid=2fd84665-c4cd-4a7c-9b1f-90220d2545c2&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=e864f4a7-a38f-466d-827a-27782641aa2e&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=2a8457dc-25c0-4cdf-8547-fb5989980343&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=4&bsft_mime_type=html&bsft_ek=2027-01-01T07%3A27%3A49Z&bsft_lx=100&bsft_tv=72&bsft_bk=block2&T=email&C=post-lead-confirmation&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
    "sqft": null,
    "unit": ""
