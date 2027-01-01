@@ -9893,10 +9893,12 @@
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
     "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/bVd16c5FGubscS9vuWFRT1",
-    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/8PTNmZqQQhGJDPK3zqzkea"
+    "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/8PTNmZqQQhGJDPK3zqzkea",
+    "https://www.padmapper.com/buildings/p107179/apartments-at-1656-leavenworth-st-san-francisco-ca-94109?bsft_eid=71d6a0ae-0fc3-3a80-7fbf-b803afb5a5bf&bsft_pid=95e2e31c-3333-45ab-9232-b1679e1fb9fb&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=be0a6c5f-dfe6-4cf0-a72d-b83565c90fae&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=cb133b68-8ead-4dc8-a9b9-feb399c22174&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=4&bsft_mime_type=html&bsft_ek=2027-01-01T17%3A08%3A34Z&bsft_lx=104&bsft_tv=76&bsft_bk=block2&T=email&C=post-lead-confirmation-14p-control&TI=h6manpdh49&bsft_clicked_by=bot"
    ],
    "sources": [
-    "craigslist"
+    "craigslist",
+    "email"
    ],
    "sqft": null,
    "unit": ""
@@ -10301,6 +10303,33 @@
    "rent_history": [],
    "rented_or_removed_date": null,
    "source_urls": [],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1690 broadway|?1bd": {
+   "address": "1690 broadway",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p113227/apartments-at-1690-broadway-san-francisco-ca-94109?bsft_eid=71d6a0ae-0fc3-3a80-7fbf-b803afb5a5bf&bsft_pid=bd40534b-ac3e-4484-aa0c-c2f72a581ac6&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=e7039965-49b8-4749-9dde-ed1e107a209b&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=cb133b68-8ead-4dc8-a9b9-feb399c22174&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=13&bsft_mime_type=html&bsft_ek=2027-01-01T17%3A08%3A34Z&bsft_lx=104&bsft_tv=76&bsft_bk=block2&T=email&C=post-lead-confirmation-14p-control&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
    "sources": [
     "email"
    ],
@@ -17197,6 +17226,33 @@
    ],
    "sqft": null,
    "unit": "1921"
+  },
+  "240 lombard|?1bd": {
+   "address": "240 lombard",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4710
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/1724813/apartments-at-240-lombard-st-san-francisco-ca-94111?bsft_eid=71d6a0ae-0fc3-3a80-7fbf-b803afb5a5bf&bsft_pid=4584f640-b9fd-4437-87b9-ec12d647f8ca&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=b26b7498-3a35-4d0b-9e92-b1bd178371c1&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=cb133b68-8ead-4dc8-a9b9-feb399c22174&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=9&bsft_mime_type=html&bsft_ek=2027-01-01T17%3A08%3A34Z&bsft_lx=104&bsft_tv=76&bsft_bk=block2&T=email&C=post-lead-confirmation-14p-control&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "240 lombard|?bd": {
    "address": "240 lombard",
@@ -33279,6 +33335,33 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "755 bush apartments at|755": {
+   "address": "755 bush apartments at",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     4095
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.padmapper.com/buildings/p551612/755-bush-apartments-at-755-bush-st-san-francisco-ca-94108?bsft_eid=71d6a0ae-0fc3-3a80-7fbf-b803afb5a5bf&bsft_pid=33a5b39f-b84d-4729-9775-fd42e59efd35&utm_campaign=post-lead-confirmation&utm_source=blueshift&utm_medium=email&utm_content=similar_image&bsft_clkid=0f71f2fd-f2f6-4354-b1d5-cadcbfba4ed0&bsft_uid=8b3acb9e-a834-4564-82bb-2e459d553bed&bsft_mid=cb133b68-8ead-4dc8-a9b9-feb399c22174&bsft_txnid=45605ade-e6be-4ee5-95b5-bb6361e8c69f&bsft_aaid=dd197b7a-90ac-410e-9432-676172772c5d&bsft_pp=3&bsft_mime_type=html&bsft_ek=2027-01-01T17%3A08%3A34Z&bsft_lx=104&bsft_tv=76&bsft_bk=block2&T=email&C=post-lead-confirmation-14p-control&TI=h6manpdh49&bsft_clicked_by=bot"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": "755"
   },
   "755 bush|305": {
    "address": "755 bush",
