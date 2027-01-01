@@ -10017,6 +10017,33 @@
    "sqft": null,
    "unit": ""
   },
+  "1667 hayes|?3bd": {
+   "address": "1667 hayes",
+   "beds": 3,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1919
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/1667-Hayes-St-94117/home/102823023?utm_source=myredfin&utm_medium=email&utm_campaign=recommendations_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1saXN0aW5nX3VwZGF0ZXNfcmVjb21tZW5kYXRpb25zJmE9Y2xpY2smcz1yZWNvbW1lbmRhdGlvbnMmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODc5MTMzOV82JmxpbHJfc2NvcmU9MC4wMjIxODA2MzM2MTk0Mjc2OCZsaXN0aW5nX2lkPTIyODI2OTY3NiZwb3NpdGlvbj0zJnByb3BlcnR5X2lkPTEwMjgyMzAyMyZ1cGRhdGVfdHlwZT05Jno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": 1745,
+   "unit": ""
+  },
   "167 fair oaks|2": {
    "address": "167 fair oaks",
    "beds": 2,
