@@ -18550,6 +18550,33 @@
    "sqft": 900,
    "unit": "b"
   },
+  "264 waller|?2bd": {
+   "address": "264 waller",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": null,
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {},
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     8995
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.redfin.com/CA/San-Francisco/264-Waller-St-94102/unit-A/home/207532482?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODc2OTM5Nl8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D"
+   ],
+   "sources": [
+    "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2650 franklin|?bd": {
    "address": "2650 franklin",
    "beds": null,
