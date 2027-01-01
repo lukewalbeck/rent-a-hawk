@@ -26352,6 +26352,35 @@
    "sqft": null,
    "unit": ""
   },
+  "4721 nicol cmn|?1bd": {
+   "address": "4721 nicol cmn",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:3es9cVLyEVM4LZhFpxVABL": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     2800
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/livermore-great-location-in-the-tri/3es9cVLyEVM4LZhFpxVABL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "474 27th ave|1": {
    "address": "474 27th ave",
    "beds": null,
