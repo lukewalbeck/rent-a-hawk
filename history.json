@@ -32550,6 +32550,35 @@
    "sqft": 1038,
    "unit": ""
   },
+  "711 guerrero|?2bd": {
+   "address": "711 guerrero",
+   "beds": 2,
+   "first_seen": "2027-01-01",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:aFJAkfu9kJg5AZa6hGZGJW": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     3095
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-cozy-newly/aFJAkfu9kJg5AZa6hGZGJW"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "719 s eliseo|?bd": {
    "address": "719 s eliseo",
    "beds": null,
