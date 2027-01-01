@@ -4958,22 +4958,29 @@
    "address": "1316 vallejo",
    "beds": 2,
    "first_seen": "2026-12-29",
-   "hood": "russian hill",
-   "last_seen": "2026-12-29",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-29"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:aDXVkLqQprJ4ub571cpZV5": "2027-01-01"
+   },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-29",
      3454
+    ],
+    [
+     "2027-01-01",
+     2500
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-two-bedroom/4UHJVnPHCDsULg9UJHuaY1"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-two-bedroom/4UHJVnPHCDsULg9UJHuaY1",
+    "https://www.craigslist.org/view/d/san-francisco-nice-bedroom-bathroom/aDXVkLqQprJ4ub571cpZV5"
    ],
    "sources": [
     "craigslist"
