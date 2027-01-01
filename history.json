@@ -4758,21 +4758,30 @@
   },
   "1301 fulton|201": {
    "address": "1301 fulton",
-   "beds": null,
+   "beds": 2,
    "first_seen": "2026-12-17",
-   "hood": null,
-   "last_seen": "2026-12-17",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
    "listed_dates": [
     "2026-12-17"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:gGH5XfKm6r7Y2bC8ecfkM3": "2027-01-01"
+   },
    "removed_dates": [],
-   "rent_history": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     2250
+    ]
+   ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://redfin.com/CA/San-Francisco/1301-Fulton-St-94117/unit-201/home/2021094"
+    "https://redfin.com/CA/San-Francisco/1301-Fulton-St-94117/unit-201/home/2021094",
+    "https://www.craigslist.org/view/d/san-francisco-primrose-sweet-1bd-1ba/gGH5XfKm6r7Y2bC8ecfkM3"
    ],
    "sources": [
+    "craigslist",
     "email"
    ],
    "sqft": null,
