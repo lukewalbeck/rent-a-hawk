@@ -494,6 +494,7 @@
     "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-31",
     "craigslist:fH2jVtvLUumjCGgqLcucSF": "2027-01-01",
     "craigslist:fPtBM3fbw7zM2Xs3t2eHq7": "2027-01-01",
+    "craigslist:hmjpEDGQcwjvDafXTh5FgE": "2027-01-01",
     "craigslist:jbFTY1jvdxu7bH3bWBJr54": "2027-01-01",
     "craigslist:md7h47ssR8Y9cgCgBjCpbz": "2027-01-01",
     "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-31",
@@ -508,14 +509,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/24MpRumVbNo1JwWB5q37Fz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/jbFTY1jvdxu7bH3bWBJr54",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/2X1Yq2HC7VdrUqH9uQek81",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/9kocxti5jLWLzbpVNnm5ke",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-lets-get-you/fPtBM3fbw7zM2Xs3t2eHq7",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/614vifxhdmq88Dy8MprSUp",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-fully-equipped/fH2jVtvLUumjCGgqLcucSF"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-fully-equipped/fH2jVtvLUumjCGgqLcucSF",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/hmjpEDGQcwjvDafXTh5FgE"
    ],
    "sources": [
     "craigslist"
@@ -3262,6 +3263,35 @@
    ],
    "sqft": null,
    "unit": "1618"
+  },
+  "1177 california|?1bd": {
+   "address": "1177 california",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:jU66qX69eSAbeTQFojyJZj": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     2000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-corner-penthouse-unit-on/jU66qX69eSAbeTQFojyJZj"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
   },
   "1177 market|?bd": {
    "address": "1177 market",
@@ -9018,6 +9048,7 @@
     "craigslist:isUQsLyTr9cB6zshinQvwP": "2027-01-01",
     "craigslist:oXAJAEEqwHXw5U79bwztg9": "2026-12-30",
     "craigslist:pnRgDiDxeh28NhbYGAjNRx": "2027-01-01",
+    "craigslist:vA8D5DtV6bYjQzPYcpirRu": "2027-01-01",
     "craigslist:xy7tcTBKzxduJpWEZZvt9j": "2026-12-31"
    },
    "removed_dates": [],
@@ -9081,14 +9112,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/xy7tcTBKzxduJpWEZZvt9j",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-cow-hollow/pnRgDiDxeh28NhbYGAjNRx",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/eu3eJ5CGXXbiJK1AWnZ3eJ",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/7EkBEbUV6zvQTJYoHYBz6x",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/isUQsLyTr9cB6zshinQvwP"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/isUQsLyTr9cB6zshinQvwP",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-city-bay-views/vA8D5DtV6bYjQzPYcpirRu"
    ],
    "sources": [
     "craigslist"
@@ -15475,6 +15506,7 @@
     "craigslist:8ZZziC16LpELqN7wPGbLRv": "2026-12-31",
     "craigslist:dLYGjA1ibprATacYZ5rDuc": "2027-01-01",
     "craigslist:jcACriLQdLT2nzr1NKz8JK": "2027-01-01",
+    "craigslist:rc9wmhd9qVhRPjfc3gju3T": "2027-01-01",
     "craigslist:tFpJwrbHvrsPEvZKLYuKwA": "2027-01-01"
    },
    "removed_dates": [],
@@ -15521,6 +15553,10 @@
     ],
     [
      "2027-01-01",
+     5111
+    ],
+    [
+     "2027-01-01",
      5771
     ]
    ],
@@ -15531,7 +15567,8 @@
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-high-rise/8ZZziC16LpELqN7wPGbLRv",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-youll-fall-in/tFpJwrbHvrsPEvZKLYuKwA",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/dLYGjA1ibprATacYZ5rDuc",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-steps-from/jcACriLQdLT2nzr1NKz8JK"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-steps-from/jcACriLQdLT2nzr1NKz8JK",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-modern/rc9wmhd9qVhRPjfc3gju3T"
    ],
    "sources": [
     "craigslist"
@@ -37210,6 +37247,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "970 hayes|a": {
+   "address": "970 hayes",
+   "beds": 1,
+   "first_seen": "2027-01-01",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-01",
+   "listed_dates": [
+    "2027-01-01"
+   ],
+   "live_on": {
+    "craigslist:2YVBWV5bTFaQ6hCFqCeB6K": "2027-01-01"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-01",
+     1965
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-ember-glow-1bd-1ba-with/2YVBWV5bTFaQ6hCFqCeB6K"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "a"
   },
   "970 post|?bd": {
    "address": "970 post",
