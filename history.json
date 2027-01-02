@@ -7365,16 +7365,21 @@
    "address": "143 prospect",
    "beds": 1,
    "first_seen": "2027-01-02",
-   "hood": "bernal heights",
+   "hood": "city of san francisco",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2027-01-02"
    ],
    "live_on": {
-    "craigslist:jW78ubNUVnEgcMmxNKrpPR": "2027-01-02"
+    "craigslist:jW78ubNUVnEgcMmxNKrpPR": "2027-01-02",
+    "craigslist:mYwaV4T4LP1zDt6ivGNdzj": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2027-01-02",
+     1040
+    ],
     [
      "2027-01-02",
      1175
@@ -7382,7 +7387,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment-in/jW78ubNUVnEgcMmxNKrpPR"
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment-in/jW78ubNUVnEgcMmxNKrpPR",
+    "https://www.craigslist.org/view/d/san-francisco-knock-knock-opportunity/mYwaV4T4LP1zDt6ivGNdzj"
    ],
    "sources": [
     "craigslist"
@@ -8495,7 +8501,7 @@
   },
   "1500 francisco|2": {
    "address": "1500 francisco",
-   "beds": 1,
+   "beds": 2,
    "first_seen": "2027-01-02",
    "hood": "marina / cow hollow",
    "last_seen": "2027-01-02",
@@ -8503,6 +8509,7 @@
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:m8SZLtzitZbQLr9nLsfQ6v": "2027-01-02",
     "craigslist:vm1Kur7ikCUj9sjCdGKBLd": "2027-01-02"
    },
    "removed_dates": [],
@@ -8510,11 +8517,16 @@
     [
      "2027-01-02",
      1465
+    ],
+    [
+     "2027-01-02",
+     1665
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-stylish-new-apartment/vm1Kur7ikCUj9sjCdGKBLd"
+    "https://www.craigslist.org/view/d/san-francisco-stylish-new-apartment/vm1Kur7ikCUj9sjCdGKBLd",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-1ba-in/m8SZLtzitZbQLr9nLsfQ6v"
    ],
    "sources": [
     "craigslist"
@@ -22581,6 +22593,7 @@
    ],
    "live_on": {
     "craigslist:3tHdB9MdTJ8tnZCetiBXU3": "2027-01-02",
+    "craigslist:9RtrT6fRDC3Ur4JRryjgz9": "2027-01-02",
     "craigslist:eUjzHG6dbqZwR39ZHRraQT": "2027-01-02"
    },
    "removed_dates": [],
@@ -22593,7 +22606,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/3tHdB9MdTJ8tnZCetiBXU3",
-    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/eUjzHG6dbqZwR39ZHRraQT"
+    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/eUjzHG6dbqZwR39ZHRraQT",
+    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/9RtrT6fRDC3Ur4JRryjgz9"
    ],
    "sources": [
     "craigslist"
@@ -25690,6 +25704,35 @@
    ],
    "sqft": 1082,
    "unit": ""
+  },
+  "400 beale|1603": {
+   "address": "400 beale",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:2kHLGeLAqFCpRfDZot3j6W": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     2500
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-beautiful-bedroom/2kHLGeLAqFCpRfDZot3j6W"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "1603"
   },
   "400 beale|?1bd": {
    "address": "400 beale",
