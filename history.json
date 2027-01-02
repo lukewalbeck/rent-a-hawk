@@ -22366,7 +22366,8 @@
     "2027-01-02"
    ],
    "live_on": {
-    "craigslist:3tHdB9MdTJ8tnZCetiBXU3": "2027-01-02"
+    "craigslist:3tHdB9MdTJ8tnZCetiBXU3": "2027-01-02",
+    "craigslist:eUjzHG6dbqZwR39ZHRraQT": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
@@ -22377,7 +22378,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/3tHdB9MdTJ8tnZCetiBXU3"
+    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/3tHdB9MdTJ8tnZCetiBXU3",
+    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/eUjzHG6dbqZwR39ZHRraQT"
    ],
    "sources": [
     "craigslist"
