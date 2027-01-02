@@ -7320,6 +7320,35 @@
    "sqft": null,
    "unit": ""
   },
+  "143 prospect|?1bd": {
+   "address": "143 prospect",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "bernal heights",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:jW78ubNUVnEgcMmxNKrpPR": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1175
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-apartment-in/jW78ubNUVnEgcMmxNKrpPR"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1431 grove|?bd": {
    "address": "1431 grove",
    "beds": null,
@@ -8534,6 +8563,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "1505 gough|?1bd": {
+   "address": "1505 gough",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:wyuuNeua2H5Ay9CuinSqxx": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1070
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-1br-penthouse/wyuuNeua2H5Ay9CuinSqxx"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -13800,12 +13858,14 @@
    "address": "1915 california",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": "san francisco, ca",
-   "last_seen": "2026-12-29",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-28"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:b1z8i8b58UuVbBJLGrVMLw": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -13815,12 +13875,17 @@
     [
      "2026-12-29",
      2360
+    ],
+    [
+     "2027-01-02",
+     1970
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-airy-modern-bed-bath/1EALEq7DE9o2ZewDeRjcJb",
-    "https://www.craigslist.org/view/d/san-francisco-newly-updated-2br-2ba/nX1oxkdHvji89bLS5bca7J"
+    "https://www.craigslist.org/view/d/san-francisco-newly-updated-2br-2ba/nX1oxkdHvji89bLS5bca7J",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-2ba-pacific/b1z8i8b58UuVbBJLGrVMLw"
    ],
    "sources": [
     "craigslist"
