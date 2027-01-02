@@ -6930,11 +6930,13 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "lower pac heights",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:7uNnpwBbzjWThpJbzQbqDZ": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -6944,7 +6946,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-walk-to-lafayette-park/tHADQws8SRxedJohgACvFA"
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-lafayette-park/tHADQws8SRxedJohgACvFA",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-lafayette-park/7uNnpwBbzjWThpJbzQbqDZ"
    ],
    "sources": [
     "craigslist"
@@ -28142,6 +28145,35 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-wonderful-bed-bath/eJ186oXwXUPMYWUjGLrUMy"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "518 sawyer|?2bd": {
+   "address": "518 sawyer",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:kDCaQp7byfjnGvV28mBXHG": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/kDCaQp7byfjnGvV28mBXHG"
    ],
    "sources": [
     "craigslist"
