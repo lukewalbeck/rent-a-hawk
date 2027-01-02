@@ -4711,6 +4711,41 @@
    "sqft": null,
    "unit": ""
   },
+  "128 morris|?1bd": {
+   "address": "128 morris",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:u6BUK9TyXcrw7kbQxvznTL": "2027-01-02",
+    "craigslist:vSHKJMTM9X2fvFdtW6MYrz": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     970
+    ],
+    [
+     "2027-01-02",
+     3700
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-private-room/vSHKJMTM9X2fvFdtW6MYrz",
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-soma-loft-with/u6BUK9TyXcrw7kbQxvznTL"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1285 sutter|?bd": {
    "address": "1285 sutter",
    "beds": null,
@@ -15096,6 +15131,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "2061 turk|?1bd": {
+   "address": "2061 turk",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:rn8xz18vRm3VZSdYdUnS7s": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-bright-spacious-bedroom/rn8xz18vRm3VZSdYdUnS7s"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
