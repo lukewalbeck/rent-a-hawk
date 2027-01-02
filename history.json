@@ -5742,14 +5742,15 @@
    "address": "1340 lombard",
    "beds": 1,
    "first_seen": "2026-12-26",
-   "hood": "russian hill / polk gulch",
+   "hood": "russian hill",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
     "craigslist:25ohH32rreZm9qY1yfm8Z8": "2027-01-02",
-    "craigslist:7WWNAAGzACdv48eRP5c9ou": "2027-01-02"
+    "craigslist:7WWNAAGzACdv48eRP5c9ou": "2027-01-02",
+    "craigslist:jyUvaSect3fNwD6qt35K4D": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
@@ -5772,13 +5773,18 @@
     [
      "2027-01-02",
      4895
+    ],
+    [
+     "2027-01-02",
+     6195
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/xzeqsNqskan3ELvPuDdqoW",
     "https://www.craigslist.org/view/d/san-francisco-gg-bridge-views-from/25ohH32rreZm9qY1yfm8Z8",
-    "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/7WWNAAGzACdv48eRP5c9ou"
+    "https://www.craigslist.org/view/d/san-francisco-lovely-1bd-1ba-in-prime/7WWNAAGzACdv48eRP5c9ou",
+    "https://www.craigslist.org/view/d/san-francisco-gg-bridge-views-from/jyUvaSect3fNwD6qt35K4D"
    ],
    "sources": [
     "craigslist"
