@@ -5235,6 +5235,10 @@
     [
      "2027-01-02",
      5595
+    ],
+    [
+     "2027-01-02",
+     6095
     ]
    ],
    "rented_or_removed_date": null,
@@ -8102,6 +8106,10 @@
     [
      "2027-01-02",
      4795
+    ],
+    [
+     "2027-01-02",
+     4845
     ]
    ],
    "rented_or_removed_date": null,
@@ -15388,19 +15396,28 @@
    "address": "2120 clement",
    "beds": 2,
    "first_seen": "2026-12-26",
-   "hood": "richmond / seacliff",
+   "hood": "richmond / 21st ave @ clement",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-26"
    ],
    "live_on": {
     "craigslist:c1VxbcSKEQBP5XNqBJH4TC": "2027-01-02",
-    "craigslist:dD3CMHdoixYpWouE9SEzNv": "2027-01-01"
+    "craigslist:dD3CMHdoixYpWouE9SEzNv": "2027-01-01",
+    "craigslist:fir4Ro3fZvMkcWW9QESwm1": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-26",
+     5295
+    ],
+    [
+     "2027-01-02",
+     4295
+    ],
+    [
+     "2027-01-02",
      5295
     ]
    ],
@@ -15408,7 +15425,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-walk-to-shops-restaurants/w7Xy65cAHjnXvkYgSCsN9k",
     "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/dD3CMHdoixYpWouE9SEzNv",
-    "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/c1VxbcSKEQBP5XNqBJH4TC"
+    "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/c1VxbcSKEQBP5XNqBJH4TC",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-and-sunny-south/fir4Ro3fZvMkcWW9QESwm1"
    ],
    "sources": [
     "craigslist"
@@ -35583,11 +35601,13 @@
    "beds": 1,
    "first_seen": "2026-12-26",
    "hood": "nob hill",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:wx2Zg3US4SRGNxncpXCYHF": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -35598,7 +35618,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-steps-from-fidi-bright/5vMK9PyVHKVi9dCMAUZGUZ",
-    "https://www.craigslist.org/view/d/san-francisco-coming-soon-nob-hill-835/1t3NUSuco4SkQHconQs9YA"
+    "https://www.craigslist.org/view/d/san-francisco-coming-soon-nob-hill-835/1t3NUSuco4SkQHconQs9YA",
+    "https://www.craigslist.org/view/d/san-francisco-steps-from-fidi-bright/wx2Zg3US4SRGNxncpXCYHF"
    ],
    "sources": [
     "craigslist"
