@@ -500,7 +500,8 @@
     "craigslist:md7h47ssR8Y9cgCgBjCpbz": "2027-01-02",
     "craigslist:rk4u38KveBQij3HQ6kNU2R": "2026-12-31",
     "craigslist:vmHCW6TNg7TTLCHnDgwQci": "2026-12-31",
-    "craigslist:vtKY2rcHYPqZ5vQDGWyorV": "2027-01-02"
+    "craigslist:vtKY2rcHYPqZ5vQDGWyorV": "2027-01-02",
+    "craigslist:wQiSRwKc6DGVcCf6HnxKoJ": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
@@ -511,14 +512,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/9kocxti5jLWLzbpVNnm5ke",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-lets-get-you/fPtBM3fbw7zM2Xs3t2eHq7",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/614vifxhdmq88Dy8MprSUp",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-fully-equipped/fH2jVtvLUumjCGgqLcucSF",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/hmjpEDGQcwjvDafXTh5FgE",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/vtKY2rcHYPqZ5vQDGWyorV",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/dDfKiKtFgsSkFZdA2pEqAL"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/dDfKiKtFgsSkFZdA2pEqAL",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/wQiSRwKc6DGVcCf6HnxKoJ"
    ],
    "sources": [
     "craigslist"
@@ -26738,11 +26739,13 @@
    "beds": 2,
    "first_seen": "2026-12-26",
    "hood": "pacifica, ca",
-   "last_seen": "2026-12-26",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-26"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:n3yoBKDe92Fg6ht7dh9As6": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -26752,7 +26755,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/pacifica-bright-sunny-desirable/6xYDn5d7ziqcmpb4jAgFdG"
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-desirable/6xYDn5d7ziqcmpb4jAgFdG",
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-desirable/n3yoBKDe92Fg6ht7dh9As6"
    ],
    "sources": [
     "craigslist"
