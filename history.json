@@ -7905,7 +7905,7 @@
    "address": "1472 filbert",
    "beds": 1,
    "first_seen": "2026-12-28",
-   "hood": "russian hill",
+   "hood": "san francisco, ca",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-28"
@@ -7914,12 +7914,21 @@
     "craigslist:7fYZ3pKsa2VhwsW8csAs4Z": "2027-01-02",
     "craigslist:cNhLvTycNfEXFc67RstqVP": "2026-12-31",
     "craigslist:fJxmvbjfXhNZynh2ibNUb6": "2027-01-02",
-    "craigslist:hSz5ZZFTMksRuiC9MKANxS": "2027-01-02"
+    "craigslist:hSz5ZZFTMksRuiC9MKANxS": "2027-01-02",
+    "craigslist:kqT7ioGPTcWtQ1TnNVupBF": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
+     4980
+    ],
+    [
+     "2027-01-02",
+     1630
+    ],
+    [
+     "2027-01-02",
      4980
     ]
    ],
@@ -7928,7 +7937,8 @@
     "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/cNhLvTycNfEXFc67RstqVP",
     "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/7fYZ3pKsa2VhwsW8csAs4Z",
     "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/hSz5ZZFTMksRuiC9MKANxS",
-    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/fJxmvbjfXhNZynh2ibNUb6"
+    "https://www.craigslist.org/view/d/san-francisco-1472-filbert-st-owner-lp/fJxmvbjfXhNZynh2ibNUb6",
+    "https://www.craigslist.org/view/d/san-francisco-quick-freeway-access/kqT7ioGPTcWtQ1TnNVupBF"
    ],
    "sources": [
     "craigslist"
@@ -25336,21 +25346,28 @@
    "beds": 1,
    "first_seen": "2026-12-29",
    "hood": "san francisco, ca",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-29"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:vUs9BMpUCLprUCPuuxWU7d": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-29",
      1875
+    ],
+    [
+     "2027-01-02",
+     1570
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-freshly-renovated-1br-1ba/mTyx1sXumbVUynKkfL5FM3"
+    "https://www.craigslist.org/view/d/san-francisco-freshly-renovated-1br-1ba/mTyx1sXumbVUynKkfL5FM3",
+    "https://www.craigslist.org/view/d/san-francisco-modern-move-in-ready-one/vUs9BMpUCLprUCPuuxWU7d"
    ],
    "sources": [
     "craigslist"
@@ -26688,6 +26705,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "453 union|453": {
+   "address": "453 union",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:gChe9v2CgEAdoqyo5gdonY": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fully-renovated-bed-bath/gChe9v2CgEAdoqyo5gdonY"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 650,
+   "unit": "453"
   },
   "4532 irving|?2bd": {
    "address": "4532 irving",
