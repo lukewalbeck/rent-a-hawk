@@ -26568,6 +26568,35 @@
    "sqft": null,
    "unit": ""
   },
+  "445 acalanes|?1bd": {
+   "address": "445 acalanes",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:rSAS1Ydc18fSKFwEAim5qH": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1185
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/mountain-view-spacious-and-bright/rSAS1Ydc18fSKFwEAim5qH"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 725,
+   "unit": ""
+  },
   "447 34th ave|?2bd": {
    "address": "447 34th ave",
    "beds": 2,
@@ -26733,6 +26762,35 @@
    "source_urls": [],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "450 loma vista|?1bd": {
+   "address": "450 loma vista",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:9vLjaWo2ECYN1oCisfCAc8": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1060
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-pdated-2br-2ba/9vLjaWo2ECYN1oCisfCAc8"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
@@ -28162,18 +28220,26 @@
     "2027-01-02"
    ],
    "live_on": {
-    "craigslist:kDCaQp7byfjnGvV28mBXHG": "2027-01-02"
+    "craigslist:cNgUcwpYzssaF9QMbdL63s": "2027-01-02",
+    "craigslist:kDCaQp7byfjnGvV28mBXHG": "2027-01-02",
+    "craigslist:rVMCYNVhWwZwfF8KmEQ2B6": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
     [
      "2027-01-02",
      900
+    ],
+    [
+     "2027-01-02",
+     1265
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/kDCaQp7byfjnGvV28mBXHG"
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/kDCaQp7byfjnGvV28mBXHG",
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/rVMCYNVhWwZwfF8KmEQ2B6",
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/cNgUcwpYzssaF9QMbdL63s"
    ],
    "sources": [
     "craigslist"
