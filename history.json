@@ -11362,10 +11362,15 @@
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:syJijEHKgbNSumSFLZPown": "2027-01-02",
     "craigslist:tbYDdryT2UecXLS4TJc3Af": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2027-01-02",
+     1570
+    ],
     [
      "2027-01-02",
      1750
@@ -11373,7 +11378,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-apartment/tbYDdryT2UecXLS4TJc3Af"
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-apartment/tbYDdryT2UecXLS4TJc3Af",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-2br-apartment/syJijEHKgbNSumSFLZPown"
    ],
    "sources": [
     "craigslist"
@@ -13893,13 +13899,14 @@
    "address": "1915 california",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": "city of san francisco",
+   "hood": "pacific heights",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-28"
    ],
    "live_on": {
-    "craigslist:b1z8i8b58UuVbBJLGrVMLw": "2027-01-02"
+    "craigslist:b1z8i8b58UuVbBJLGrVMLw": "2027-01-02",
+    "craigslist:dW5JPfHFAq8XTdAS5Ur981": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
@@ -13913,6 +13920,10 @@
     ],
     [
      "2027-01-02",
+     1790
+    ],
+    [
+     "2027-01-02",
      1970
     ]
    ],
@@ -13920,7 +13931,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-airy-modern-bed-bath/1EALEq7DE9o2ZewDeRjcJb",
     "https://www.craigslist.org/view/d/san-francisco-newly-updated-2br-2ba/nX1oxkdHvji89bLS5bca7J",
-    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-2ba-pacific/b1z8i8b58UuVbBJLGrVMLw"
+    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-2ba-pacific/b1z8i8b58UuVbBJLGrVMLw",
+    "https://www.craigslist.org/view/d/san-francisco-spacious-2br-2ba-pacific/dW5JPfHFAq8XTdAS5Ur981"
    ],
    "sources": [
     "craigslist"
@@ -25553,6 +25565,35 @@
    "sqft": 915,
    "unit": ""
   },
+  "40 rausch|?2bd": {
+   "address": "40 rausch",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:5ufe8388RLVhCepdxo4mZa": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1400
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newly-renovated-bedroom/5ufe8388RLVhCepdxo4mZa"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "40 wanda|?2bd": {
    "address": "40 wanda",
    "beds": 2,
@@ -32063,6 +32104,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "645 middle|?1bd": {
+   "address": "645 middle",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:93A1qVB6zHv1iocYYwgYqC": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1000
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/belmont-lovely-bed-bathavailable-now/93A1qVB6zHv1iocYYwgYqC"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
