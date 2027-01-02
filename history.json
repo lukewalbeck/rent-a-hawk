@@ -28663,13 +28663,14 @@
    "address": "5431 california",
    "beds": 1,
    "first_seen": "2026-12-29",
-   "hood": "richmond / seacliff",
+   "hood": "richmond / california @ 16th",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-29"
    ],
    "live_on": {
     "craigslist:aPy4LQctoxQ8AS54gEjjJF": "2027-01-02",
+    "craigslist:eW5gaukYKyaamEGDegZeSB": "2027-01-02",
     "craigslist:wAcK8VhXfuY1j3Z5nZ6BHF": "2027-01-01"
    },
    "removed_dates": [],
@@ -28709,12 +28710,17 @@
     [
      "2027-01-02",
      4295
+    ],
+    [
+     "2027-01-02",
+     4495
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-walk-to-presidio-and-lake/wAcK8VhXfuY1j3Z5nZ6BHF",
-    "https://www.craigslist.org/view/d/san-francisco-inner-richmond-2120/aPy4LQctoxQ8AS54gEjjJF"
+    "https://www.craigslist.org/view/d/san-francisco-inner-richmond-2120/aPy4LQctoxQ8AS54gEjjJF",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-presidio-and-lake/eW5gaukYKyaamEGDegZeSB"
    ],
    "sources": [
     "craigslist"
