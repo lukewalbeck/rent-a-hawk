@@ -11879,6 +11879,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1750 n point|?2bd": {
+   "address": "1750 n point",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "marina / cow hollow",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:bC7RDobnFKLCdQ2rNUjbKs": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1645
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-available-now-fresh/bC7RDobnFKLCdQ2rNUjbKs"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "1751 market|?bd": {
    "address": "1751 market",
    "beds": null,
