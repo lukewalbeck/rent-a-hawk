@@ -13866,6 +13866,35 @@
    "sqft": null,
    "unit": "b"
   },
+  "1945 clay|10": {
+   "address": "1945 clay",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:hsTGhGXvFizk259uFeQwyj": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1057
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-newly-polished-hardwood/hsTGhGXvFizk259uFeQwyj"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "10"
+  },
   "1955 leavenworth|?1bd": {
    "address": "1955 leavenworth",
    "beds": 1,
@@ -22211,6 +22240,35 @@
    "sqft": null,
    "unit": ""
   },
+  "3189 california|?2bd": {
+   "address": "3189 california",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:3tHdB9MdTJ8tnZCetiBXU3": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1965
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fresh-modern-bedroom/3tHdB9MdTJ8tnZCetiBXU3"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "319 capp|?bd": {
    "address": "319 capp",
    "beds": null,
@@ -26597,6 +26655,35 @@
    "sqft": 725,
    "unit": ""
   },
+  "446 warren|?2bd": {
+   "address": "446 warren",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:gHXPcKvxjFFgcw22XiwuH3": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1550
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-spacious-bedroom/gHXPcKvxjFFgcw22XiwuH3"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "447 34th ave|?2bd": {
    "address": "447 34th ave",
    "beds": 2,
@@ -26776,6 +26863,7 @@
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:8y4U37M2gyKUtkqHaRiY8M": "2027-01-02",
     "craigslist:9vLjaWo2ECYN1oCisfCAc8": "2027-01-02"
    },
    "removed_dates": [],
@@ -26787,7 +26875,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/pacifica-bright-sunny-pdated-2br-2ba/9vLjaWo2ECYN1oCisfCAc8"
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-pdated-2br-2ba/9vLjaWo2ECYN1oCisfCAc8",
+    "https://www.craigslist.org/view/d/pacifica-bright-sunny-pdated-2br-2ba/8y4U37M2gyKUtkqHaRiY8M"
    ],
    "sources": [
     "craigslist"
@@ -28370,6 +28459,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "525 page|?1bd": {
+   "address": "525 page",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:rWHQa7rKPBD9kf5uFL2kum": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-fully-updated-bedroom/rWHQa7rKPBD9kf5uFL2kum"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
