@@ -26024,12 +26024,14 @@
    "address": "415 arkansas",
    "beds": 2,
    "first_seen": "2026-12-28",
-   "hood": "city of san francisco",
-   "last_seen": "2026-12-30",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-28"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:kLpKqG8CUdZzBwDjJX8rS4": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -26039,12 +26041,17 @@
     [
      "2026-12-30",
      1750
+    ],
+    [
+     "2027-01-02",
+     890
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.redfin.com/CA/San-Francisco/415-Arkansas-St-94107/home/965678?utm_source=myredfin&utm_medium=email&utm_campaign=rentals_update&riftinfo=ZXY9ZW1haWwmbD0xMTIzNDUyNTMmcD1yZW50YWxfdXBkYXRlc19pbnN0YW50JmE9Y2xpY2smcz1zYXZlZF9zZWFyY2gmdD1pbWFnZSZlbWFpbF9pZD0xMTIzNDUyNTNfMTc5ODQ4MTM5OF8xNSZzYXZlZF9zZWFyY2hfaWQ9MDU2ZjAxYmEtOWZmZC00YzAzLTk2ODUtNGNjNGE4OTVmODAxJno9MA%3D%3D",
-    "https://www.craigslist.org/view/d/san-francisco-bright-bedroom-bathroom/hQQqaQ4ManyC4LXMgZkDvh"
+    "https://www.craigslist.org/view/d/san-francisco-bright-bedroom-bathroom/hQQqaQ4ManyC4LXMgZkDvh",
+    "https://www.craigslist.org/view/d/san-francisco-potrero-hill-condo/kLpKqG8CUdZzBwDjJX8rS4"
    ],
    "sources": [
     "craigslist",
