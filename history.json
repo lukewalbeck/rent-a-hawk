@@ -5312,11 +5312,13 @@
    "beds": 1,
    "first_seen": "2026-12-27",
    "hood": "russian hill",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-27"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:ny1CCju6ho56TpdFJrztu7": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
@@ -5326,7 +5328,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-haven-in/jAQ2Df3besYfk7mNU3bQ77"
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-haven-in/jAQ2Df3besYfk7mNU3bQ77",
+    "https://www.craigslist.org/view/d/san-francisco-charming-bedroom-haven-in/ny1CCju6ho56TpdFJrztu7"
    ],
    "sources": [
     "craigslist"
@@ -28428,18 +28431,23 @@
    "address": "518 sawyer",
    "beds": 2,
    "first_seen": "2027-01-02",
-   "hood": "san francisco, ca",
+   "hood": "san francisco",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:3eFq3L2RgT41vfiJthroDV": "2027-01-02",
     "craigslist:cNgUcwpYzssaF9QMbdL63s": "2027-01-02",
     "craigslist:kDCaQp7byfjnGvV28mBXHG": "2027-01-02",
     "craigslist:rVMCYNVhWwZwfF8KmEQ2B6": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2027-01-02",
+     890
+    ],
     [
      "2027-01-02",
      900
@@ -28453,7 +28461,8 @@
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/kDCaQp7byfjnGvV28mBXHG",
     "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/rVMCYNVhWwZwfF8KmEQ2B6",
-    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/cNgUcwpYzssaF9QMbdL63s"
+    "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/cNgUcwpYzssaF9QMbdL63s",
+    "https://www.craigslist.org/view/d/san-francisco-this-charming-bedroom/3eFq3L2RgT41vfiJthroDV"
    ],
    "sources": [
     "craigslist"
