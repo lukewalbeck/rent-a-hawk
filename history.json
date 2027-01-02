@@ -9134,6 +9134,7 @@
     "craigslist:eu3eJ5CGXXbiJK1AWnZ3eJ": "2027-01-02",
     "craigslist:hFVvUxe2No8u3DVAsAG41v": "2026-12-31",
     "craigslist:hZqM9XbN5kZJW33WY1qC1d": "2026-12-31",
+    "craigslist:iryH9hTVR1VXYCTNEuJewn": "2027-01-02",
     "craigslist:isUQsLyTr9cB6zshinQvwP": "2027-01-02",
     "craigslist:pnRgDiDxeh28NhbYGAjNRx": "2027-01-01",
     "craigslist:vA8D5DtV6bYjQzPYcpirRu": "2027-01-02",
@@ -9208,14 +9209,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/44PrFnYS36vqCdihM3WbTU",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-laundry/es2XhjfiArXAWcYXf1kgwe",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-remodeled/4hr4VZDgrDsumtraKUwdU9",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-block-from/eu3eJ5CGXXbiJK1AWnZ3eJ",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/7EkBEbUV6zvQTJYoHYBz6x",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-marina/isUQsLyTr9cB6zshinQvwP",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-city-bay-views/vA8D5DtV6bYjQzPYcpirRu",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/3xV71PG61s3X8QvTxBePiA"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-controlled/3xV71PG61s3X8QvTxBePiA",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-heated/iryH9hTVR1VXYCTNEuJewn"
    ],
    "sources": [
     "craigslist"
@@ -34110,6 +34111,35 @@
     "email"
    ],
    "sqft": 667,
+   "unit": ""
+  },
+  "78 buchanan|?1bd": {
+   "address": "78 buchanan",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:oPQcAF6HUxCxZXZcur9nXh": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1620
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-steps-to-the-park-bright/oPQcAF6HUxCxZXZcur9nXh"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
    "unit": ""
   },
   "78 buchanan|?bd": {
