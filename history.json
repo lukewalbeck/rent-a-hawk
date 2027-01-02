@@ -18024,6 +18024,35 @@
    "sqft": null,
    "unit": "1"
   },
+  "2420 franklin|?2bd": {
+   "address": "2420 franklin",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "marina / cow hollow",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:8XQM1FPog9TW5hkTyScuQT": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     3250
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-marina-district-cow/8XQM1FPog9TW5hkTyScuQT"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "2425 buchanan|201": {
    "address": "2425 buchanan",
    "beds": 1,
