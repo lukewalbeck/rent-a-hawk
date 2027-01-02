@@ -27525,6 +27525,35 @@
    "sqft": null,
    "unit": ""
   },
+  "4600 adeline|?1bd": {
+   "address": "4600 adeline",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:gLLwAnMvC9z7pEY8aDJbGi": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1630
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/emeryville-spacious-bed-bath-954-sqft/gLLwAnMvC9z7pEY8aDJbGi"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 954,
+   "unit": ""
+  },
   "464 linden|?1bd": {
    "address": "464 linden",
    "beds": 1,
