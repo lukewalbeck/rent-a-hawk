@@ -27074,21 +27074,28 @@
    "beds": 1,
    "first_seen": "2026-12-28",
    "hood": "richmond, ca",
-   "last_seen": "2026-12-28",
+   "last_seen": "2027-01-02",
    "listed_dates": [
     "2026-12-28"
    ],
-   "live_on": {},
+   "live_on": {
+    "craigslist:tHDpe31h8pTcCehbWQ35hk": "2027-01-02"
+   },
    "removed_dates": [],
    "rent_history": [
     [
      "2026-12-28",
      935
+    ],
+    [
+     "2027-01-02",
+     880
     ]
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/richmond-brand-new-bedroom-bathroom-adu/v3Pu7uWp8x4n1nEM3pdxnT"
+    "https://www.craigslist.org/view/d/richmond-brand-new-bedroom-bathroom-adu/v3Pu7uWp8x4n1nEM3pdxnT",
+    "https://www.craigslist.org/view/d/richmond-brand-new-detached-bedroom/tHDpe31h8pTcCehbWQ35hk"
    ],
    "sources": [
     "craigslist"
@@ -29681,6 +29688,35 @@
    ],
    "sources": [
     "email"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
+  "569 minna|?1bd": {
+   "address": "569 minna",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:a7oGKToxKpMru9hctRpXmw": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     900
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-san-francisco-1br-house/a7oGKToxKpMru9hctRpXmw"
+   ],
+   "sources": [
+    "craigslist"
    ],
    "sqft": null,
    "unit": ""
