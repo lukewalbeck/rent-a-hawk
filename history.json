@@ -8420,6 +8420,35 @@
    "sqft": null,
    "unit": ""
   },
+  "1500 francisco|2": {
+   "address": "1500 francisco",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "marina / cow hollow",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:vm1Kur7ikCUj9sjCdGKBLd": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1465
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-stylish-new-apartment/vm1Kur7ikCUj9sjCdGKBLd"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "2"
+  },
   "1501 filbert|5d": {
    "address": "1501 filbert",
    "beds": null,
@@ -16155,6 +16184,35 @@
    ],
    "sqft": null,
    "unit": "3e"
+  },
+  "2203 25th st|?2bd": {
+   "address": "2203 25th st",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "san francisco, ca",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:nfH3oGo9K85FDc5k4vVLCi": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1200
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/san-francisco-nestled-bedroom-near/nfH3oGo9K85FDc5k4vVLCi"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": 312,
+   "unit": ""
   },
   "2205 n point|?bd": {
    "address": "2205 n point",
