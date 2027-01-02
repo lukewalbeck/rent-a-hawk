@@ -491,6 +491,7 @@
     "craigslist:614vifxhdmq88Dy8MprSUp": "2027-01-02",
     "craigslist:982dDwLEw2BzrQSMiRbDAt": "2026-12-31",
     "craigslist:9kocxti5jLWLzbpVNnm5ke": "2027-01-02",
+    "craigslist:dDfKiKtFgsSkFZdA2pEqAL": "2027-01-02",
     "craigslist:dZxPehs84cyD8gz4bR6zZh": "2026-12-31",
     "craigslist:fH2jVtvLUumjCGgqLcucSF": "2027-01-02",
     "craigslist:fPtBM3fbw7zM2Xs3t2eHq7": "2027-01-02",
@@ -510,14 +511,14 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-spacious-one/2X1Yq2HC7VdrUqH9uQek81",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-ask-us-about/9kocxti5jLWLzbpVNnm5ke",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-lets-get-you/fPtBM3fbw7zM2Xs3t2eHq7",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-one-bedroom/md7h47ssR8Y9cgCgBjCpbz",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-newly/614vifxhdmq88Dy8MprSUp",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-fully-equipped/fH2jVtvLUumjCGgqLcucSF",
     "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/hmjpEDGQcwjvDafXTh5FgE",
-    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/vtKY2rcHYPqZ5vQDGWyorV"
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated/vtKY2rcHYPqZ5vQDGWyorV",
+    "https://www.craigslist.org/view/d/san-francisco-tmlp-12-mo-renovated-one/dDfKiKtFgsSkFZdA2pEqAL"
    ],
    "sources": [
     "craigslist"
@@ -15404,7 +15405,8 @@
    "live_on": {
     "craigslist:c1VxbcSKEQBP5XNqBJH4TC": "2027-01-02",
     "craigslist:dD3CMHdoixYpWouE9SEzNv": "2027-01-01",
-    "craigslist:fir4Ro3fZvMkcWW9QESwm1": "2027-01-02"
+    "craigslist:fir4Ro3fZvMkcWW9QESwm1": "2027-01-02",
+    "craigslist:uqRzVRDQwkpzwZMvgwveyu": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
@@ -15426,7 +15428,8 @@
     "https://www.craigslist.org/view/d/san-francisco-walk-to-shops-restaurants/w7Xy65cAHjnXvkYgSCsN9k",
     "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/dD3CMHdoixYpWouE9SEzNv",
     "https://www.craigslist.org/view/d/san-francisco-richmond-2120-clement-and/c1VxbcSKEQBP5XNqBJH4TC",
-    "https://www.craigslist.org/view/d/san-francisco-spacious-and-sunny-south/fir4Ro3fZvMkcWW9QESwm1"
+    "https://www.craigslist.org/view/d/san-francisco-spacious-and-sunny-south/fir4Ro3fZvMkcWW9QESwm1",
+    "https://www.craigslist.org/view/d/san-francisco-walk-to-shops-restaurants/uqRzVRDQwkpzwZMvgwveyu"
    ],
    "sources": [
     "craigslist"
