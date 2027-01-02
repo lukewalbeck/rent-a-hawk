@@ -4721,11 +4721,16 @@
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:7Z2eeTii9N9Uab87UkMe87": "2027-01-02",
     "craigslist:u6BUK9TyXcrw7kbQxvznTL": "2027-01-02",
     "craigslist:vSHKJMTM9X2fvFdtW6MYrz": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2027-01-02",
+     906
+    ],
     [
      "2027-01-02",
      970
@@ -4738,7 +4743,8 @@
    "rented_or_removed_date": null,
    "source_urls": [
     "https://www.craigslist.org/view/d/san-francisco-remodeled-private-room/vSHKJMTM9X2fvFdtW6MYrz",
-    "https://www.craigslist.org/view/d/san-francisco-top-floor-soma-loft-with/u6BUK9TyXcrw7kbQxvznTL"
+    "https://www.craigslist.org/view/d/san-francisco-top-floor-soma-loft-with/u6BUK9TyXcrw7kbQxvznTL",
+    "https://www.craigslist.org/view/d/san-francisco-remodeled-private-room/7Z2eeTii9N9Uab87UkMe87"
    ],
    "sources": [
     "craigslist"
@@ -15151,16 +15157,21 @@
    "address": "2061 turk",
    "beds": 1,
    "first_seen": "2027-01-02",
-   "hood": "san francisco",
+   "hood": "city of san francisco",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2027-01-02"
    ],
    "live_on": {
+    "craigslist:pej7os7d7v6AvyMYshS75i": "2027-01-02",
     "craigslist:rn8xz18vRm3VZSdYdUnS7s": "2027-01-02"
    },
    "removed_dates": [],
    "rent_history": [
+    [
+     "2027-01-02",
+     905
+    ],
     [
      "2027-01-02",
      1000
@@ -15168,7 +15179,8 @@
    ],
    "rented_or_removed_date": null,
    "source_urls": [
-    "https://www.craigslist.org/view/d/san-francisco-bright-spacious-bedroom/rn8xz18vRm3VZSdYdUnS7s"
+    "https://www.craigslist.org/view/d/san-francisco-bright-spacious-bedroom/rn8xz18vRm3VZSdYdUnS7s",
+    "https://www.craigslist.org/view/d/san-francisco-bright-spacious-bedroom/pej7os7d7v6AvyMYshS75i"
    ],
    "sources": [
     "craigslist"
@@ -26884,6 +26896,35 @@
    "sqft": null,
    "unit": ""
   },
+  "437 s mary|?1bd": {
+   "address": "437 s mary",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:uuBnNeczNUFAPoWy7kEBTg": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1265
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/sunnyvale-enjoy-comfortable-living-at/uuBnNeczNUFAPoWy7kEBTg"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "440 hyde|7058r": {
    "address": "440 hyde",
    "beds": 1,
@@ -28427,6 +28468,35 @@
    "sqft": null,
    "unit": ""
   },
+  "501 plum|?2bd": {
+   "address": "501 plum",
+   "beds": 2,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:oyqpoT49ocQevWbbCAnW7y": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1350
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/capitola-beautiful-large-studio-with/oyqpoT49ocQevWbbCAnW7y"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "501 taylor|?bd": {
    "address": "501 taylor",
    "beds": null,
@@ -28688,13 +28758,14 @@
    "address": "518 sawyer",
    "beds": 2,
    "first_seen": "2027-01-02",
-   "hood": "san francisco",
+   "hood": "city of san francisco",
    "last_seen": "2027-01-02",
    "listed_dates": [
     "2027-01-02"
    ],
    "live_on": {
     "craigslist:3eFq3L2RgT41vfiJthroDV": "2027-01-02",
+    "craigslist:99gbMAExy9G8H5YwGUoNE1": "2027-01-02",
     "craigslist:cNgUcwpYzssaF9QMbdL63s": "2027-01-02",
     "craigslist:kDCaQp7byfjnGvV28mBXHG": "2027-01-02",
     "craigslist:rVMCYNVhWwZwfF8KmEQ2B6": "2027-01-02"
@@ -28711,6 +28782,10 @@
     ],
     [
      "2027-01-02",
+     1050
+    ],
+    [
+     "2027-01-02",
      1265
     ]
    ],
@@ -28719,7 +28794,8 @@
     "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/kDCaQp7byfjnGvV28mBXHG",
     "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/rVMCYNVhWwZwfF8KmEQ2B6",
     "https://www.craigslist.org/view/d/san-francisco-lovely-bedroom-bathroom/cNgUcwpYzssaF9QMbdL63s",
-    "https://www.craigslist.org/view/d/san-francisco-this-charming-bedroom/3eFq3L2RgT41vfiJthroDV"
+    "https://www.craigslist.org/view/d/san-francisco-this-charming-bedroom/3eFq3L2RgT41vfiJthroDV",
+    "https://www.craigslist.org/view/d/san-francisco-enjoy-comfortable-living/99gbMAExy9G8H5YwGUoNE1"
    ],
    "sources": [
     "craigslist"
@@ -30732,6 +30808,35 @@
    "sqft": null,
    "unit": ""
   },
+  "577 radnor|?1bd": {
+   "address": "577 radnor",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:bMLQbUuRBePhhNH9oyi8F5": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     1020
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/oakland-newly-remodeled-bed-with/bMLQbUuRBePhhNH9oyi8F5"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": ""
+  },
   "59 casa|?bd": {
    "address": "59 casa",
    "beds": null,
@@ -32165,6 +32270,35 @@
    ],
    "sqft": null,
    "unit": ""
+  },
+  "645 middle|3": {
+   "address": "645 middle",
+   "beds": 1,
+   "first_seen": "2027-01-02",
+   "hood": "city of san francisco",
+   "last_seen": "2027-01-02",
+   "listed_dates": [
+    "2027-01-02"
+   ],
+   "live_on": {
+    "craigslist:dYaCnCVwb36ZTN9DNnpKHa": "2027-01-02"
+   },
+   "removed_dates": [],
+   "rent_history": [
+    [
+     "2027-01-02",
+     905
+    ]
+   ],
+   "rented_or_removed_date": null,
+   "source_urls": [
+    "https://www.craigslist.org/view/d/belmont-comfortable-living-in-this/dYaCnCVwb36ZTN9DNnpKHa"
+   ],
+   "sources": [
+    "craigslist"
+   ],
+   "sqft": null,
+   "unit": "3"
   },
   "645 middle|?1bd": {
    "address": "645 middle",
